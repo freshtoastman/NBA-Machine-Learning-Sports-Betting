@@ -3268,11 +3268,11 @@
     "date": "2026-11-28",
     "home": "Chicago Bulls",
     "away": "Indiana Pacers",
-    "spread": 2.5,
+    "spread": -1.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
-    "ats_result": "away"
+    "ats_result": "home"
    }
   ],
   "Milwaukee Bucks:Oklahoma City Thunder": [
@@ -3280,7 +3280,7 @@
     "date": "2026-11-28",
     "home": "Milwaukee Bucks",
     "away": "Oklahoma City Thunder",
-    "spread": -11.5,
+    "spread": -12.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3292,7 +3292,7 @@
     "date": "2026-11-28",
     "home": "Houston Rockets",
     "away": "Philadelphia 76ers",
-    "spread": 12.5,
+    "spread": 13.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
