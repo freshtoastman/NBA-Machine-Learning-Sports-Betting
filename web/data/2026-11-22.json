@@ -1,7 +1,7 @@
 {
  "date": "2026-11-22",
  "is_today": false,
- "exported_at": "2026-11-29T15:01:57+08:00",
+ "exported_at": "2026-11-29T22:05:45+08:00",
  "summary": {
   "games": 7,
   "model_games": 7,
@@ -1885,14 +1885,14 @@
      },
      {
       "name": "Phenizee Ransom",
-      "games": 126,
-      "home_cover_pct": 39.7,
+      "games": 127,
+      "home_cover_pct": 40.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.0255
+      "p_value": 0.0328
      }
     ],
-    "avg_home_cover_pct": 48.1,
+    "avg_home_cover_pct": 48.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2545,11 +2545,11 @@
     "officials": [
      {
       "name": "Nick Buchert",
-      "games": 161,
-      "home_cover_pct": 50.3,
+      "games": 162,
+      "home_cover_pct": 50.6,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.9374
      },
      {
       "name": "Natalie Sago",
@@ -2568,7 +2568,7 @@
       "p_value": 0.5984
      }
     ],
-    "avg_home_cover_pct": 49.2,
+    "avg_home_cover_pct": 49.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3197,14 +3197,14 @@
      },
      {
       "name": "Marat Kogut",
-      "games": 140,
-      "home_cover_pct": 49.3,
+      "games": 141,
+      "home_cover_pct": 49.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.9327
+      "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 52.5,
+    "avg_home_cover_pct": 52.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4509,14 +4509,14 @@
      },
      {
       "name": "Simone Jelks",
-      "games": 96,
-      "home_cover_pct": 39.6,
+      "games": 97,
+      "home_cover_pct": 40.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.0519
+      "p_value": 0.0671
      }
     ],
-    "avg_home_cover_pct": 45.8,
+    "avg_home_cover_pct": 46.0,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

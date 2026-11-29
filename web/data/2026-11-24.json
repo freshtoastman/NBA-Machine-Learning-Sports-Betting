@@ -1,7 +1,7 @@
 {
  "date": "2026-11-24",
  "is_today": false,
- "exported_at": "2026-11-29T15:01:57+08:00",
+ "exported_at": "2026-11-29T22:05:44+08:00",
  "summary": {
   "games": 3,
   "model_games": 3,
@@ -545,11 +545,11 @@
      },
      {
       "name": "Marat Kogut",
-      "games": 140,
-      "home_cover_pct": 49.3,
+      "games": 141,
+      "home_cover_pct": 49.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.9327
+      "p_value": 1.0
      },
      {
       "name": "Jenna Reneau",
@@ -560,7 +560,7 @@
       "p_value": 0.1263
      }
     ],
-    "avg_home_cover_pct": 45.4,
+    "avg_home_cover_pct": 45.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
