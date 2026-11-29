@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 282,
- "graded_games": 265,
+ "frozen_games": 286,
+ "graded_games": 270,
  "settled_without_prediction": 16,
  "game_dates": 38,
  "ml": {
-  "wins": 174,
-  "losses": 91,
-  "n": 265,
-  "hit_rate": 65.7,
+  "wins": 176,
+  "losses": 94,
+  "n": 270,
+  "hit_rate": 65.2,
   "ci95": [
-   59.8,
-   71.1
+   59.3,
+   70.6
   ]
  },
  "ou": {
-  "wins": 126,
-  "losses": 139,
-  "n": 265,
-  "hit_rate": 47.5,
+  "wins": 128,
+  "losses": 142,
+  "n": 270,
+  "hit_rate": 47.4,
   "ci95": [
-   41.6,
-   53.6
+   41.5,
+   53.4
   ]
  },
  "ats_model": {
-  "wins": 130,
-  "losses": 135,
-  "n": 265,
-  "hit_rate": 49.1,
+  "wins": 133,
+  "losses": 137,
+  "n": 270,
+  "hit_rate": 49.3,
   "ci95": [
-   43.1,
-   55.0
+   43.3,
+   55.2
   ]
  },
  "ats_shadow_value": {
@@ -78,61 +78,61 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 182,
-   "losses": 81,
-   "n": 263,
-   "hit_rate": 69.2,
+   "wins": 184,
+   "losses": 84,
+   "n": 268,
+   "hit_rate": 68.7,
    "ci95": [
-    63.4,
-    74.5
+    62.9,
+    73.9
    ]
   },
   "model_when_disagreeing": {
-   "wins": 18,
-   "losses": 28,
-   "n": 46,
-   "hit_rate": 39.1,
+   "wins": 19,
+   "losses": 29,
+   "n": 48,
+   "hit_rate": 39.6,
    "ci95": [
-    26.4,
-    53.5
+    27.0,
+    53.7
    ]
   },
-  "n_prob": 265,
-  "logloss_model": 0.6494,
-  "logloss_market": 0.5785,
-  "brier_model": 0.221,
-  "brier_market": 0.1982
+  "n_prob": 270,
+  "logloss_model": 0.6538,
+  "logloss_market": 0.5845,
+  "brier_model": 0.223,
+  "brier_market": 0.2007
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
-   "wins": 51,
-   "losses": 17,
-   "n": 68,
-   "hit_rate": 75.0,
+   "wins": 52,
+   "losses": 18,
+   "n": 70,
+   "hit_rate": 74.3,
    "ci95": [
-    63.6,
-    83.8
+    63.0,
+    83.1
    ]
   },
   "flat": {
    "wins": 72,
-   "losses": 38,
-   "n": 110,
-   "hit_rate": 65.5,
+   "losses": 40,
+   "n": 112,
+   "hit_rate": 64.3,
    "ci95": [
-    56.2,
-    73.7
+    55.1,
+    72.6
    ]
   },
   "against": {
-   "wins": 51,
+   "wins": 52,
    "losses": 36,
-   "n": 87,
-   "hit_rate": 58.6,
+   "n": 88,
+   "hit_rate": 59.1,
    "ci95": [
-    48.1,
-    68.4
+    48.6,
+    68.8
    ]
   }
  },
@@ -140,22 +140,22 @@
   "min_points": 1.5,
   "late_side": {
    "wins": 25,
-   "losses": 33,
-   "n": 58,
-   "hit_rate": 43.1,
+   "losses": 34,
+   "n": 59,
+   "hit_rate": 42.4,
    "ci95": [
-    31.2,
-    55.9
+    30.6,
+    55.1
    ]
   },
   "fade": {
-   "wins": 33,
+   "wins": 34,
    "losses": 25,
-   "n": 58,
-   "hit_rate": 56.9,
+   "n": 59,
+   "hit_rate": 57.6,
    "ci95": [
-    44.1,
-    68.8
+    44.9,
+    69.4
    ]
   },
   "forward": {
@@ -164,22 +164,22 @@
    "ci_lower_pct": 52.4,
    "late_side": {
     "wins": 8,
-    "losses": 1,
-    "n": 9,
-    "hit_rate": 88.9,
+    "losses": 2,
+    "n": 10,
+    "hit_rate": 80.0,
     "ci95": [
-     56.5,
-     98.0
+     49.0,
+     94.3
     ]
    },
    "fade": {
-    "wins": 1,
+    "wins": 2,
     "losses": 8,
-    "n": 9,
-    "hit_rate": 11.1,
+    "n": 10,
+    "hit_rate": 20.0,
     "ci95": [
-     2.0,
-     43.5
+     5.7,
+     51.0
     ]
    },
    "met": false
@@ -648,46 +648,54 @@
     "to": 2.5,
     "late_side": "away",
     "late_side_covered": true
+   },
+   {
+    "date": "2026-11-28",
+    "game": "Indiana Pacers @ Chicago Bulls",
+    "from": 3.5,
+    "to": -1.5,
+    "late_side": "away",
+    "late_side_covered": false
    }
   ]
  },
- "pending_games": 4,
+ "pending_games": 10,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 282,
-   "graded_games": 265,
+   "frozen_games": 286,
+   "graded_games": 270,
    "settled_without_prediction": 16,
    "game_dates": 38,
    "ml": {
-    "wins": 174,
-    "losses": 91,
-    "n": 265,
-    "hit_rate": 65.7,
+    "wins": 176,
+    "losses": 94,
+    "n": 270,
+    "hit_rate": 65.2,
     "ci95": [
-     59.8,
-     71.1
+     59.3,
+     70.6
     ]
    },
    "ou": {
-    "wins": 126,
-    "losses": 139,
-    "n": 265,
-    "hit_rate": 47.5,
+    "wins": 128,
+    "losses": 142,
+    "n": 270,
+    "hit_rate": 47.4,
     "ci95": [
-     41.6,
-     53.6
+     41.5,
+     53.4
     ]
    },
    "ats_model": {
-    "wins": 130,
-    "losses": 135,
-    "n": 265,
-    "hit_rate": 49.1,
+    "wins": 133,
+    "losses": 137,
+    "n": 270,
+    "hit_rate": 49.3,
     "ci95": [
-     43.1,
-     55.0
+     43.3,
+     55.2
     ]
    },
    "ats_shadow_value": {
@@ -732,61 +740,61 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 182,
-     "losses": 81,
-     "n": 263,
-     "hit_rate": 69.2,
+     "wins": 184,
+     "losses": 84,
+     "n": 268,
+     "hit_rate": 68.7,
      "ci95": [
-      63.4,
-      74.5
+      62.9,
+      73.9
      ]
     },
     "model_when_disagreeing": {
-     "wins": 18,
-     "losses": 28,
-     "n": 46,
-     "hit_rate": 39.1,
+     "wins": 19,
+     "losses": 29,
+     "n": 48,
+     "hit_rate": 39.6,
      "ci95": [
-      26.4,
-      53.5
+      27.0,
+      53.7
      ]
     },
-    "n_prob": 265,
-    "logloss_model": 0.6494,
-    "logloss_market": 0.5785,
-    "brier_model": 0.221,
-    "brier_market": 0.1982
+    "n_prob": 270,
+    "logloss_model": 0.6538,
+    "logloss_market": 0.5845,
+    "brier_model": 0.223,
+    "brier_market": 0.2007
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
-     "wins": 51,
-     "losses": 17,
-     "n": 68,
-     "hit_rate": 75.0,
+     "wins": 52,
+     "losses": 18,
+     "n": 70,
+     "hit_rate": 74.3,
      "ci95": [
-      63.6,
-      83.8
+      63.0,
+      83.1
      ]
     },
     "flat": {
      "wins": 72,
-     "losses": 38,
-     "n": 110,
-     "hit_rate": 65.5,
+     "losses": 40,
+     "n": 112,
+     "hit_rate": 64.3,
      "ci95": [
-      56.2,
-      73.7
+      55.1,
+      72.6
      ]
     },
     "against": {
-     "wins": 51,
+     "wins": 52,
      "losses": 36,
-     "n": 87,
-     "hit_rate": 58.6,
+     "n": 88,
+     "hit_rate": 59.1,
      "ci95": [
-      48.1,
-      68.4
+      48.6,
+      68.8
      ]
     }
    },
@@ -794,22 +802,22 @@
     "min_points": 1.5,
     "late_side": {
      "wins": 25,
-     "losses": 33,
-     "n": 58,
-     "hit_rate": 43.1,
+     "losses": 34,
+     "n": 59,
+     "hit_rate": 42.4,
      "ci95": [
-      31.2,
-      55.9
+      30.6,
+      55.1
      ]
     },
     "fade": {
-     "wins": 33,
+     "wins": 34,
      "losses": 25,
-     "n": 58,
-     "hit_rate": 56.9,
+     "n": 59,
+     "hit_rate": 57.6,
      "ci95": [
-      44.1,
-      68.8
+      44.9,
+      69.4
      ]
     },
     "forward": {
@@ -818,22 +826,22 @@
      "ci_lower_pct": 52.4,
      "late_side": {
       "wins": 8,
-      "losses": 1,
-      "n": 9,
-      "hit_rate": 88.9,
+      "losses": 2,
+      "n": 10,
+      "hit_rate": 80.0,
       "ci95": [
-       56.5,
-       98.0
+       49.0,
+       94.3
       ]
      },
      "fade": {
-      "wins": 1,
+      "wins": 2,
       "losses": 8,
-      "n": 9,
-      "hit_rate": 11.1,
+      "n": 10,
+      "hit_rate": 20.0,
       "ci95": [
-       2.0,
-       43.5
+       5.7,
+       51.0
       ]
      },
      "met": false
@@ -1302,6 +1310,14 @@
       "to": 2.5,
       "late_side": "away",
       "late_side_covered": true
+     },
+     {
+      "date": "2026-11-28",
+      "game": "Indiana Pacers @ Chicago Bulls",
+      "from": 3.5,
+      "to": -1.5,
+      "late_side": "away",
+      "late_side_covered": false
      }
     ]
    }
@@ -1328,8 +1344,8 @@
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 265,
-   "ci_lower": 41.6,
+   "n": 270,
+   "ci_lower": 41.5,
    "met": false
   }
  },
@@ -1349,5 +1365,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-11-29T06:02:10"
+ "generated_at": "2026-11-29T15:01:58"
 }
