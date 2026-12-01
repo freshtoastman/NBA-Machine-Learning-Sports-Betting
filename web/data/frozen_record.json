@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 296,
- "graded_games": 280,
+ "frozen_games": 303,
+ "graded_games": 287,
  "settled_without_prediction": 16,
- "game_dates": 39,
+ "game_dates": 40,
  "ml": {
-  "wins": 180,
-  "losses": 100,
-  "n": 280,
-  "hit_rate": 64.3,
+  "wins": 184,
+  "losses": 103,
+  "n": 287,
+  "hit_rate": 64.1,
   "ci95": [
-   58.5,
-   69.7
+   58.4,
+   69.4
   ]
  },
  "ou": {
-  "wins": 133,
-  "losses": 147,
-  "n": 280,
-  "hit_rate": 47.5,
+  "wins": 137,
+  "losses": 150,
+  "n": 287,
+  "hit_rate": 47.7,
   "ci95": [
-   41.7,
-   53.3
+   42.0,
+   53.5
   ]
  },
  "ats_model": {
-  "wins": 137,
-  "losses": 143,
-  "n": 280,
-  "hit_rate": 48.9,
+  "wins": 139,
+  "losses": 148,
+  "n": 287,
+  "hit_rate": 48.4,
   "ci95": [
-   43.1,
-   54.8
+   42.7,
+   54.2
   ]
  },
  "ats_shadow_value": {
@@ -47,14 +47,14 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 50,
-  "roi_pct": -8.0,
+  "n": 52,
+  "roi_pct": -9.1,
   "ci95": [
-   -27.0,
-   11.0
+   -27.7,
+   9.6
   ],
-  "wins": 33,
-  "losses": 17
+  "wins": 34,
+  "losses": 18
  },
  "ml_shadow_golden_roi": {
   "n": 19,
@@ -78,30 +78,30 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 189,
-   "losses": 88,
-   "n": 277,
-   "hit_rate": 68.2,
+   "wins": 195,
+   "losses": 89,
+   "n": 284,
+   "hit_rate": 68.7,
    "ci95": [
-    62.5,
-    73.4
+    63.0,
+    73.8
    ]
   },
   "model_when_disagreeing": {
    "wins": 19,
-   "losses": 30,
-   "n": 49,
-   "hit_rate": 38.8,
+   "losses": 32,
+   "n": 51,
+   "hit_rate": 37.3,
    "ci95": [
-    26.4,
-    52.8
+    25.3,
+    51.0
    ]
   },
-  "n_prob": 280,
-  "logloss_model": 0.6536,
-  "logloss_market": 0.5867,
-  "brier_model": 0.2236,
-  "brier_market": 0.2018
+  "n_prob": 287,
+  "logloss_model": 0.6627,
+  "logloss_market": 0.5881,
+  "brier_model": 0.2254,
+  "brier_market": 0.2023
  },
  "ml_by_line_move": {
   "min_points": 1.0,
@@ -116,46 +116,46 @@
    ]
   },
   "flat": {
-   "wins": 73,
-   "losses": 41,
-   "n": 114,
-   "hit_rate": 64.0,
+   "wins": 75,
+   "losses": 43,
+   "n": 118,
+   "hit_rate": 63.6,
    "ci95": [
-    54.9,
-    72.3
+    54.6,
+    71.7
    ]
   },
   "against": {
-   "wins": 53,
-   "losses": 40,
-   "n": 93,
-   "hit_rate": 57.0,
+   "wins": 55,
+   "losses": 41,
+   "n": 96,
+   "hit_rate": 57.3,
    "ci95": [
-    46.8,
-    66.6
+    47.3,
+    66.7
    ]
   }
  },
  "spread_move_ats": {
   "min_points": 1.5,
   "late_side": {
-   "wins": 25,
+   "wins": 26,
    "losses": 35,
-   "n": 60,
-   "hit_rate": 41.7,
+   "n": 61,
+   "hit_rate": 42.6,
    "ci95": [
-    30.1,
-    54.3
+    31.0,
+    55.1
    ]
   },
   "fade": {
    "wins": 35,
-   "losses": 25,
-   "n": 60,
-   "hit_rate": 58.3,
+   "losses": 26,
+   "n": 61,
+   "hit_rate": 57.4,
    "ci95": [
-    45.7,
-    69.9
+    44.9,
+    69.0
    ]
   },
   "forward": {
@@ -163,23 +163,23 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "late_side": {
-    "wins": 8,
+    "wins": 9,
     "losses": 3,
-    "n": 11,
-    "hit_rate": 72.7,
+    "n": 12,
+    "hit_rate": 75.0,
     "ci95": [
-     43.4,
-     90.3
+     46.8,
+     91.1
     ]
    },
    "fade": {
     "wins": 3,
-    "losses": 8,
-    "n": 11,
-    "hit_rate": 27.3,
+    "losses": 9,
+    "n": 12,
+    "hit_rate": 25.0,
     "ci95": [
-     9.7,
-     56.6
+     8.9,
+     53.2
     ]
    },
    "met": false
@@ -664,46 +664,54 @@
     "to": 12.5,
     "late_side": "home",
     "late_side_covered": false
+   },
+   {
+    "date": "2026-11-30",
+    "game": "San Antonio Spurs @ Milwaukee Bucks",
+    "from": -12.5,
+    "to": -8.5,
+    "late_side": "home",
+    "late_side_covered": true
    }
   ]
  },
- "pending_games": 7,
+ "pending_games": 8,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 296,
-   "graded_games": 280,
+   "frozen_games": 303,
+   "graded_games": 287,
    "settled_without_prediction": 16,
-   "game_dates": 39,
+   "game_dates": 40,
    "ml": {
-    "wins": 180,
-    "losses": 100,
-    "n": 280,
-    "hit_rate": 64.3,
+    "wins": 184,
+    "losses": 103,
+    "n": 287,
+    "hit_rate": 64.1,
     "ci95": [
-     58.5,
-     69.7
+     58.4,
+     69.4
     ]
    },
    "ou": {
-    "wins": 133,
-    "losses": 147,
-    "n": 280,
-    "hit_rate": 47.5,
+    "wins": 137,
+    "losses": 150,
+    "n": 287,
+    "hit_rate": 47.7,
     "ci95": [
-     41.7,
-     53.3
+     42.0,
+     53.5
     ]
    },
    "ats_model": {
-    "wins": 137,
-    "losses": 143,
-    "n": 280,
-    "hit_rate": 48.9,
+    "wins": 139,
+    "losses": 148,
+    "n": 287,
+    "hit_rate": 48.4,
     "ci95": [
-     43.1,
-     54.8
+     42.7,
+     54.2
     ]
    },
    "ats_shadow_value": {
@@ -717,14 +725,14 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 50,
-    "roi_pct": -8.0,
+    "n": 52,
+    "roi_pct": -9.1,
     "ci95": [
-     -27.0,
-     11.0
+     -27.7,
+     9.6
     ],
-    "wins": 33,
-    "losses": 17
+    "wins": 34,
+    "losses": 18
    },
    "ml_shadow_golden_roi": {
     "n": 19,
@@ -748,30 +756,30 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 189,
-     "losses": 88,
-     "n": 277,
-     "hit_rate": 68.2,
+     "wins": 195,
+     "losses": 89,
+     "n": 284,
+     "hit_rate": 68.7,
      "ci95": [
-      62.5,
-      73.4
+      63.0,
+      73.8
      ]
     },
     "model_when_disagreeing": {
      "wins": 19,
-     "losses": 30,
-     "n": 49,
-     "hit_rate": 38.8,
+     "losses": 32,
+     "n": 51,
+     "hit_rate": 37.3,
      "ci95": [
-      26.4,
-      52.8
+      25.3,
+      51.0
      ]
     },
-    "n_prob": 280,
-    "logloss_model": 0.6536,
-    "logloss_market": 0.5867,
-    "brier_model": 0.2236,
-    "brier_market": 0.2018
+    "n_prob": 287,
+    "logloss_model": 0.6627,
+    "logloss_market": 0.5881,
+    "brier_model": 0.2254,
+    "brier_market": 0.2023
    },
    "ml_by_line_move": {
     "min_points": 1.0,
@@ -786,46 +794,46 @@
      ]
     },
     "flat": {
-     "wins": 73,
-     "losses": 41,
-     "n": 114,
-     "hit_rate": 64.0,
+     "wins": 75,
+     "losses": 43,
+     "n": 118,
+     "hit_rate": 63.6,
      "ci95": [
-      54.9,
-      72.3
+      54.6,
+      71.7
      ]
     },
     "against": {
-     "wins": 53,
-     "losses": 40,
-     "n": 93,
-     "hit_rate": 57.0,
+     "wins": 55,
+     "losses": 41,
+     "n": 96,
+     "hit_rate": 57.3,
      "ci95": [
-      46.8,
-      66.6
+      47.3,
+      66.7
      ]
     }
    },
    "spread_move_ats": {
     "min_points": 1.5,
     "late_side": {
-     "wins": 25,
+     "wins": 26,
      "losses": 35,
-     "n": 60,
-     "hit_rate": 41.7,
+     "n": 61,
+     "hit_rate": 42.6,
      "ci95": [
-      30.1,
-      54.3
+      31.0,
+      55.1
      ]
     },
     "fade": {
      "wins": 35,
-     "losses": 25,
-     "n": 60,
-     "hit_rate": 58.3,
+     "losses": 26,
+     "n": 61,
+     "hit_rate": 57.4,
      "ci95": [
-      45.7,
-      69.9
+      44.9,
+      69.0
      ]
     },
     "forward": {
@@ -833,23 +841,23 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "late_side": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "n": 11,
-      "hit_rate": 72.7,
+      "n": 12,
+      "hit_rate": 75.0,
       "ci95": [
-       43.4,
-       90.3
+       46.8,
+       91.1
       ]
      },
      "fade": {
       "wins": 3,
-      "losses": 8,
-      "n": 11,
-      "hit_rate": 27.3,
+      "losses": 9,
+      "n": 12,
+      "hit_rate": 25.0,
       "ci95": [
-       9.7,
-       56.6
+       8.9,
+       53.2
       ]
      },
      "met": false
@@ -1334,6 +1342,14 @@
       "to": 12.5,
       "late_side": "home",
       "late_side_covered": false
+     },
+     {
+      "date": "2026-11-30",
+      "game": "San Antonio Spurs @ Milwaukee Bucks",
+      "from": -12.5,
+      "to": -8.5,
+      "late_side": "home",
+      "late_side_covered": true
      }
     ]
    }
@@ -1352,16 +1368,16 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 50,
-   "roi_ci_lower": -27.0,
+   "n": 52,
+   "roi_ci_lower": -27.7,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 280,
-   "ci_lower": 41.7,
+   "n": 287,
+   "ci_lower": 42.0,
    "met": false
   }
  },
@@ -1381,5 +1397,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-01T06:02:23"
+ "generated_at": "2026-12-01T15:02:06"
 }
