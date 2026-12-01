@@ -1,7 +1,7 @@
 {
  "date": "2026-11-24",
  "is_today": false,
- "exported_at": "2026-12-01T15:02:05+08:00",
+ "exported_at": "2026-12-01T16:07:33+08:00",
  "summary": {
   "games": 3,
   "model_games": 3,
@@ -537,11 +537,11 @@
     "officials": [
      {
       "name": "Ben Taylor",
-      "games": 103,
-      "home_cover_pct": 48.5,
+      "games": 104,
+      "home_cover_pct": 48.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.8439
+      "p_value": 0.7688
      },
      {
       "name": "Marat Kogut",
@@ -560,7 +560,7 @@
       "p_value": 0.1263
      }
     ],
-    "avg_home_cover_pct": 45.4,
+    "avg_home_cover_pct": 45.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1231,11 +1231,11 @@
      },
      {
       "name": "Andy Nagy",
-      "games": 144,
-      "home_cover_pct": 44.4,
+      "games": 145,
+      "home_cover_pct": 44.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.2112
+      "p_value": 0.1837
      },
      {
       "name": "Nate Green",
@@ -1246,7 +1246,7 @@
       "p_value": 0.8592
      }
     ],
-    "avg_home_cover_pct": 47.3,
+    "avg_home_cover_pct": 47.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1886,11 +1886,11 @@
     "officials": [
      {
       "name": "John Goble",
-      "games": 149,
-      "home_cover_pct": 55.7,
+      "games": 150,
+      "home_cover_pct": 56.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.1898
+      "p_value": 0.1649
      },
      {
       "name": "Karl Lane",
@@ -1909,7 +1909,7 @@
       "p_value": 0.4437
      }
     ],
-    "avg_home_cover_pct": 52.5,
+    "avg_home_cover_pct": 52.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
