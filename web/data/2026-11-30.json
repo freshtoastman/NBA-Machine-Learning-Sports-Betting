@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "is_today": false,
- "exported_at": "2026-12-02T15:02:00+08:00",
+ "exported_at": "2026-12-02T22:06:44+08:00",
  "summary": {
   "games": 7,
   "model_games": 7,
@@ -545,11 +545,11 @@
      },
      {
       "name": "Mitchell Ervin",
-      "games": 158,
-      "home_cover_pct": 56.3,
+      "games": 159,
+      "home_cover_pct": 56.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.1304
+      "p_value": 0.1124
      },
      {
       "name": "Derrick Collins",
@@ -560,7 +560,7 @@
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 52.1,
+    "avg_home_cover_pct": 52.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

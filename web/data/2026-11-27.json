@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "is_today": false,
- "exported_at": "2026-12-02T15:02:01+08:00",
+ "exported_at": "2026-12-02T22:06:45+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -1205,11 +1205,11 @@
      },
      {
       "name": "Eric Dalen",
-      "games": 135,
-      "home_cover_pct": 54.1,
+      "games": 136,
+      "home_cover_pct": 54.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.3895
+      "p_value": 0.3456
      },
      {
       "name": "Rodney Mott",
@@ -1220,7 +1220,7 @@
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2553,22 +2553,22 @@
      },
      {
       "name": "Robert Hussey",
-      "games": 107,
-      "home_cover_pct": 48.6,
+      "games": 108,
+      "home_cover_pct": 49.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.8468
+      "p_value": 0.9234
      },
      {
       "name": "Jenna Reneau",
-      "games": 52,
-      "home_cover_pct": 38.5,
+      "games": 53,
+      "home_cover_pct": 37.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.1263
+      "p_value": 0.0984
      }
     ],
-    "avg_home_cover_pct": 45.1,
+    "avg_home_cover_pct": 45.0,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3214,11 +3214,11 @@
     "officials": [
      {
       "name": "Mitchell Ervin",
-      "games": 158,
-      "home_cover_pct": 56.3,
+      "games": 159,
+      "home_cover_pct": 56.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.1304
+      "p_value": 0.1124
      },
      {
       "name": "Karl Lane",
@@ -3237,7 +3237,7 @@
       "p_value": 0.5984
      }
     ],
-    "avg_home_cover_pct": 50.3,
+    "avg_home_cover_pct": 50.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4569,19 +4569,19 @@
     "officials": [
      {
       "name": "Kevin Scott",
-      "games": 153,
-      "home_cover_pct": 47.1,
+      "games": 154,
+      "home_cover_pct": 46.8,
       "significant": false,
       "direction": null,
-      "p_value": 0.5179
+      "p_value": 0.4684
      },
      {
       "name": "John Butler",
-      "games": 140,
-      "home_cover_pct": 49.3,
+      "games": 141,
+      "home_cover_pct": 48.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.9327
+      "p_value": 0.8663
      },
      {
       "name": "Leon Wood",
@@ -4592,7 +4592,7 @@
       "p_value": 0.766
      }
     ],
-    "avg_home_cover_pct": 47.7,
+    "avg_home_cover_pct": 47.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -5899,11 +5899,11 @@
     "officials": [
      {
       "name": "Bill Kennedy",
-      "games": 97,
-      "home_cover_pct": 47.4,
+      "games": 98,
+      "home_cover_pct": 46.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.6849
+      "p_value": 0.6137
      },
      {
       "name": "Ray Acosta",
@@ -5922,7 +5922,7 @@
       "p_value": 0.2631
      }
     ],
-    "avg_home_cover_pct": 47.0,
+    "avg_home_cover_pct": 46.9,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -6576,30 +6576,30 @@
     "officials": [
      {
       "name": "Curtis Blair",
-      "games": 146,
-      "home_cover_pct": 50.7,
+      "games": 147,
+      "home_cover_pct": 50.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.9341
+      "p_value": 1.0
      },
      {
       "name": "Sha'Rae Mitchell",
-      "games": 89,
-      "home_cover_pct": 50.6,
+      "games": 90,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      },
      {
       "name": "Jenna Schroeder",
-      "games": 113,
-      "home_cover_pct": 54.9,
+      "games": 114,
+      "home_cover_pct": 54.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.3469
+      "p_value": 0.3994
      }
     ],
-    "avg_home_cover_pct": 52.1,
+    "avg_home_cover_pct": 51.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
