@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "is_today": false,
- "exported_at": "2026-12-03T15:01:55+08:00",
+ "exported_at": "2026-12-03T22:06:33+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -537,22 +537,22 @@
     "officials": [
      {
       "name": "Scott Foster",
-      "games": 139,
-      "home_cover_pct": 47.5,
+      "games": 140,
+      "home_cover_pct": 47.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.611
+      "p_value": 0.6728
      },
      {
       "name": "Jacyn Goble",
-      "games": 154,
-      "home_cover_pct": 50.0,
+      "games": 155,
+      "home_cover_pct": 50.3,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 48.8,
+    "avg_home_cover_pct": 49.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1205,22 +1205,22 @@
      },
      {
       "name": "Eric Dalen",
-      "games": 136,
-      "home_cover_pct": 54.4,
+      "games": 137,
+      "home_cover_pct": 54.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.3456
+      "p_value": 0.393
      },
      {
       "name": "Rodney Mott",
-      "games": 101,
-      "home_cover_pct": 50.5,
+      "games": 102,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 50.5,
+    "avg_home_cover_pct": 50.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1854,19 +1854,19 @@
     "officials": [
      {
       "name": "James Capers",
-      "games": 132,
-      "home_cover_pct": 53.8,
+      "games": 133,
+      "home_cover_pct": 54.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.4335
+      "p_value": 0.386
      },
      {
       "name": "Tre Maddox",
-      "games": 127,
-      "home_cover_pct": 50.4,
+      "games": 128,
+      "home_cover_pct": 50.8,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.9296
      },
      {
       "name": "Scott Twardoski",
@@ -1877,7 +1877,7 @@
       "p_value": 0.5195
      }
     ],
-    "avg_home_cover_pct": 52.5,
+    "avg_home_cover_pct": 52.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2545,11 +2545,11 @@
     "officials": [
      {
       "name": "Ben Taylor",
-      "games": 104,
-      "home_cover_pct": 48.1,
+      "games": 105,
+      "home_cover_pct": 47.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.7688
+      "p_value": 0.6965
      },
      {
       "name": "Robert Hussey",
@@ -2561,14 +2561,14 @@
      },
      {
       "name": "Jenna Reneau",
-      "games": 53,
-      "home_cover_pct": 37.7,
+      "games": 54,
+      "home_cover_pct": 37.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.0984
+      "p_value": 0.0759
      }
     ],
-    "avg_home_cover_pct": 45.0,
+    "avg_home_cover_pct": 44.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3222,11 +3222,11 @@
      },
      {
       "name": "Karl Lane",
-      "games": 136,
-      "home_cover_pct": 47.8,
+      "games": 137,
+      "home_cover_pct": 48.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.6683
+      "p_value": 0.7327
      },
      {
       "name": "Che Flores",
@@ -3237,7 +3237,7 @@
       "p_value": 0.5984
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3906,14 +3906,14 @@
      },
      {
       "name": "Brandon Schwab",
-      "games": 115,
-      "home_cover_pct": 48.7,
+      "games": 116,
+      "home_cover_pct": 49.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.8522
+      "p_value": 0.9261
      }
     ],
-    "avg_home_cover_pct": 51.4,
+    "avg_home_cover_pct": 51.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -5223,11 +5223,11 @@
     "officials": [
      {
       "name": "John Goble",
-      "games": 150,
-      "home_cover_pct": 56.0,
+      "games": 151,
+      "home_cover_pct": 55.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.1649
+      "p_value": 0.1927
      },
      {
       "name": "Andy Nagy",
@@ -5239,14 +5239,14 @@
      },
      {
       "name": "Aaron Smith",
-      "games": 51,
-      "home_cover_pct": 60.8,
+      "games": 52,
+      "home_cover_pct": 61.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.1608
+      "p_value": 0.1263
      }
     ],
-    "avg_home_cover_pct": 53.6,
+    "avg_home_cover_pct": 53.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -5907,19 +5907,19 @@
      },
      {
       "name": "Ray Acosta",
-      "games": 160,
-      "home_cover_pct": 49.4,
+      "games": 161,
+      "home_cover_pct": 49.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.937
+      "p_value": 1.0
      },
      {
       "name": "CJ Washington",
-      "games": 115,
-      "home_cover_pct": 44.3,
+      "games": 116,
+      "home_cover_pct": 44.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.2631
+      "p_value": 0.2273
      }
     ],
     "avg_home_cover_pct": 46.9,
@@ -7241,14 +7241,14 @@
      },
      {
       "name": "Derrick Collins",
-      "games": 91,
-      "home_cover_pct": 49.5,
+      "games": 92,
+      "home_cover_pct": 48.9,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.917
      }
     ],
-    "avg_home_cover_pct": 50.0,
+    "avg_home_cover_pct": 49.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

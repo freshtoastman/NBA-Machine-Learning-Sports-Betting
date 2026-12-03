@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "is_today": false,
- "exported_at": "2026-12-03T15:01:54+08:00",
+ "exported_at": "2026-12-03T22:06:32+08:00",
  "summary": {
   "games": 7,
   "model_games": 7,
@@ -537,11 +537,11 @@
     "officials": [
      {
       "name": "Sean Wright",
-      "games": 139,
-      "home_cover_pct": 50.4,
+      "games": 140,
+      "home_cover_pct": 50.7,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.9327
      },
      {
       "name": "Mitchell Ervin",
@@ -553,14 +553,14 @@
      },
      {
       "name": "Derrick Collins",
-      "games": 91,
-      "home_cover_pct": 49.5,
+      "games": 92,
+      "home_cover_pct": 48.9,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.917
      }
     ],
-    "avg_home_cover_pct": 52.2,
+    "avg_home_cover_pct": 52.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1179,30 +1179,30 @@
     "officials": [
      {
       "name": "John Goble",
-      "games": 150,
-      "home_cover_pct": 56.0,
+      "games": 151,
+      "home_cover_pct": 55.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.1649
+      "p_value": 0.1927
      },
      {
       "name": "Dedric Taylor",
-      "games": 91,
-      "home_cover_pct": 50.5,
+      "games": 92,
+      "home_cover_pct": 51.1,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.917
      },
      {
       "name": "Rodney Mott",
-      "games": 101,
-      "home_cover_pct": 50.5,
+      "games": 102,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 52.3,
+    "avg_home_cover_pct": 52.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1823,11 +1823,11 @@
     "officials": [
      {
       "name": "Ben Taylor",
-      "games": 104,
-      "home_cover_pct": 48.1,
+      "games": 105,
+      "home_cover_pct": 47.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.7688
+      "p_value": 0.6965
      },
      {
       "name": "Ed Malloy",
@@ -1846,7 +1846,7 @@
       "p_value": 0.9022
      }
     ],
-    "avg_home_cover_pct": 50.5,
+    "avg_home_cover_pct": 50.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2504,11 +2504,11 @@
      },
      {
       "name": "Aaron Smith",
-      "games": 51,
-      "home_cover_pct": 60.8,
+      "games": 52,
+      "home_cover_pct": 61.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.1608
+      "p_value": 0.1263
      },
      {
       "name": "Dannica Baroody",
@@ -2519,7 +2519,7 @@
       "p_value": 0.6655
      }
     ],
-    "avg_home_cover_pct": 53.9,
+    "avg_home_cover_pct": 54.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3145,8 +3145,8 @@
     "officials": [
      {
       "name": "Jacyn Goble",
-      "games": 154,
-      "home_cover_pct": 50.0,
+      "games": 155,
+      "home_cover_pct": 50.3,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -3161,14 +3161,14 @@
      },
      {
       "name": "Jonathan Sterling",
-      "games": 107,
-      "home_cover_pct": 56.1,
+      "games": 108,
+      "home_cover_pct": 56.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.2459
+      "p_value": 0.2108
      }
     ],
-    "avg_home_cover_pct": 50.1,
+    "avg_home_cover_pct": 50.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3798,22 +3798,22 @@
     "officials": [
      {
       "name": "James Capers",
-      "games": 132,
-      "home_cover_pct": 53.8,
+      "games": 133,
+      "home_cover_pct": 54.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.4335
+      "p_value": 0.386
      },
      {
       "name": "JB DeRosa",
-      "games": 131,
-      "home_cover_pct": 55.0,
+      "games": 132,
+      "home_cover_pct": 54.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.2944
+      "p_value": 0.3384
      }
     ],
-    "avg_home_cover_pct": 54.4,
+    "avg_home_cover_pct": 54.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4504,14 +4504,14 @@
      },
      {
       "name": "Phenizee Ransom",
-      "games": 128,
-      "home_cover_pct": 39.8,
+      "games": 129,
+      "home_cover_pct": 40.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.0267
+      "p_value": 0.0342
      }
     ],
-    "avg_home_cover_pct": 47.5,
+    "avg_home_cover_pct": 47.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
