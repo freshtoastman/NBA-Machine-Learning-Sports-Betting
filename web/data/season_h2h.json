@@ -585,6 +585,16 @@
     "home_score": 112,
     "away_score": 111,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-04",
+    "home": "Dallas Mavericks",
+    "away": "San Antonio Spurs",
+    "spread": -8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Atlanta Hawks:Houston Rockets": [
@@ -2714,7 +2724,7 @@
     "date": "2026-12-03",
     "home": "Chicago Bulls",
     "away": "Cleveland Cavaliers",
-    "spread": -3.5,
+    "spread": -4.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3723,6 +3733,18 @@
     "home_score": null,
     "away_score": null,
     "ats_result": "away"
+   }
+  ],
+  "Atlanta Hawks:Philadelphia 76ers": [
+   {
+    "date": "2026-12-04",
+    "home": "Atlanta Hawks",
+    "away": "Philadelphia 76ers",
+    "spread": -1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ]
  }
