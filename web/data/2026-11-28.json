@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "is_today": false,
- "exported_at": "2026-12-04T15:01:57+08:00",
+ "exported_at": "2026-12-05T06:02:08+08:00",
  "summary": {
   "games": 5,
   "model_games": 5,
@@ -537,11 +537,11 @@
     "officials": [
      {
       "name": "Brent Barnaky",
-      "games": 154,
-      "home_cover_pct": 46.8,
+      "games": 155,
+      "home_cover_pct": 46.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.4684
+      "p_value": 0.4219
      },
      {
       "name": "Sean Corbin",
@@ -560,7 +560,7 @@
       "p_value": 0.2108
      }
     ],
-    "avg_home_cover_pct": 52.4,
+    "avg_home_cover_pct": 52.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3169,14 +3169,14 @@
      },
      {
       "name": "Phenizee Ransom",
-      "games": 129,
-      "home_cover_pct": 40.3,
+      "games": 130,
+      "home_cover_pct": 40.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.0342
+      "p_value": 0.0279
      }
     ],
-    "avg_home_cover_pct": 48.3,
+    "avg_home_cover_pct": 48.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

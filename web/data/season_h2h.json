@@ -11,6 +11,16 @@
     "home_score": 121,
     "away_score": 113,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-05",
+    "home": "Detroit Pistons",
+    "away": "Boston Celtics",
+    "spread": -2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "New York Knicks:Philadelphia 76ers": [
@@ -1228,6 +1238,16 @@
     "win_margin": -21,
     "home_score": 103,
     "away_score": 124,
+    "ats_result": "away"
+   },
+   {
+    "date": "2026-12-05",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "spread": 4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "away"
    }
   ],

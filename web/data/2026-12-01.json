@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "is_today": false,
- "exported_at": "2026-12-04T15:01:56+08:00",
+ "exported_at": "2026-12-05T06:02:07+08:00",
  "summary": {
   "games": 8,
   "model_games": 8,
@@ -3178,8 +3178,8 @@
      },
      {
       "name": "Sha'Rae Mitchell",
-      "games": 90,
-      "home_cover_pct": 50.0,
+      "games": 91,
+      "home_cover_pct": 49.5,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -3193,7 +3193,7 @@
       "p_value": 0.2082
      }
     ],
-    "avg_home_cover_pct": 46.0,
+    "avg_home_cover_pct": 45.9,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3844,8 +3844,8 @@
      },
      {
       "name": "Mark Lindsay",
-      "games": 153,
-      "home_cover_pct": 50.3,
+      "games": 154,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -3859,7 +3859,7 @@
       "p_value": 0.0759
      }
     ],
-    "avg_home_cover_pct": 44.7,
+    "avg_home_cover_pct": 44.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
