@@ -1349,9 +1349,9 @@
     "home": "Portland Trail Blazers",
     "away": "Utah Jazz",
     "spread": 10.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 9,
+    "home_score": 118,
+    "away_score": 109,
     "ats_result": "away"
    }
   ],
@@ -2725,10 +2725,10 @@
     "home": "Chicago Bulls",
     "away": "Cleveland Cavaliers",
     "spread": -4.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -12,
+    "home_score": 104,
+    "away_score": 116,
+    "ats_result": "away"
    }
   ],
   "Brooklyn Nets:Philadelphia 76ers": [
@@ -3729,9 +3729,9 @@
     "home": "Miami Heat",
     "away": "Washington Wizards",
     "spread": 10.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 4,
+    "home_score": 125,
+    "away_score": 121,
     "ats_result": "away"
    }
   ],
