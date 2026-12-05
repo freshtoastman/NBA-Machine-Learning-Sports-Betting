@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "is_today": false,
- "exported_at": "2026-12-05T15:01:56+08:00",
+ "exported_at": "2026-12-06T06:02:19+08:00",
  "summary": {
   "games": 8,
   "model_games": 8,
@@ -3170,11 +3170,11 @@
     "officials": [
      {
       "name": "Tyler Ford",
-      "games": 155,
-      "home_cover_pct": 45.2,
+      "games": 156,
+      "home_cover_pct": 45.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.2607
+      "p_value": 0.2979
      },
      {
       "name": "Sha'Rae Mitchell",
@@ -3193,7 +3193,7 @@
       "p_value": 0.2082
      }
     ],
-    "avg_home_cover_pct": 45.9,
+    "avg_home_cover_pct": 46.0,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4501,11 +4501,11 @@
      },
      {
       "name": "Kevin Cutler",
-      "games": 146,
-      "home_cover_pct": 46.6,
+      "games": 147,
+      "home_cover_pct": 46.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.4565
+      "p_value": 0.5095
      },
      {
       "name": "Jenna Schroeder",
@@ -4516,7 +4516,7 @@
       "p_value": 0.3994
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

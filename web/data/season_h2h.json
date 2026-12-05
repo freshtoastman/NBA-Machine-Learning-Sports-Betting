@@ -16,7 +16,7 @@
     "date": "2026-12-05",
     "home": "Detroit Pistons",
     "away": "Boston Celtics",
-    "spread": -4.5,
+    "spread": -5.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -1317,6 +1317,16 @@
     "home_score": 122,
     "away_score": 124,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-06",
+    "home": "Minnesota Timberwolves",
+    "away": "LA Clippers",
+    "spread": 7.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Indiana Pacers:Miami Heat": [
@@ -2033,6 +2043,16 @@
     "home_score": 116,
     "away_score": 104,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-06",
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "spread": 9.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Portland Trail Blazers:San Antonio Spurs": [
@@ -3765,6 +3785,66 @@
     "home_score": 107,
     "away_score": 98,
     "ats_result": "home"
+   }
+  ],
+  "Milwaukee Bucks:Utah Jazz": [
+   {
+    "date": "2026-12-06",
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "spread": 3.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "New York Knicks:Washington Wizards": [
+   {
+    "date": "2026-12-06",
+    "home": "New York Knicks",
+    "away": "Washington Wizards",
+    "spread": 11.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Cleveland Cavaliers:Orlando Magic": [
+   {
+    "date": "2026-12-06",
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "spread": 2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Los Angeles Lakers:Oklahoma City Thunder": [
+   {
+    "date": "2026-12-06",
+    "home": "Oklahoma City Thunder",
+    "away": "Los Angeles Lakers",
+    "spread": -2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
+   }
+  ],
+  "Denver Nuggets:Sacramento Kings": [
+   {
+    "date": "2026-12-06",
+    "home": "Denver Nuggets",
+    "away": "Sacramento Kings",
+    "spread": 14.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ]
  }
