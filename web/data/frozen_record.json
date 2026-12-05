@@ -2,24 +2,24 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 325,
- "graded_games": 309,
+ "frozen_games": 327,
+ "graded_games": 311,
  "settled_without_prediction": 16,
- "game_dates": 43,
+ "game_dates": 44,
  "ml": {
-  "wins": 197,
+  "wins": 199,
   "losses": 112,
-  "n": 309,
-  "hit_rate": 63.8,
+  "n": 311,
+  "hit_rate": 64.0,
   "ci95": [
-   58.3,
-   68.9
+   58.5,
+   69.1
   ]
  },
  "ou": {
-  "wins": 148,
-  "losses": 161,
-  "n": 309,
+  "wins": 149,
+  "losses": 162,
+  "n": 311,
   "hit_rate": 47.9,
   "ci95": [
    42.4,
@@ -28,12 +28,12 @@
  },
  "ats_model": {
   "wins": 146,
-  "losses": 163,
-  "n": 309,
-  "hit_rate": 47.2,
+  "losses": 165,
+  "n": 311,
+  "hit_rate": 46.9,
   "ci95": [
-   41.8,
-   52.8
+   41.5,
+   52.5
   ]
  },
  "ats_shadow_value": {
@@ -47,13 +47,13 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 59,
-  "roi_pct": -8.3,
+  "n": 60,
+  "roi_pct": -7.6,
   "ci95": [
-   -25.6,
-   9.1
+   -24.7,
+   9.5
   ],
-  "wins": 39,
+  "wins": 40,
   "losses": 20
  },
  "ml_shadow_golden_roi": {
@@ -78,13 +78,13 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 207,
+   "wins": 208,
    "losses": 99,
-   "n": 306,
-   "hit_rate": 67.6,
+   "n": 307,
+   "hit_rate": 67.8,
    "ci95": [
-    62.2,
-    72.6
+    62.3,
+    72.7
    ]
   },
   "model_when_disagreeing": {
@@ -97,11 +97,11 @@
     52.0
    ]
   },
-  "n_prob": 309,
-  "logloss_model": 0.6688,
-  "logloss_market": 0.5968,
-  "brier_model": 0.2286,
-  "brier_market": 0.2062
+  "n_prob": 311,
+  "logloss_model": 0.6668,
+  "logloss_market": 0.5961,
+  "brier_model": 0.2277,
+  "brier_market": 0.2059
  },
  "ml_by_line_move": {
   "min_points": 1.0,
@@ -116,13 +116,13 @@
    ]
   },
   "flat": {
-   "wins": 78,
+   "wins": 80,
    "losses": 48,
-   "n": 126,
-   "hit_rate": 61.9,
+   "n": 128,
+   "hit_rate": 62.5,
    "ci95": [
-    53.2,
-    69.9
+    53.9,
+    70.4
    ]
   },
   "against": {
@@ -699,29 +699,29 @@
    }
   ]
  },
- "pending_games": 4,
+ "pending_games": 2,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 325,
-   "graded_games": 309,
+   "frozen_games": 327,
+   "graded_games": 311,
    "settled_without_prediction": 16,
-   "game_dates": 43,
+   "game_dates": 44,
    "ml": {
-    "wins": 197,
+    "wins": 199,
     "losses": 112,
-    "n": 309,
-    "hit_rate": 63.8,
+    "n": 311,
+    "hit_rate": 64.0,
     "ci95": [
-     58.3,
-     68.9
+     58.5,
+     69.1
     ]
    },
    "ou": {
-    "wins": 148,
-    "losses": 161,
-    "n": 309,
+    "wins": 149,
+    "losses": 162,
+    "n": 311,
     "hit_rate": 47.9,
     "ci95": [
      42.4,
@@ -730,12 +730,12 @@
    },
    "ats_model": {
     "wins": 146,
-    "losses": 163,
-    "n": 309,
-    "hit_rate": 47.2,
+    "losses": 165,
+    "n": 311,
+    "hit_rate": 46.9,
     "ci95": [
-     41.8,
-     52.8
+     41.5,
+     52.5
     ]
    },
    "ats_shadow_value": {
@@ -749,13 +749,13 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 59,
-    "roi_pct": -8.3,
+    "n": 60,
+    "roi_pct": -7.6,
     "ci95": [
-     -25.6,
-     9.1
+     -24.7,
+     9.5
     ],
-    "wins": 39,
+    "wins": 40,
     "losses": 20
    },
    "ml_shadow_golden_roi": {
@@ -780,13 +780,13 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 207,
+     "wins": 208,
      "losses": 99,
-     "n": 306,
-     "hit_rate": 67.6,
+     "n": 307,
+     "hit_rate": 67.8,
      "ci95": [
-      62.2,
-      72.6
+      62.3,
+      72.7
      ]
     },
     "model_when_disagreeing": {
@@ -799,11 +799,11 @@
       52.0
      ]
     },
-    "n_prob": 309,
-    "logloss_model": 0.6688,
-    "logloss_market": 0.5968,
-    "brier_model": 0.2286,
-    "brier_market": 0.2062
+    "n_prob": 311,
+    "logloss_model": 0.6668,
+    "logloss_market": 0.5961,
+    "brier_model": 0.2277,
+    "brier_market": 0.2059
    },
    "ml_by_line_move": {
     "min_points": 1.0,
@@ -818,13 +818,13 @@
      ]
     },
     "flat": {
-     "wins": 78,
+     "wins": 80,
      "losses": 48,
-     "n": 126,
-     "hit_rate": 61.9,
+     "n": 128,
+     "hit_rate": 62.5,
      "ci95": [
-      53.2,
-      69.9
+      53.9,
+      70.4
      ]
     },
     "against": {
@@ -1416,15 +1416,15 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 59,
-   "roi_ci_lower": -25.6,
+   "n": 60,
+   "roi_ci_lower": -24.7,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 309,
+   "n": 311,
    "ci_lower": 42.4,
    "met": false
   }
@@ -1445,5 +1445,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-05T06:02:09"
+ "generated_at": "2026-12-05T15:01:58"
 }

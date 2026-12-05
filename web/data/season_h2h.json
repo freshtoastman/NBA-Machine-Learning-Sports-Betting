@@ -16,7 +16,7 @@
     "date": "2026-12-05",
     "home": "Detroit Pistons",
     "away": "Boston Celtics",
-    "spread": -2.5,
+    "spread": -4.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -601,9 +601,9 @@
     "home": "Dallas Mavericks",
     "away": "San Antonio Spurs",
     "spread": -8.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": -7,
+    "home_score": 122,
+    "away_score": 129,
     "ats_result": "home"
    }
   ],
@@ -1244,7 +1244,7 @@
     "date": "2026-12-05",
     "home": "Portland Trail Blazers",
     "away": "Memphis Grizzlies",
-    "spread": 4.5,
+    "spread": 3.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3761,9 +3761,9 @@
     "home": "Atlanta Hawks",
     "away": "Philadelphia 76ers",
     "spread": -1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 9,
+    "home_score": 107,
+    "away_score": 98,
     "ats_result": "home"
    }
   ]
