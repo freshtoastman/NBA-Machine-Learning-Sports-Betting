@@ -1322,7 +1322,7 @@
     "date": "2026-12-06",
     "home": "Minnesota Timberwolves",
     "away": "LA Clippers",
-    "spread": 8.5,
+    "spread": 7.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3804,7 +3804,7 @@
     "date": "2026-12-06",
     "home": "New York Knicks",
     "away": "Washington Wizards",
-    "spread": 10.5,
+    "spread": 9.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3828,11 +3828,11 @@
     "date": "2026-12-06",
     "home": "Oklahoma City Thunder",
     "away": "Los Angeles Lakers",
-    "spread": -1.5,
+    "spread": 1.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
-    "ats_result": "home"
+    "ats_result": "away"
    }
   ],
   "Denver Nuggets:Sacramento Kings": [
@@ -3840,7 +3840,7 @@
     "date": "2026-12-06",
     "home": "Denver Nuggets",
     "away": "Sacramento Kings",
-    "spread": 13.5,
+    "spread": 14.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,

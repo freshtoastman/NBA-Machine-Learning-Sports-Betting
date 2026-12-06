@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "is_today": false,
- "exported_at": "2026-12-06T22:19:49+08:00",
+ "exported_at": "2026-12-07T06:02:06+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -1199,11 +1199,11 @@
     "officials": [
      {
       "name": "James Capers",
-      "games": 133,
-      "home_cover_pct": 54.1,
+      "games": 134,
+      "home_cover_pct": 53.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.386
+      "p_value": 0.437
      },
      {
       "name": "Aaron Smith",
@@ -1222,7 +1222,7 @@
       "p_value": 0.9261
      }
     ],
-    "avg_home_cover_pct": 54.9,
+    "avg_home_cover_pct": 54.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -5212,14 +5212,14 @@
      },
      {
       "name": "Evan Scott",
-      "games": 110,
-      "home_cover_pct": 53.6,
+      "games": 111,
+      "home_cover_pct": 53.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.5047
+      "p_value": 0.5692
      }
     ],
-    "avg_home_cover_pct": 54.4,
+    "avg_home_cover_pct": 54.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
