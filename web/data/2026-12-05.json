@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "is_today": false,
- "exported_at": "2026-12-06T06:02:18+08:00",
+ "exported_at": "2026-12-06T15:02:06+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -14,20 +14,15 @@
   "golden_picks": 0,
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
-  "injury_alerts": [
-   "Detroit Pistons: Cade Cunningham (缺陣)",
-   "Portland Trail Blazers: Jrue Holiday (缺陣)",
-   "Portland Trail Blazers: Yang Hansen (缺陣)",
-   "Portland Trail Blazers: Damian Lillard (缺陣)"
-  ],
+  "injury_alerts": [],
   "scheduled_games": 2,
   "unpriced_games": 0,
   "ml_correct": 0,
-  "ml_graded": 0,
-  "ml_hit_rate": null,
-  "ou_correct": 0,
-  "ou_graded": 0,
-  "ou_hit_rate": null,
+  "ml_graded": 2,
+  "ml_hit_rate": 0.0,
+  "ou_correct": 1,
+  "ou_graded": 2,
+  "ou_hit_rate": 50.0,
   "value_decided": 0,
   "value_wins": 0,
   "value_losses": 0,
@@ -515,16 +510,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 103,
+   "away_score": 117,
+   "actual_total": 220,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": false,
+   "ats_winner": "away",
+   "ats_cover_margin": -8.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -537,12 +532,7 @@
    "away_team_zh": "波士頓塞爾提克",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612765/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
-   "injuries_home": [
-    "Cade Cunningham (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-06T00:30:00Z",
-   "tipoff_et": "19:30 ET",
-   "tipoff_taipei": "12/06 08:30 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -583,7 +573,7 @@
    "pregame": {
     "frozen_at": "2026-12-06T06:02:18+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 53.3,
     "away_confidence": 46.7,
@@ -634,7 +624,16 @@
     ],
     "injuries_away": [],
     "spread_last_fetched_at": "2026-12-05T22:00:31+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-06T15:02:06+08:00"
+   },
+   "closing": {
+    "spread": -5.5,
+    "ou_value": 207.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -8.5,
+    "home_team_odds": 176,
+    "away_team_odds": -210
    },
    "pregame_missing": false,
    "line_move_alert": {
@@ -1150,16 +1149,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 88,
+   "away_score": 102,
+   "actual_total": 190,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": false,
+   "ats_winner": "away",
+   "ats_cover_margin": -17.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -1172,14 +1171,7 @@
    "away_team_zh": "曼菲斯灰熊",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
-   "injuries_home": [
-    "Jrue Holiday (缺陣)",
-    "Yang Hansen (缺陣)",
-    "Damian Lillard (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-06T03:00:00Z",
-   "tipoff_et": "22:00 ET",
-   "tipoff_taipei": "12/06 11:00 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -1220,7 +1212,7 @@
    "pregame": {
     "frozen_at": "2026-12-06T06:02:18+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 63.3,
     "away_confidence": 36.7,
@@ -1273,7 +1265,16 @@
     ],
     "injuries_away": [],
     "spread_last_fetched_at": "2026-12-05T22:00:31+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-06T15:02:06+08:00"
+   },
+   "closing": {
+    "spread": 3.5,
+    "ou_value": 223.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -17.5,
+    "home_team_odds": -166,
+    "away_team_odds": 140
    },
    "pregame_missing": false,
    "strategy_signals": [
