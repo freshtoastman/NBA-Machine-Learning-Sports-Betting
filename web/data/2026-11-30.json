@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "is_today": false,
- "exported_at": "2026-12-07T15:02:02+08:00",
+ "exported_at": "2026-12-07T22:08:00+08:00",
  "summary": {
   "games": 7,
   "model_games": 7,
@@ -1839,14 +1839,14 @@
      },
      {
       "name": "Intae Hwang",
-      "games": 66,
-      "home_cover_pct": 48.5,
+      "games": 67,
+      "home_cover_pct": 49.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.9022
+      "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 50.1,
+    "avg_home_cover_pct": 50.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2512,14 +2512,14 @@
      },
      {
       "name": "Dannica Baroody",
-      "games": 48,
-      "home_cover_pct": 54.2,
+      "games": 49,
+      "home_cover_pct": 55.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.6655
+      "p_value": 0.5682
      }
     ],
-    "avg_home_cover_pct": 54.1,
+    "avg_home_cover_pct": 54.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

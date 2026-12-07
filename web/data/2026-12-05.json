@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "is_today": false,
- "exported_at": "2026-12-07T15:02:01+08:00",
+ "exported_at": "2026-12-07T22:07:59+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -545,11 +545,11 @@
      },
      {
       "name": "Justin Van Duyne",
-      "games": 157,
-      "home_cover_pct": 48.4,
+      "games": 158,
+      "home_cover_pct": 48.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.7497
+      "p_value": 0.6909
      },
      {
       "name": "Evan Scott",
@@ -560,7 +560,7 @@
       "p_value": 0.5692
      }
     ],
-    "avg_home_cover_pct": 50.5,
+    "avg_home_cover_pct": 50.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

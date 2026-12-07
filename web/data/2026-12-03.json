@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "is_today": false,
- "exported_at": "2026-12-07T15:02:01+08:00",
+ "exported_at": "2026-12-07T22:07:59+08:00",
  "summary": {
   "games": 3,
   "model_games": 3,
@@ -537,11 +537,11 @@
     "officials": [
      {
       "name": "Brian Forte",
-      "games": 146,
-      "home_cover_pct": 51.4,
+      "games": 147,
+      "home_cover_pct": 51.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.804
+      "p_value": 0.7416
      },
      {
       "name": "Mark Lindsay",
@@ -560,7 +560,7 @@
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 50.3,
+    "avg_home_cover_pct": 50.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1812,11 +1812,11 @@
      },
      {
       "name": "Mousa Dagher",
-      "games": 128,
-      "home_cover_pct": 43.8,
+      "games": 129,
+      "home_cover_pct": 43.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.1847
+      "p_value": 0.1587
      },
      {
       "name": "Phenizee Ransom",
@@ -1827,7 +1827,7 @@
       "p_value": 0.0279
      }
     ],
-    "avg_home_cover_pct": 44.6,
+    "avg_home_cover_pct": 44.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "is_today": false,
- "exported_at": "2026-12-07T15:02:02+08:00",
+ "exported_at": "2026-12-07T22:07:59+08:00",
  "summary": {
   "games": 8,
   "model_games": 8,
@@ -545,22 +545,22 @@
      },
      {
       "name": "Eric Dalen",
-      "games": 137,
-      "home_cover_pct": 54.0,
+      "games": 138,
+      "home_cover_pct": 54.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.393
+      "p_value": 0.3491
      },
      {
       "name": "Matt Myers",
-      "games": 111,
-      "home_cover_pct": 53.2,
+      "games": 112,
+      "home_cover_pct": 52.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.5692
+      "p_value": 0.6368
      }
     ],
-    "avg_home_cover_pct": 54.6,
+    "avg_home_cover_pct": 54.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1854,14 +1854,14 @@
      },
      {
       "name": "Ashley Moyer-Gleich",
-      "games": 64,
-      "home_cover_pct": 53.1,
+      "games": 65,
+      "home_cover_pct": 52.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.708
+      "p_value": 0.8043
      }
     ],
-    "avg_home_cover_pct": 51.2,
+    "avg_home_cover_pct": 50.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2497,11 +2497,11 @@
     "officials": [
      {
       "name": "Nick Buchert",
-      "games": 163,
-      "home_cover_pct": 50.9,
+      "games": 164,
+      "home_cover_pct": 51.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.8756
+      "p_value": 0.8149
      },
      {
       "name": "Robert Hussey",
@@ -2513,11 +2513,11 @@
      },
      {
       "name": "Simone Jelks",
-      "games": 98,
-      "home_cover_pct": 40.8,
+      "games": 99,
+      "home_cover_pct": 40.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.0854
+      "p_value": 0.0699
      }
     ],
     "avg_home_cover_pct": 46.9,
@@ -3170,11 +3170,11 @@
     "officials": [
      {
       "name": "Tyler Ford",
-      "games": 156,
-      "home_cover_pct": 45.5,
+      "games": 157,
+      "home_cover_pct": 45.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.2979
+      "p_value": 0.2638
      },
      {
       "name": "Sha'Rae Mitchell",
@@ -3193,7 +3193,7 @@
       "p_value": 0.2082
      }
     ],
-    "avg_home_cover_pct": 46.0,
+    "avg_home_cover_pct": 45.9,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3852,14 +3852,14 @@
      },
      {
       "name": "Jenna Reneau",
-      "games": 54,
-      "home_cover_pct": 37.0,
+      "games": 55,
+      "home_cover_pct": 36.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.0759
+      "p_value": 0.0581
      }
     ],
-    "avg_home_cover_pct": 44.6,
+    "avg_home_cover_pct": 44.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4501,11 +4501,11 @@
      },
      {
       "name": "Kevin Cutler",
-      "games": 147,
-      "home_cover_pct": 46.9,
+      "games": 148,
+      "home_cover_pct": 46.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.5095
+      "p_value": 0.4595
      },
      {
       "name": "Jenna Schroeder",
@@ -4516,7 +4516,7 @@
       "p_value": 0.3994
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
