@@ -1344,7 +1344,7 @@
     "date": "2026-12-07",
     "home": "Indiana Pacers",
     "away": "Miami Heat",
-    "spread": 1.5,
+    "spread": 2.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3493,6 +3493,16 @@
     "home_score": 86,
     "away_score": 87,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-08",
+    "home": "Atlanta Hawks",
+    "away": "Boston Celtics",
+    "spread": -3.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Dallas Mavericks:Phoenix Suns": [
@@ -3887,6 +3897,18 @@
     "home_score": null,
     "away_score": null,
     "ats_result": "away"
+   }
+  ],
+  "Memphis Grizzlies:San Antonio Spurs": [
+   {
+    "date": "2026-12-08",
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "spread": -7.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ]
  }
