@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "is_today": false,
- "exported_at": "2026-12-08T15:02:01+08:00",
+ "exported_at": "2026-12-09T06:01:57+08:00",
  "summary": {
   "games": 3,
   "model_games": 3,
@@ -545,8 +545,8 @@
      },
      {
       "name": "Mark Lindsay",
-      "games": 154,
-      "home_cover_pct": 50.0,
+      "games": 155,
+      "home_cover_pct": 49.7,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -560,7 +560,7 @@
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1177,14 +1177,14 @@
      },
      {
       "name": "Brent Barnaky",
-      "games": 155,
-      "home_cover_pct": 46.5,
+      "games": 156,
+      "home_cover_pct": 46.8,
       "significant": false,
       "direction": null,
-      "p_value": 0.4219
+      "p_value": 0.4713
      }
     ],
-    "avg_home_cover_pct": 49.5,
+    "avg_home_cover_pct": 49.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1804,8 +1804,8 @@
     "officials": [
      {
       "name": "Jacyn Goble",
-      "games": 156,
-      "home_cover_pct": 50.0,
+      "games": 157,
+      "home_cover_pct": 50.3,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -1827,7 +1827,7 @@
       "p_value": 0.0279
      }
     ],
-    "avg_home_cover_pct": 44.5,
+    "avg_home_cover_pct": 44.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

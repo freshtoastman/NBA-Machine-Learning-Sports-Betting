@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "is_today": false,
- "exported_at": "2026-12-08T15:02:01+08:00",
+ "exported_at": "2026-12-09T06:01:57+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -553,14 +553,14 @@
      },
      {
       "name": "CJ Washington",
-      "games": 117,
-      "home_cover_pct": 44.4,
+      "games": 118,
+      "home_cover_pct": 44.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.2672
+      "p_value": 0.2313
      }
     ],
-    "avg_home_cover_pct": 45.4,
+    "avg_home_cover_pct": 45.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
