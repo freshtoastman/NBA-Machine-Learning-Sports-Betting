@@ -927,6 +927,16 @@
     "home_score": 125,
     "away_score": 114,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-10",
+    "home": "Phoenix Suns",
+    "away": "Oklahoma City Thunder",
+    "spread": -2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Indiana Pacers:Milwaukee Bucks": [
@@ -1895,6 +1905,16 @@
     "home_score": 111,
     "away_score": 116,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-10",
+    "home": "Milwaukee Bucks",
+    "away": "Toronto Raptors",
+    "spread": -6.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Boston Celtics:Charlotte Hornets": [
@@ -2405,6 +2425,16 @@
     "home_score": 111,
     "away_score": 145,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-10",
+    "home": "Brooklyn Nets",
+    "away": "New Orleans Pelicans",
+    "spread": 1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Boston Celtics:Toronto Raptors": [
@@ -2428,6 +2458,16 @@
     "win_margin": 13,
     "home_score": 114,
     "away_score": 101,
+    "ats_result": "home"
+   },
+   {
+    "date": "2026-12-10",
+    "home": "Washington Wizards",
+    "away": "Indiana Pacers",
+    "spread": -4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "home"
    }
   ],
@@ -3327,6 +3367,16 @@
     "home_score": 116,
     "away_score": 104,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-10",
+    "home": "LA Clippers",
+    "away": "Houston Rockets",
+    "spread": -9.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Boston Celtics:Washington Wizards": [
@@ -3908,6 +3958,30 @@
     "win_margin": -18,
     "home_score": 91,
     "away_score": 109,
+    "ats_result": "away"
+   }
+  ],
+  "Charlotte Hornets:New York Knicks": [
+   {
+    "date": "2026-12-10",
+    "home": "Charlotte Hornets",
+    "away": "New York Knicks",
+    "spread": -5.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
+   }
+  ],
+  "Chicago Bulls:Orlando Magic": [
+   {
+    "date": "2026-12-10",
+    "home": "Orlando Magic",
+    "away": "Chicago Bulls",
+    "spread": 8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "away"
    }
   ]
