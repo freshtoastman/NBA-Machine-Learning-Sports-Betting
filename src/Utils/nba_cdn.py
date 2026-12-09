@@ -98,8 +98,23 @@ def games_for_date(d: date, season_only: bool = True) -> list[dict]:
             # Scheduled tip-off, e.g. "2026-10-24T22:00:00Z"; lets the pre-game
             # freeze lock a game by the clock instead of waiting to see a score.
             "tipoff_utc": g.get("gameDateTimeUTC"),
+            "venue": venue_info(g),
         })
     return games
+
+
+def venue_info(g: dict) -> dict | None:
+    """{"neutral": True, "label_zh": "NBA 盃決賽", "arena": "Hinkle Fieldhouse, Indianapolis"}
+    for a schedule entry played at a neutral site (isNeutral: the NBA Cup final,
+    international games), else None. The models treat the listed home team as a
+    real home team, so the card has to say when that is not the case."""
+    if not g.get("isNeutral"):
+        return None
+    label = ""
+    if "Cup" in str(g.get("gameLabel") or ""):
+        label = "NBA 盃決賽" if str(g.get("gameSubLabel") or "").lower() == "championship" else "NBA 盃"
+    arena = ", ".join(x for x in (g.get("arenaName"), g.get("arenaCity")) if x)
+    return {"neutral": True, "label_zh": label, "arena": arena}
 
 
 def tipoff_labels(tipoff_utc: str | None) -> dict:

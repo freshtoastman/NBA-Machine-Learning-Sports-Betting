@@ -172,3 +172,17 @@ def test_tipoff_labels_convert_utc_to_eastern_and_taipei():
     assert nba_cdn.tipoff_labels("2026-10-24T23:00:00Z")["tipoff_et"] == "19:00 ET"
     assert nba_cdn.tipoff_labels(None) == {}
     assert nba_cdn.tipoff_labels("TBD") == {}
+
+
+def test_venue_info_flags_neutral_site_cup_final():
+    """2026-12-11 Cup final (SAS vs BOS, Hinkle Fieldhouse): the schedule lists
+    Boston as home but isNeutral is true, and the card has to say so."""
+    final = {"gameId": "0062600001", "isNeutral": True, "gameLabel": "Emirates NBA Cup",
+             "gameSubLabel": "Championship", "arenaName": "Hinkle Fieldhouse",
+             "arenaCity": "Indianapolis"}
+    assert nba_cdn.venue_info(final) == {
+        "neutral": True, "label_zh": "NBA 盃決賽", "arena": "Hinkle Fieldhouse, Indianapolis"}
+    semi = {"gameId": "0022601229", "isNeutral": False, "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "East Semifinal", "arenaName": "State Farm Arena"}
+    assert nba_cdn.venue_info(semi) is None
+    assert nba_cdn.venue_info({"isNeutral": True}) == {"neutral": True, "label_zh": "", "arena": ""}

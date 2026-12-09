@@ -1635,6 +1635,7 @@ a {
 }
 
 .tipoff-chip { font-size: 10px; color: #90a4ae; white-space: nowrap; }
+.neutral-chip { font-size: 10px; color: #ffcc80; border: 1px solid rgba(255, 204, 128, 0.45); border-radius: 8px; padding: 0 6px; white-space: nowrap; cursor: help; }
 
 .live-badge {
     font-size: 10px;

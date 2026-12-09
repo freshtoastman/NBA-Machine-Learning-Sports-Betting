@@ -323,6 +323,9 @@ def export_date(target_date: date) -> dict | None:
     # one cached fetch per process). Drives the pre-game freeze clock check and
     # the "19:00 ET / 07:00 台北" chip on upcoming cards.
     _tip_map: dict[tuple, str] = {}
+    # Neutral-site games (NBA Cup final, international games): the listed home team
+    # has no home court, which the models cannot know.
+    _venue_map: dict[tuple, dict] = {}
     # Scheduled games with no line yet (the board often opens in pieces); listed
     # under the cards so a partial board does not read as the whole slate.
     unpriced: list[dict] = []
@@ -333,6 +336,8 @@ def export_date(target_date: date) -> dict | None:
             for _sg in _sched:
                 if _sg.get("tipoff_utc"):
                     _tip_map[(_sg["home"], _sg["away"])] = _sg["tipoff_utc"]
+                if _sg.get("venue"):
+                    _venue_map[(_sg["home"], _sg["away"])] = _sg["venue"]
             for _sg in _cdn.unpriced_games(
                 _sched, {(g["home_team"], g["away_team"]) for g in games_list}
             ):
@@ -345,6 +350,7 @@ def export_date(target_date: date) -> dict | None:
                     "away_logo": team_logo_url(_sg["away"]),
                     "tipoff_utc": _sg.get("tipoff_utc"),
                     **_cdn.tipoff_labels(_sg.get("tipoff_utc")),
+                    **({"venue": _sg["venue"]} if _sg.get("venue") else {}),
                 })
         except Exception:
             pass
@@ -476,6 +482,8 @@ def export_date(target_date: date) -> dict | None:
         if _tip:
             g["tipoff_utc"] = _tip
             g.update(_cdn.tipoff_labels(_tip))
+        if (g["home_team"], g["away_team"]) in _venue_map:
+            g["venue"] = _venue_map[(g["home_team"], g["away_team"])]
         # Referee crew analysis (when available).
         _crew = _ref_crew_map.get((g["home_team"], g["away_team"]))
         if _crew:
@@ -522,6 +530,12 @@ def export_date(target_date: date) -> dict | None:
         except Exception:
             _existing_games = None
     games_dict = apply_freeze(_existing_games, games_dict, _export_stamp())
+    # The schedule is only read while a date still has unplayed games, so keep
+    # the neutral-site note of a finished game from the file on disk.
+    for _k, g in games_dict.items():
+        _old_venue = ((_existing_games or {}).get(_k) or {}).get("venue")
+        if _old_venue and "venue" not in g:
+            g["venue"] = _old_venue
 
     # Big move / favourite flip since the opener: the model cannot see the news
     # behind it, so the card says so. After the freeze, so a finished game is

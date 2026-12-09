@@ -935,6 +935,7 @@
                         {% elif game.tipoff_et is defined and game.tipoff_et and (game.home_score is not defined or game.home_score is none) %}
                         <span class="tipoff-chip" title="開賽時間（{{ game.tipoff_taipei }}）；凍結紀錄以此時間為準，開賽後預測不再改動">⏰ {{ game.tipoff_et }} · {{ game.tipoff_taipei[6:11] }}</span>
                         {% endif %}
+                        {% if game.venue and game.venue.neutral %}<span class="neutral-chip" title="{% if game.venue.label_zh %}{{ game.venue.label_zh }}：{% endif %}在中立場地{% if game.venue.arena %}（{{ game.venue.arena }}）{% endif %}舉行，名義上的主隊沒有主場優勢。&#10;模型把主隊當成真正的主場來算，這一場的主隊勝率與讓分機率可能偏高，僅供參考。">🏟 中立場地{% if game.venue.label_zh %} · {{ game.venue.label_zh }}{% endif %}</span>{% endif %}
                     </div>
 
                     <div class="team-row {% if game.actual_winner == 'home' %}team-won{% endif %} {% if game.ats_winner == 'home' %}team-covered{% endif %}">
@@ -1354,6 +1355,7 @@
                     <span class="unpriced-team">{% if u.away_logo %}<img class="team-logo-sm" src="{{ u.away_logo }}" alt="{{ u.away_team }}" loading="lazy">{% endif %}{{ u.away_team_zh }}</span>
                     <span class="unpriced-at">@</span>
                     <span class="unpriced-team">{% if u.home_logo %}<img class="team-logo-sm" src="{{ u.home_logo }}" alt="{{ u.home_team }}" loading="lazy">{% endif %}{{ u.home_team_zh }}</span>
+                    {% if u.venue and u.venue.neutral %}<span class="neutral-chip" title="{% if u.venue.label_zh %}{{ u.venue.label_zh }}：{% endif %}在中立場地{% if u.venue.arena %}（{{ u.venue.arena }}）{% endif %}舉行，名義上的主隊沒有主場優勢。&#10;模型把主隊當成真正的主場來算，這一場的主隊勝率與讓分機率可能偏高，僅供參考。">🏟 中立場地{% if u.venue.label_zh %} · {{ u.venue.label_zh }}{% endif %}</span>{% endif %}
                     {% if u.tipoff_et %}<span class="tipoff-chip" title="開賽時間（{{ u.tipoff_taipei }}）">⏰ {{ u.tipoff_et }} · {{ u.tipoff_taipei[6:11] }}</span>{% endif %}
                 </div>
                 {% endfor %}
