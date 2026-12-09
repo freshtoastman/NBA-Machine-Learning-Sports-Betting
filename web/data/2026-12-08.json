@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "is_today": false,
- "exported_at": "2026-12-09T06:01:57+08:00",
+ "exported_at": "2026-12-09T15:01:46+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -14,23 +14,15 @@
   "golden_picks": 0,
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
-  "injury_alerts": [
-   "Atlanta Hawks: Mouhamed Gueye (缺陣)",
-   "Memphis Grizzlies: Ty Jerome (缺陣)",
-   "Memphis Grizzlies: Cedric Coward (存疑)",
-   "Memphis Grizzlies: Jerami Grant (存疑)",
-   "Memphis Grizzlies: Scotty Pippen Jr. (存疑)",
-   "San Antonio Spurs: Luke Kornet (缺陣)",
-   "San Antonio Spurs: Tobias Harris (缺陣)"
-  ],
+  "injury_alerts": [],
   "scheduled_games": 2,
   "unpriced_games": 0,
-  "ml_correct": 0,
-  "ml_graded": 0,
-  "ml_hit_rate": null,
+  "ml_correct": 1,
+  "ml_graded": 2,
+  "ml_hit_rate": 50.0,
   "ou_correct": 0,
-  "ou_graded": 0,
-  "ou_hit_rate": null,
+  "ou_graded": 2,
+  "ou_hit_rate": 0.0,
   "value_decided": 0,
   "value_wins": 0,
   "value_losses": 0,
@@ -518,16 +510,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 97,
+   "away_score": 111,
+   "actual_total": 208,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": true,
+   "ats_winner": "away",
+   "ats_cover_margin": -8.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -540,12 +532,7 @@
    "away_team_zh": "波士頓塞爾提克",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
-   "injuries_home": [
-    "Mouhamed Gueye (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-09T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/09 08:00 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -586,7 +573,7 @@
    "pregame": {
     "frozen_at": "2026-12-09T06:01:57+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "away",
     "home_confidence": 45.7,
     "away_confidence": 54.3,
@@ -637,7 +624,16 @@
     ],
     "injuries_away": [],
     "spread_last_fetched_at": "2026-12-08T22:00:26+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-09T15:01:46+08:00"
+   },
+   "closing": {
+    "spread": -5.5,
+    "ou_value": 217.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -8.5,
+    "home_team_odds": 164,
+    "away_team_odds": -196
    },
    "pregame_missing": false,
    "line_move_alert": {
@@ -1153,16 +1149,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 91,
+   "away_score": 109,
+   "actual_total": 200,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": false,
+   "ats_winner": "away",
+   "ats_cover_margin": -8.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -1175,19 +1171,8 @@
    "away_team_zh": "聖安東尼奧馬刺",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
-   "injuries_home": [
-    "Ty Jerome (缺陣)",
-    "Cedric Coward (存疑)",
-    "Jerami Grant (存疑)",
-    "Scotty Pippen Jr. (存疑)"
-   ],
-   "tipoff_utc": "2026-12-09T02:30:00Z",
-   "tipoff_et": "21:30 ET",
-   "tipoff_taipei": "12/09 10:30 台北",
-   "injuries_away": [
-    "Luke Kornet (缺陣)",
-    "Tobias Harris (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-07T22:00:24+00:00",
@@ -1227,7 +1212,7 @@
    "pregame": {
     "frozen_at": "2026-12-09T06:01:57+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 52.5,
     "away_confidence": 47.5,
@@ -1284,7 +1269,16 @@
      "Tobias Harris (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-08T22:00:26+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-09T15:01:46+08:00"
+   },
+   "closing": {
+    "spread": -9.5,
+    "ou_value": 217.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -8.5,
+    "home_team_odds": 320,
+    "away_team_odds": -405
    },
    "pregame_missing": false,
    "line_move_alert": {

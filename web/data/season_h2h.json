@@ -3499,10 +3499,10 @@
     "home": "Atlanta Hawks",
     "away": "Boston Celtics",
     "spread": -5.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -14,
+    "home_score": 97,
+    "away_score": 111,
+    "ats_result": "away"
    }
   ],
   "Dallas Mavericks:Phoenix Suns": [
@@ -3905,10 +3905,10 @@
     "home": "Memphis Grizzlies",
     "away": "San Antonio Spurs",
     "spread": -9.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -18,
+    "home_score": 91,
+    "away_score": 109,
+    "ats_result": "away"
    }
   ]
  }

@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 340,
- "graded_games": 324,
+ "frozen_games": 342,
+ "graded_games": 326,
  "settled_without_prediction": 16,
- "game_dates": 47,
+ "game_dates": 48,
  "ml": {
-  "wins": 206,
-  "losses": 118,
-  "n": 324,
-  "hit_rate": 63.6,
+  "wins": 207,
+  "losses": 119,
+  "n": 326,
+  "hit_rate": 63.5,
   "ci95": [
-   58.2,
-   68.6
+   58.1,
+   68.5
   ]
  },
  "ou": {
   "wins": 155,
-  "losses": 169,
-  "n": 324,
-  "hit_rate": 47.8,
+  "losses": 171,
+  "n": 326,
+  "hit_rate": 47.5,
   "ci95": [
-   42.5,
-   53.3
+   42.2,
+   53.0
   ]
  },
  "ats_model": {
-  "wins": 153,
+  "wins": 155,
   "losses": 171,
-  "n": 324,
-  "hit_rate": 47.2,
+  "n": 326,
+  "hit_rate": 47.5,
   "ci95": [
-   41.9,
-   52.7
+   42.2,
+   53.0
   ]
  },
  "ats_shadow_value": {
@@ -78,41 +78,41 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 216,
+   "wins": 218,
    "losses": 104,
-   "n": 320,
-   "hit_rate": 67.5,
+   "n": 322,
+   "hit_rate": 67.7,
    "ci95": [
-    62.2,
-    72.4
+    62.4,
+    72.6
    ]
   },
   "model_when_disagreeing": {
    "wins": 21,
-   "losses": 34,
-   "n": 55,
-   "hit_rate": 38.2,
+   "losses": 35,
+   "n": 56,
+   "hit_rate": 37.5,
    "ci95": [
-    26.5,
-    51.4
+    26.0,
+    50.6
    ]
   },
-  "n_prob": 324,
-  "logloss_model": 0.6659,
-  "logloss_market": 0.5964,
-  "brier_model": 0.2279,
-  "brier_market": 0.206
+  "n_prob": 326,
+  "logloss_model": 0.666,
+  "logloss_market": 0.595,
+  "brier_model": 0.228,
+  "brier_market": 0.2053
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
-   "wins": 57,
+   "wins": 58,
    "losses": 20,
-   "n": 77,
-   "hit_rate": 74.0,
+   "n": 78,
+   "hit_rate": 74.4,
    "ci95": [
-    63.3,
-    82.5
+    63.7,
+    82.7
    ]
   },
   "flat": {
@@ -127,35 +127,35 @@
   },
   "against": {
    "wins": 65,
-   "losses": 49,
-   "n": 114,
-   "hit_rate": 57.0,
+   "losses": 50,
+   "n": 115,
+   "hit_rate": 56.5,
    "ci95": [
-    47.8,
-    65.7
+    47.4,
+    65.2
    ]
   }
  },
  "spread_move_ats": {
   "min_points": 1.5,
   "late_side": {
-   "wins": 28,
+   "wins": 30,
    "losses": 39,
-   "n": 67,
-   "hit_rate": 41.8,
+   "n": 69,
+   "hit_rate": 43.5,
    "ci95": [
-    30.7,
-    53.7
+    32.4,
+    55.2
    ]
   },
   "fade": {
    "wins": 39,
-   "losses": 28,
-   "n": 67,
-   "hit_rate": 58.2,
+   "losses": 30,
+   "n": 69,
+   "hit_rate": 56.5,
    "ci95": [
-    46.3,
-    69.3
+    44.8,
+    67.6
    ]
   },
   "forward": {
@@ -163,23 +163,23 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "late_side": {
-    "wins": 11,
+    "wins": 13,
     "losses": 7,
-    "n": 18,
-    "hit_rate": 61.1,
+    "n": 20,
+    "hit_rate": 65.0,
     "ci95": [
-     38.6,
-     79.7
+     43.3,
+     81.9
     ]
    },
    "fade": {
     "wins": 7,
-    "losses": 11,
-    "n": 18,
-    "hit_rate": 38.9,
+    "losses": 13,
+    "n": 20,
+    "hit_rate": 35.0,
     "ci95": [
-     20.3,
-     61.4
+     18.1,
+     56.7
     ]
    },
    "met": false
@@ -720,46 +720,62 @@
     "to": 1.5,
     "late_side": "home",
     "late_side_covered": false
+   },
+   {
+    "date": "2026-12-08",
+    "game": "Boston Celtics @ Atlanta Hawks",
+    "from": -3.5,
+    "to": -5.5,
+    "late_side": "away",
+    "late_side_covered": true
+   },
+   {
+    "date": "2026-12-08",
+    "game": "San Antonio Spurs @ Memphis Grizzlies",
+    "from": -7.5,
+    "to": -9.5,
+    "late_side": "away",
+    "late_side_covered": true
    }
   ]
  },
- "pending_games": 2,
+ "pending_games": 0,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 340,
-   "graded_games": 324,
+   "frozen_games": 342,
+   "graded_games": 326,
    "settled_without_prediction": 16,
-   "game_dates": 47,
+   "game_dates": 48,
    "ml": {
-    "wins": 206,
-    "losses": 118,
-    "n": 324,
-    "hit_rate": 63.6,
+    "wins": 207,
+    "losses": 119,
+    "n": 326,
+    "hit_rate": 63.5,
     "ci95": [
-     58.2,
-     68.6
+     58.1,
+     68.5
     ]
    },
    "ou": {
     "wins": 155,
-    "losses": 169,
-    "n": 324,
-    "hit_rate": 47.8,
+    "losses": 171,
+    "n": 326,
+    "hit_rate": 47.5,
     "ci95": [
-     42.5,
-     53.3
+     42.2,
+     53.0
     ]
    },
    "ats_model": {
-    "wins": 153,
+    "wins": 155,
     "losses": 171,
-    "n": 324,
-    "hit_rate": 47.2,
+    "n": 326,
+    "hit_rate": 47.5,
     "ci95": [
-     41.9,
-     52.7
+     42.2,
+     53.0
     ]
    },
    "ats_shadow_value": {
@@ -804,41 +820,41 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 216,
+     "wins": 218,
      "losses": 104,
-     "n": 320,
-     "hit_rate": 67.5,
+     "n": 322,
+     "hit_rate": 67.7,
      "ci95": [
-      62.2,
-      72.4
+      62.4,
+      72.6
      ]
     },
     "model_when_disagreeing": {
      "wins": 21,
-     "losses": 34,
-     "n": 55,
-     "hit_rate": 38.2,
+     "losses": 35,
+     "n": 56,
+     "hit_rate": 37.5,
      "ci95": [
-      26.5,
-      51.4
+      26.0,
+      50.6
      ]
     },
-    "n_prob": 324,
-    "logloss_model": 0.6659,
-    "logloss_market": 0.5964,
-    "brier_model": 0.2279,
-    "brier_market": 0.206
+    "n_prob": 326,
+    "logloss_model": 0.666,
+    "logloss_market": 0.595,
+    "brier_model": 0.228,
+    "brier_market": 0.2053
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
-     "wins": 57,
+     "wins": 58,
      "losses": 20,
-     "n": 77,
-     "hit_rate": 74.0,
+     "n": 78,
+     "hit_rate": 74.4,
      "ci95": [
-      63.3,
-      82.5
+      63.7,
+      82.7
      ]
     },
     "flat": {
@@ -853,35 +869,35 @@
     },
     "against": {
      "wins": 65,
-     "losses": 49,
-     "n": 114,
-     "hit_rate": 57.0,
+     "losses": 50,
+     "n": 115,
+     "hit_rate": 56.5,
      "ci95": [
-      47.8,
-      65.7
+      47.4,
+      65.2
      ]
     }
    },
    "spread_move_ats": {
     "min_points": 1.5,
     "late_side": {
-     "wins": 28,
+     "wins": 30,
      "losses": 39,
-     "n": 67,
-     "hit_rate": 41.8,
+     "n": 69,
+     "hit_rate": 43.5,
      "ci95": [
-      30.7,
-      53.7
+      32.4,
+      55.2
      ]
     },
     "fade": {
      "wins": 39,
-     "losses": 28,
-     "n": 67,
-     "hit_rate": 58.2,
+     "losses": 30,
+     "n": 69,
+     "hit_rate": 56.5,
      "ci95": [
-      46.3,
-      69.3
+      44.8,
+      67.6
      ]
     },
     "forward": {
@@ -889,23 +905,23 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "late_side": {
-      "wins": 11,
+      "wins": 13,
       "losses": 7,
-      "n": 18,
-      "hit_rate": 61.1,
+      "n": 20,
+      "hit_rate": 65.0,
       "ci95": [
-       38.6,
-       79.7
+       43.3,
+       81.9
       ]
      },
      "fade": {
       "wins": 7,
-      "losses": 11,
-      "n": 18,
-      "hit_rate": 38.9,
+      "losses": 13,
+      "n": 20,
+      "hit_rate": 35.0,
       "ci95": [
-       20.3,
-       61.4
+       18.1,
+       56.7
       ]
      },
      "met": false
@@ -1446,6 +1462,22 @@
       "to": 1.5,
       "late_side": "home",
       "late_side_covered": false
+     },
+     {
+      "date": "2026-12-08",
+      "game": "Boston Celtics @ Atlanta Hawks",
+      "from": -3.5,
+      "to": -5.5,
+      "late_side": "away",
+      "late_side_covered": true
+     },
+     {
+      "date": "2026-12-08",
+      "game": "San Antonio Spurs @ Memphis Grizzlies",
+      "from": -7.5,
+      "to": -9.5,
+      "late_side": "away",
+      "late_side_covered": true
      }
     ]
    }
@@ -1472,8 +1504,8 @@
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 324,
-   "ci_lower": 42.5,
+   "n": 326,
+   "ci_lower": 42.2,
    "met": false
   }
  },
@@ -1493,5 +1525,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-09T06:01:58"
+ "generated_at": "2026-12-09T15:01:48"
 }
