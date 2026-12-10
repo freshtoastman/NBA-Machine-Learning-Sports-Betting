@@ -1362,6 +1362,30 @@
             </div>
         </section>
         {% endif %}
+        {# Days ahead with a schedule but no line yet: schedule only, no model output. #}
+        {% if upcoming_schedule %}
+        <details class="unpriced-panel upcoming-panel" id="upcoming-panel"{% if summary.games == 0 or no_games_today %} open{% endif %}>
+            <summary class="unpriced-title">🗓 未來賽程 · {{ upcoming_schedule|length }} 個比賽日
+                <span class="unpriced-sub">尚未開盤，只列賽程；開盤後自動出現在上方日期列，並補上盤口與模型預測</span>
+            </summary>
+            {% for day in upcoming_schedule %}
+            <div class="upcoming-day">
+                <div class="upcoming-date">{{ day.label }}（週{{ day.weekday }}，美東日期）· <b>{{ day.games|length }}</b> 場</div>
+                <div class="unpriced-list">
+                    {% for u in day.games %}
+                    <div class="unpriced-row">
+                        <span class="unpriced-team">{% if u.away_logo %}<img class="team-logo-sm" src="{{ u.away_logo }}" alt="{{ u.away_team }}" loading="lazy">{% endif %}{{ u.away_team_zh }}</span>
+                        <span class="unpriced-at">@</span>
+                        <span class="unpriced-team">{% if u.home_logo %}<img class="team-logo-sm" src="{{ u.home_logo }}" alt="{{ u.home_team }}" loading="lazy">{% endif %}{{ u.home_team_zh }}</span>
+                        {% if u.venue and u.venue.neutral %}<span class="neutral-chip" title="{% if u.venue.label_zh %}{{ u.venue.label_zh }}：{% endif %}在中立場地{% if u.venue.arena %}（{{ u.venue.arena }}）{% endif %}舉行，名義上的主隊沒有主場優勢。">🏟 中立場地{% if u.venue.label_zh %} · {{ u.venue.label_zh }}{% endif %}</span>{% endif %}
+                        {% if u.tipoff_et %}<span class="tipoff-chip" title="開賽時間（{{ u.tipoff_taipei }}）">⏰ {{ u.tipoff_et }} · {{ u.tipoff_taipei[:11] }}</span>{% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </details>
+        {% endif %}
         <script>const GAME_PROFILES = {{ game_profiles_json | safe }};</script>
 
         <footer class="compact-footer">

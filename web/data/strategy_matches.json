@@ -55,7 +55,7 @@
     "wins": 50,
     "losses": 42,
     "pushes": 0,
-    "pending": 2,
+    "pending": 1,
     "n": 92,
     "hit_rate": 54.3
    }
@@ -78,7 +78,7 @@
   }
  ],
  "season": "2026-27",
- "generated_at": "2026-12-10T15:01:49",
+ "generated_at": "2026-12-10T22:08:56",
  "as_of": "2026-12-10",
  "note_zh": "條件用該場開賽前的球隊輪廓（嚴格早於比賽日）計算；盤口為資料庫最後一次刷新的讓分，正值＝主隊讓分。「19 季驗證」是 2007-08 → 2025-26 全部例行賽的合併勝率，本季戰績每次匯出重算，僅供參考、不列為推薦。",
  "strategies": [
@@ -99,7 +99,7 @@
     "wins": 122,
     "losses": 97,
     "pushes": 0,
-    "pending": 7,
+    "pending": 6,
     "n": 219,
     "hit_rate": 55.7
    },
@@ -142,33 +142,6 @@
      "margin": 1.7,
      "tier": 0,
      "reason_zh": "主場弱隊大讓分→主 11.6；讓分 5–10 ＋ 主場弱隊→主 0；主隊近期 ATS 差→客 0.7；客隊近期強勢→客 6.1；客隊 ATS 近期熱→客 6.5；中讓分（5–10）→主 0"
-    },
-    {
-     "date": "2026-12-10",
-     "home": "Washington Wizards",
-     "away": "Indiana Pacers",
-     "home_zh": "華盛頓巫師",
-     "away_zh": "印第安納溜馬",
-     "spread": -5.5,
-     "home_line": "+5.5",
-     "away_line": "−5.5",
-     "pick_side": "home",
-     "pick_team": "Washington Wizards",
-     "pick_team_zh": "華盛頓巫師",
-     "pick_line": "+5.5",
-     "result": "pending",
-     "cover_margin": null,
-     "home_score": null,
-     "away_score": null,
-     "h_wr_1m": 33.3,
-     "a_wr_1m": 50.0,
-     "h_ats_3m": 47.8,
-     "a_ats_3m": 56.5,
-     "h_season_wr": 34.8,
-     "conflict": false,
-     "margin": 11.6,
-     "tier": 1,
-     "reason_zh": "主場弱隊大讓分→主 11.6；讓分 5–10 ＋ 主場弱隊→主 0；中讓分（5–10）→主 0"
     },
     {
      "date": "2026-12-10",
@@ -6253,7 +6226,7 @@
     "wins": 41,
     "losses": 22,
     "pushes": 0,
-    "pending": 4,
+    "pending": 3,
     "n": 63,
     "hit_rate": 65.1
    },
@@ -6281,29 +6254,6 @@
      "h_ats_3m": 31.8,
      "a_ats_3m": 70.8,
      "h_season_wr": 9.1
-    },
-    {
-     "date": "2026-12-10",
-     "home": "Washington Wizards",
-     "away": "Indiana Pacers",
-     "home_zh": "華盛頓巫師",
-     "away_zh": "印第安納溜馬",
-     "spread": -5.5,
-     "home_line": "+5.5",
-     "away_line": "−5.5",
-     "pick_side": "home",
-     "pick_team": "Washington Wizards",
-     "pick_team_zh": "華盛頓巫師",
-     "pick_line": "+5.5",
-     "result": "pending",
-     "cover_margin": null,
-     "home_score": null,
-     "away_score": null,
-     "h_wr_1m": 33.3,
-     "a_wr_1m": 50.0,
-     "h_ats_3m": 47.8,
-     "a_ats_3m": 56.5,
-     "h_season_wr": 34.8
     },
     {
      "date": "2026-12-10",
@@ -7835,7 +7785,7 @@
     "wins": 25,
     "losses": 15,
     "pushes": 0,
-    "pending": 4,
+    "pending": 3,
     "n": 40,
     "hit_rate": 62.5
    },
@@ -7863,29 +7813,6 @@
      "h_ats_3m": 31.8,
      "a_ats_3m": 70.8,
      "h_season_wr": 9.1
-    },
-    {
-     "date": "2026-12-10",
-     "home": "Washington Wizards",
-     "away": "Indiana Pacers",
-     "home_zh": "華盛頓巫師",
-     "away_zh": "印第安納溜馬",
-     "spread": -5.5,
-     "home_line": "+5.5",
-     "away_line": "−5.5",
-     "pick_side": "home",
-     "pick_team": "Washington Wizards",
-     "pick_team_zh": "華盛頓巫師",
-     "pick_line": "+5.5",
-     "result": "pending",
-     "cover_margin": null,
-     "home_score": null,
-     "away_score": null,
-     "h_wr_1m": 33.3,
-     "a_wr_1m": 50.0,
-     "h_ats_3m": 47.8,
-     "a_ats_3m": 56.5,
-     "h_season_wr": 34.8
     },
     {
      "date": "2026-12-10",
@@ -15630,7 +15557,7 @@
     "wins": 69,
     "losses": 55,
     "pushes": 0,
-    "pending": 7,
+    "pending": 6,
     "n": 124,
     "hit_rate": 55.6
    },
@@ -15658,29 +15585,6 @@
      "h_ats_3m": 31.8,
      "a_ats_3m": 70.8,
      "h_season_wr": 9.1
-    },
-    {
-     "date": "2026-12-10",
-     "home": "Washington Wizards",
-     "away": "Indiana Pacers",
-     "home_zh": "華盛頓巫師",
-     "away_zh": "印第安納溜馬",
-     "spread": -5.5,
-     "home_line": "+5.5",
-     "away_line": "−5.5",
-     "pick_side": "home",
-     "pick_team": "Washington Wizards",
-     "pick_team_zh": "華盛頓巫師",
-     "pick_line": "+5.5",
-     "result": "pending",
-     "cover_margin": null,
-     "home_score": null,
-     "away_score": null,
-     "h_wr_1m": 33.3,
-     "a_wr_1m": 50.0,
-     "h_ats_3m": 47.8,
-     "a_ats_3m": 56.5,
-     "h_season_wr": 34.8
     },
     {
      "date": "2026-12-10",
@@ -28222,54 +28126,6 @@
    "risk_label": "⚠ 容易虧錢",
    "tier_roi_low": 5.2,
    "tier_roi_high": 6.9,
-   "season_tier_risk": "edge",
-   "validated_hit_rate": 49.5,
-   "validated_n": 6496
-  },
-  "2026-12-10|Washington Wizards|Indiana Pacers": {
-   "side": "home",
-   "conflict": false,
-   "score_home": 11.6,
-   "score_away": 0.0,
-   "margin": 11.6,
-   "tier": 1,
-   "votes": [
-    {
-     "key": "home_weak_big_spread",
-     "name_zh": "主場弱隊大讓分",
-     "side": "home",
-     "weight": 11.6,
-     "record": "41–22"
-    },
-    {
-     "key": "mid_spread_home_weak",
-     "name_zh": "讓分 5–10 ＋ 主場弱隊",
-     "side": "home",
-     "weight": 0.0,
-     "record": "25–15",
-     "nested": true
-    },
-    {
-     "key": "mid_spread_dog",
-     "name_zh": "中讓分（5–10）",
-     "side": "home",
-     "weight": 0.0,
-     "record": "69–55",
-     "nested": true
-    }
-   ],
-   "team": "Washington Wizards",
-   "team_zh": "華盛頓巫師",
-   "line": "+5.5",
-   "text": "買 華盛頓巫師 +5.5（票重 11.6 對 0）",
-   "result": "pending",
-   "tier_label_zh": "票重差 6–15",
-   "tier_record": "50–42",
-   "tier_hit_rate": 54.3,
-   "risk": "lose",
-   "risk_label": "⚠ 容易虧錢",
-   "tier_roi_low": 1.6,
-   "tier_roi_high": 3.3,
    "season_tier_risk": "edge",
    "validated_hit_rate": 49.5,
    "validated_n": 6496

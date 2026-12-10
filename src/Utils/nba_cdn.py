@@ -17,7 +17,7 @@ Both need the full stats.nba.com header set plus Referer/Origin (a bare UA = 403
 """
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 import requests
 
@@ -148,6 +148,30 @@ def unpriced_games(schedule_games: list[dict], priced_pairs) -> list[dict]:
         if g.get("status") not in (2, 3) and (g["home"], g["away"]) not in priced
     ]
     return sorted(out, key=lambda g: g.get("tipoff_utc") or "")
+
+
+def upcoming_schedule(start: date, days: int = 7, skip_dates=()) -> list[dict]:
+    """Scheduled, not-yet-started games for the `days` US dates after `start`:
+    [{"date": "2026-12-11", "games": [games_for_date() rows sorted by tip-off]}, ...].
+
+    Dates in `skip_dates` (ISO strings: days that already have a priced board and
+    their own page) and dates without games are left out. The dated exports only
+    exist once a line is posted, so without this the site shows nothing about the
+    days ahead (2026-12-10: the 12/11 Cup final and the next six days were invisible).
+    """
+    skip = set(skip_dates)
+    out = []
+    for offset in range(1, days + 1):
+        d = start + timedelta(days=offset)
+        if d.isoformat() in skip:
+            continue
+        games = [g for g in games_for_date(d) if g.get("status") not in (2, 3)]
+        if games:
+            out.append({
+                "date": d.isoformat(),
+                "games": sorted(games, key=lambda g: g.get("tipoff_utc") or ""),
+            })
+    return out
 
 
 def fetch_boxscore(game_id: str, timeout: int = 30) -> dict | None:

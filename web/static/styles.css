@@ -1814,6 +1814,10 @@ a {
 .unpriced-team { display: inline-flex; align-items: center; white-space: nowrap; }
 .unpriced-at { color: var(--muted); font-size: 11px; }
 .unpriced-row .tipoff-chip { margin-left: auto; }
+.upcoming-panel > summary { cursor: pointer; margin-bottom: 0; }
+.upcoming-panel[open] > summary { margin-bottom: 8px; }
+.upcoming-day + .upcoming-day { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--stroke); }
+.upcoming-date { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
 .pick-row.no-model-row .no-model-text {
     font-size: 12px;
     color: var(--muted);

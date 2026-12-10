@@ -186,3 +186,24 @@ def test_venue_info_flags_neutral_site_cup_final():
             "gameSubLabel": "East Semifinal", "arenaName": "State Farm Arena"}
     assert nba_cdn.venue_info(semi) is None
     assert nba_cdn.venue_info({"isNeutral": True}) == {"neutral": True, "label_zh": "", "arena": ""}
+
+
+def test_upcoming_schedule_lists_future_days_without_a_priced_board(monkeypatch):
+    from datetime import date
+
+    def row(home, away, status=1, tip="2026-12-12T01:00:00Z"):
+        return {"home": home, "away": away, "status": status, "tipoff_utc": tip}
+
+    sched = {
+        date(2026, 12, 11): [row("Boston Celtics", "San Antonio Spurs")],
+        date(2026, 12, 12): [row("A", "B", tip="2026-12-13T03:00:00Z"),
+                             row("C", "D", tip="2026-12-13T00:00:00Z"),
+                             row("E", "F", status=3)],
+        date(2026, 12, 13): [row("G", "H")],
+    }
+    monkeypatch.setattr(nba_cdn, "games_for_date", lambda d: sched.get(d, []))
+
+    out = nba_cdn.upcoming_schedule(date(2026, 12, 10), days=4, skip_dates={"2026-12-13"})
+
+    assert [d["date"] for d in out] == ["2026-12-11", "2026-12-12"]  # 12/13 priced, 12/14 empty
+    assert [(g["away"], g["home"]) for g in out[1]["games"]] == [("D", "C"), ("B", "A")]  # by tip-off, final dropped

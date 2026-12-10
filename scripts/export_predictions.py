@@ -2628,6 +2628,42 @@ def _update_playoff_quarters(today: date) -> None:
         print(f"Playoff quarters: added {added} games → {qf.name}")
 
 
+def _export_upcoming_schedule(today: date, priced_dates) -> None:
+    """web/data/upcoming_schedule.json: scheduled games of the next DAYS_FORWARD days
+    that have no dated export yet (no line posted). Schedule only: no lines, no
+    model output, nothing here is frozen or graded. A failed schedule fetch keeps
+    the previous file (the app drops days that are no longer in the future)."""
+    try:
+        from src.Utils import nba_cdn as _cdn
+        days = []
+        for day in _cdn.upcoming_schedule(today, DAYS_FORWARD, skip_dates=priced_dates):
+            d = date.fromisoformat(day["date"])
+            days.append({
+                "date": day["date"],
+                "label": f"{d.month}/{d.day}",
+                "weekday": "一二三四五六日"[d.weekday()],
+                "games": [{
+                    "home_team": g["home"],
+                    "away_team": g["away"],
+                    "home_team_zh": team_name_zh(g["home"]),
+                    "away_team_zh": team_name_zh(g["away"]),
+                    "home_logo": team_logo_url(g["home"]),
+                    "away_logo": team_logo_url(g["away"]),
+                    "tipoff_utc": g.get("tipoff_utc"),
+                    **_cdn.tipoff_labels(g.get("tipoff_utc")),
+                    **({"venue": g["venue"]} if g.get("venue") else {}),
+                } for g in day["games"]],
+            })
+        out_path = OUT_DIR / "upcoming_schedule.json"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump({"generated_at": _export_stamp(), "from": today.isoformat(), "days": days},
+                      f, ensure_ascii=False, indent=1, default=_serialize)
+        print(f"Upcoming schedule → {out_path.name} "
+              f"({len(days)} days, {sum(len(x['games']) for x in days)} games)")
+    except Exception as _e:  # never block the export
+        print(f"  upcoming schedule failed: {_e}")
+
+
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     today = today_taipei()
@@ -2661,6 +2697,9 @@ def main():
         n = data["summary"]["games"]
         print(f"  wrote {n} games → {out_path.name}")
         exported_dates.append(d.isoformat())
+
+    # Schedule for the days ahead that have no priced board (and so no dated file).
+    _export_upcoming_schedule(today, exported_dates)
 
     # Auto-update playoff quarter scores for conviction classifier.
     _update_playoff_quarters(today)

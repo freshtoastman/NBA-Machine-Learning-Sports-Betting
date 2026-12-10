@@ -593,6 +593,24 @@ def load_strategy_matches() -> dict | None:
     return sm
 
 
+def load_upcoming_schedule(today_: date) -> list[dict]:
+    """Days ahead that are scheduled but not priced yet (upcoming_schedule.json).
+    Days that are no longer in the future, or that got their own dated page since
+    the file was written, are dropped so a stale file cannot show a played slate."""
+    p = DATA_DIR / "upcoming_schedule.json"
+    if not p.exists():
+        return []
+    try:
+        days = json.loads(p.read_text(encoding="utf-8")).get("days") or []
+    except Exception:
+        return []
+    return [
+        d for d in days
+        if d.get("games") and str(d.get("date") or "") > today_.isoformat()
+        and not (DATA_DIR / f"{d['date']}.json").exists()
+    ]
+
+
 def load_frozen_record() -> dict | None:
     """Frozen pre-game record (web/data/frozen_record.json, src/Utils/FrozenRecord.py):
     the only live record the dashboard may quote. Shaped into audit-style blocks."""
@@ -864,6 +882,7 @@ def index():
         weekly_golden=load_weekly_golden(today),
         data={"fanduel": games, "draftkings": {}, "betmgm": {}},
         unpriced_games=data.get("unpriced_games", []) if data else [],
+        upcoming_schedule=load_upcoming_schedule(today) if landed_on_today else [],
         game_profiles_json=game_profiles_json,
     )
 
