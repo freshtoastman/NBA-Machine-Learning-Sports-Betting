@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 342,
- "graded_games": 326,
+ "frozen_games": 355,
+ "graded_games": 339,
  "settled_without_prediction": 16,
- "game_dates": 48,
+ "game_dates": 49,
  "ml": {
-  "wins": 207,
-  "losses": 119,
-  "n": 326,
-  "hit_rate": 63.5,
+  "wins": 213,
+  "losses": 126,
+  "n": 339,
+  "hit_rate": 62.8,
   "ci95": [
-   58.1,
-   68.5
+   57.6,
+   67.8
   ]
  },
  "ou": {
-  "wins": 155,
-  "losses": 171,
-  "n": 326,
-  "hit_rate": 47.5,
+  "wins": 159,
+  "losses": 180,
+  "n": 339,
+  "hit_rate": 46.9,
   "ci95": [
-   42.2,
-   53.0
+   41.7,
+   52.2
   ]
  },
  "ats_model": {
-  "wins": 155,
-  "losses": 171,
-  "n": 326,
+  "wins": 161,
+  "losses": 178,
+  "n": 339,
   "hit_rate": 47.5,
   "ci95": [
    42.2,
-   53.0
+   52.8
   ]
  },
  "ats_shadow_value": {
@@ -47,23 +47,23 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 63,
-  "roi_pct": -5.1,
+  "n": 67,
+  "roi_pct": -4.5,
   "ci95": [
-   -21.6,
+   -20.5,
    11.5
   ],
-  "wins": 43,
-  "losses": 20
+  "wins": 46,
+  "losses": 21
  },
  "ml_shadow_golden_roi": {
-  "n": 23,
-  "roi_pct": 5.5,
+  "n": 24,
+  "roi_pct": 7.6,
   "ci95": [
-   -26.8,
-   37.7
+   -23.6,
+   38.8
   ],
-  "wins": 15,
+  "wins": 16,
   "losses": 8
  },
  "playoff_best_gold_silver": {
@@ -78,61 +78,61 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 218,
-   "losses": 104,
-   "n": 322,
-   "hit_rate": 67.7,
+   "wins": 224,
+   "losses": 111,
+   "n": 335,
+   "hit_rate": 66.9,
    "ci95": [
-    62.4,
-    72.6
+    61.7,
+    71.7
    ]
   },
   "model_when_disagreeing": {
-   "wins": 21,
-   "losses": 35,
-   "n": 56,
-   "hit_rate": 37.5,
+   "wins": 23,
+   "losses": 37,
+   "n": 60,
+   "hit_rate": 38.3,
    "ci95": [
-    26.0,
-    50.6
+    27.1,
+    51.0
    ]
   },
-  "n_prob": 326,
-  "logloss_model": 0.666,
-  "logloss_market": 0.595,
-  "brier_model": 0.228,
-  "brier_market": 0.2053
+  "n_prob": 339,
+  "logloss_model": 0.6731,
+  "logloss_market": 0.6029,
+  "brier_model": 0.2313,
+  "brier_market": 0.2089
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
    "wins": 58,
-   "losses": 20,
-   "n": 78,
-   "hit_rate": 74.4,
+   "losses": 22,
+   "n": 80,
+   "hit_rate": 72.5,
    "ci95": [
-    63.7,
-    82.7
+    61.9,
+    81.1
    ]
   },
   "flat": {
-   "wins": 84,
-   "losses": 49,
-   "n": 133,
-   "hit_rate": 63.2,
+   "wins": 88,
+   "losses": 52,
+   "n": 140,
+   "hit_rate": 62.9,
    "ci95": [
-    54.7,
-    70.9
+    54.6,
+    70.4
    ]
   },
   "against": {
-   "wins": 65,
-   "losses": 50,
-   "n": 115,
-   "hit_rate": 56.5,
+   "wins": 67,
+   "losses": 52,
+   "n": 119,
+   "hit_rate": 56.3,
    "ci95": [
-    47.4,
-    65.2
+    47.3,
+    64.9
    ]
   }
  },
@@ -140,22 +140,22 @@
   "min_points": 1.5,
   "late_side": {
    "wins": 30,
-   "losses": 39,
-   "n": 69,
-   "hit_rate": 43.5,
+   "losses": 40,
+   "n": 70,
+   "hit_rate": 42.9,
    "ci95": [
-    32.4,
-    55.2
+    31.9,
+    54.5
    ]
   },
   "fade": {
-   "wins": 39,
+   "wins": 40,
    "losses": 30,
-   "n": 69,
-   "hit_rate": 56.5,
+   "n": 70,
+   "hit_rate": 57.1,
    "ci95": [
-    44.8,
-    67.6
+    45.5,
+    68.1
    ]
   },
   "forward": {
@@ -164,22 +164,22 @@
    "ci_lower_pct": 52.4,
    "late_side": {
     "wins": 13,
-    "losses": 7,
-    "n": 20,
-    "hit_rate": 65.0,
+    "losses": 8,
+    "n": 21,
+    "hit_rate": 61.9,
     "ci95": [
-     43.3,
-     81.9
+     40.9,
+     79.2
     ]
    },
    "fade": {
-    "wins": 7,
+    "wins": 8,
     "losses": 13,
-    "n": 20,
-    "hit_rate": 35.0,
+    "n": 21,
+    "hit_rate": 38.1,
     "ci95": [
-     18.1,
-     56.7
+     20.8,
+     59.1
     ]
    },
    "met": false
@@ -736,46 +736,54 @@
     "to": -9.5,
     "late_side": "away",
     "late_side_covered": true
+   },
+   {
+    "date": "2026-12-10",
+    "game": "New Orleans Pelicans @ Brooklyn Nets",
+    "from": 1.5,
+    "to": -1.5,
+    "late_side": "away",
+    "late_side_covered": false
    }
   ]
  },
- "pending_games": 14,
+ "pending_games": 1,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 342,
-   "graded_games": 326,
+   "frozen_games": 355,
+   "graded_games": 339,
    "settled_without_prediction": 16,
-   "game_dates": 48,
+   "game_dates": 49,
    "ml": {
-    "wins": 207,
-    "losses": 119,
-    "n": 326,
-    "hit_rate": 63.5,
+    "wins": 213,
+    "losses": 126,
+    "n": 339,
+    "hit_rate": 62.8,
     "ci95": [
-     58.1,
-     68.5
+     57.6,
+     67.8
     ]
    },
    "ou": {
-    "wins": 155,
-    "losses": 171,
-    "n": 326,
-    "hit_rate": 47.5,
+    "wins": 159,
+    "losses": 180,
+    "n": 339,
+    "hit_rate": 46.9,
     "ci95": [
-     42.2,
-     53.0
+     41.7,
+     52.2
     ]
    },
    "ats_model": {
-    "wins": 155,
-    "losses": 171,
-    "n": 326,
+    "wins": 161,
+    "losses": 178,
+    "n": 339,
     "hit_rate": 47.5,
     "ci95": [
      42.2,
-     53.0
+     52.8
     ]
    },
    "ats_shadow_value": {
@@ -789,23 +797,23 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 63,
-    "roi_pct": -5.1,
+    "n": 67,
+    "roi_pct": -4.5,
     "ci95": [
-     -21.6,
+     -20.5,
      11.5
     ],
-    "wins": 43,
-    "losses": 20
+    "wins": 46,
+    "losses": 21
    },
    "ml_shadow_golden_roi": {
-    "n": 23,
-    "roi_pct": 5.5,
+    "n": 24,
+    "roi_pct": 7.6,
     "ci95": [
-     -26.8,
-     37.7
+     -23.6,
+     38.8
     ],
-    "wins": 15,
+    "wins": 16,
     "losses": 8
    },
    "playoff_best_gold_silver": {
@@ -820,61 +828,61 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 218,
-     "losses": 104,
-     "n": 322,
-     "hit_rate": 67.7,
+     "wins": 224,
+     "losses": 111,
+     "n": 335,
+     "hit_rate": 66.9,
      "ci95": [
-      62.4,
-      72.6
+      61.7,
+      71.7
      ]
     },
     "model_when_disagreeing": {
-     "wins": 21,
-     "losses": 35,
-     "n": 56,
-     "hit_rate": 37.5,
+     "wins": 23,
+     "losses": 37,
+     "n": 60,
+     "hit_rate": 38.3,
      "ci95": [
-      26.0,
-      50.6
+      27.1,
+      51.0
      ]
     },
-    "n_prob": 326,
-    "logloss_model": 0.666,
-    "logloss_market": 0.595,
-    "brier_model": 0.228,
-    "brier_market": 0.2053
+    "n_prob": 339,
+    "logloss_model": 0.6731,
+    "logloss_market": 0.6029,
+    "brier_model": 0.2313,
+    "brier_market": 0.2089
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
      "wins": 58,
-     "losses": 20,
-     "n": 78,
-     "hit_rate": 74.4,
+     "losses": 22,
+     "n": 80,
+     "hit_rate": 72.5,
      "ci95": [
-      63.7,
-      82.7
+      61.9,
+      81.1
      ]
     },
     "flat": {
-     "wins": 84,
-     "losses": 49,
-     "n": 133,
-     "hit_rate": 63.2,
+     "wins": 88,
+     "losses": 52,
+     "n": 140,
+     "hit_rate": 62.9,
      "ci95": [
-      54.7,
-      70.9
+      54.6,
+      70.4
      ]
     },
     "against": {
-     "wins": 65,
-     "losses": 50,
-     "n": 115,
-     "hit_rate": 56.5,
+     "wins": 67,
+     "losses": 52,
+     "n": 119,
+     "hit_rate": 56.3,
      "ci95": [
-      47.4,
-      65.2
+      47.3,
+      64.9
      ]
     }
    },
@@ -882,22 +890,22 @@
     "min_points": 1.5,
     "late_side": {
      "wins": 30,
-     "losses": 39,
-     "n": 69,
-     "hit_rate": 43.5,
+     "losses": 40,
+     "n": 70,
+     "hit_rate": 42.9,
      "ci95": [
-      32.4,
-      55.2
+      31.9,
+      54.5
      ]
     },
     "fade": {
-     "wins": 39,
+     "wins": 40,
      "losses": 30,
-     "n": 69,
-     "hit_rate": 56.5,
+     "n": 70,
+     "hit_rate": 57.1,
      "ci95": [
-      44.8,
-      67.6
+      45.5,
+      68.1
      ]
     },
     "forward": {
@@ -906,22 +914,22 @@
      "ci_lower_pct": 52.4,
      "late_side": {
       "wins": 13,
-      "losses": 7,
-      "n": 20,
-      "hit_rate": 65.0,
+      "losses": 8,
+      "n": 21,
+      "hit_rate": 61.9,
       "ci95": [
-       43.3,
-       81.9
+       40.9,
+       79.2
       ]
      },
      "fade": {
-      "wins": 7,
+      "wins": 8,
       "losses": 13,
-      "n": 20,
-      "hit_rate": 35.0,
+      "n": 21,
+      "hit_rate": 38.1,
       "ci95": [
-       18.1,
-       56.7
+       20.8,
+       59.1
       ]
      },
      "met": false
@@ -1478,6 +1486,14 @@
       "to": -9.5,
       "late_side": "away",
       "late_side_covered": true
+     },
+     {
+      "date": "2026-12-10",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "from": 1.5,
+      "to": -1.5,
+      "late_side": "away",
+      "late_side_covered": false
      }
     ]
    }
@@ -1496,16 +1512,16 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 63,
-   "roi_ci_lower": -21.6,
+   "n": 67,
+   "roi_ci_lower": -20.5,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 326,
-   "ci_lower": 42.2,
+   "n": 339,
+   "ci_lower": 41.7,
    "met": false
   }
  },
@@ -1525,5 +1541,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-11T06:01:58"
+ "generated_at": "2026-12-11T15:33:57"
 }
