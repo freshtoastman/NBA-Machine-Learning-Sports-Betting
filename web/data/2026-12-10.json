@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "is_today": false,
- "exported_at": "2026-12-11T22:09:30+08:00",
+ "exported_at": "2026-12-12T06:02:18+08:00",
  "summary": {
   "games": 13,
   "model_games": 13,
@@ -533,6 +533,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Sean Wright",
+      "games": 141,
+      "home_cover_pct": 51.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.8663
+     },
+     {
+      "name": "Aaron Smith",
+      "games": 54,
+      "home_cover_pct": 63.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.0759
+     },
+     {
+      "name": "JD Ralls",
+      "games": 92,
+      "home_cover_pct": 43.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2513
+     }
+    ],
+    "avg_home_cover_pct": 52.5,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1190,6 +1225,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612766/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Jacyn Goble",
+      "games": 158,
+      "home_cover_pct": 50.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Nate Green",
+      "games": 129,
+      "home_cover_pct": 48.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.7249
+     },
+     {
+      "name": "Phenizee Ransom",
+      "games": 131,
+      "home_cover_pct": 39.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.0227
+     }
+    ],
+    "avg_home_cover_pct": 45.9,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1804,6 +1874,40 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612753/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Marc Davis",
+      "games": 162,
+      "home_cover_pct": 46.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3875
+     },
+     {
+      "name": "Karl Lane",
+      "games": 139,
+      "home_cover_pct": 48.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.7345
+     },
+     {
+      "name": "Brent Haskill",
+      "games": 22,
+      "home_cover_pct": 50.0,
+      "significant": false,
+      "direction": null
+     }
+    ],
+    "avg_home_cover_pct": 48.2,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -2429,6 +2533,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Josh Tiven",
+      "games": 162,
+      "home_cover_pct": 49.4,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9374
+     },
+     {
+      "name": "Brandon Schwab",
+      "games": 117,
+      "home_cover_pct": 49.6,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Pat O'Connell",
+      "games": 58,
+      "home_cover_pct": 67.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.0119
+     }
+    ],
+    "avg_home_cover_pct": 55.4,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -3046,6 +3185,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Nick Buchert",
+      "games": 165,
+      "home_cover_pct": 50.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.8763
+     },
+     {
+      "name": "Ashley Moyer-Gleich",
+      "games": 66,
+      "home_cover_pct": 51.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9022
+     },
+     {
+      "name": "Jenna Schroeder",
+      "games": 115,
+      "home_cover_pct": 53.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4558
+     }
+    ],
+    "avg_home_cover_pct": 52.1,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -3701,6 +3875,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612760/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Brent Barnaky",
+      "games": 157,
+      "home_cover_pct": 46.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4249
+     },
+     {
+      "name": "Jason Goldenberg",
+      "games": 137,
+      "home_cover_pct": 43.8,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1714
+     },
+     {
+      "name": "Robert Hussey",
+      "games": 109,
+      "home_cover_pct": 48.6,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.8482
+     }
+    ],
+    "avg_home_cover_pct": 46.3,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -4310,6 +4519,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612745/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Tre Maddox",
+      "games": 130,
+      "home_cover_pct": 50.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "CJ Washington",
+      "games": 119,
+      "home_cover_pct": 43.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1992
+     },
+     {
+      "name": "Brett Nansel",
+      "games": 80,
+      "home_cover_pct": 43.8,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3143
+     }
+    ],
+    "avg_home_cover_pct": 45.8,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -4968,6 +5212,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612765/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "John Goble",
+      "games": 152,
+      "home_cover_pct": 55.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2236
+     },
+     {
+      "name": "Dedric Taylor",
+      "games": 93,
+      "home_cover_pct": 50.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Rodney Mott",
+      "games": 103,
+      "home_cover_pct": 49.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     }
+    ],
+    "avg_home_cover_pct": 51.8,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -5579,6 +5858,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Ed Malloy",
+      "games": 128,
+      "home_cover_pct": 54.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3309
+     },
+     {
+      "name": "Jonathan Sterling",
+      "games": 109,
+      "home_cover_pct": 56.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1797
+     },
+     {
+      "name": "Matt Kallio",
+      "games": 92,
+      "home_cover_pct": 55.4,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3481
+     }
+    ],
+    "avg_home_cover_pct": 55.7,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -6181,6 +6495,40 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "James Williams",
+      "games": 159,
+      "home_cover_pct": 52.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6343
+     },
+     {
+      "name": "Andy Nagy",
+      "games": 146,
+      "home_cover_pct": 44.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2143
+     },
+     {
+      "name": "Nate Cearley",
+      "games": 17,
+      "home_cover_pct": 47.1,
+      "significant": false,
+      "direction": null
+     }
+    ],
+    "avg_home_cover_pct": 47.9,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -6776,6 +7124,40 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612747/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Bill Kennedy",
+      "games": 100,
+      "home_cover_pct": 46.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4841
+     },
+     {
+      "name": "Eric Lewis",
+      "games": 28,
+      "home_cover_pct": 60.7,
+      "significant": false,
+      "direction": null
+     },
+     {
+      "name": "J.T. Orr",
+      "games": 109,
+      "home_cover_pct": 54.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4437
+     }
+    ],
+    "avg_home_cover_pct": 53.6,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -7391,6 +7773,33 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Mark Lindsay",
+      "games": 156,
+      "home_cover_pct": 50.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Ray Acosta",
+      "games": 163,
+      "home_cover_pct": 49.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     }
+    ],
+    "avg_home_cover_pct": 49.9,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -7988,6 +8397,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612758/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Brian Forte",
+      "games": 148,
+      "home_cover_pct": 52.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6812
+     },
+     {
+      "name": "Che Flores",
+      "games": 92,
+      "home_cover_pct": 46.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6024
+     },
+     {
+      "name": "Derrick Collins",
+      "games": 93,
+      "home_cover_pct": 49.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     }
+    ],
+    "avg_home_cover_pct": 49.4,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {

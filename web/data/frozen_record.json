@@ -1218,7 +1218,7 @@
    }
   ]
  },
- "pending_games": 1,
+ "pending_games": 8,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
@@ -2483,5 +2483,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-11T22:09:32"
+ "generated_at": "2026-12-12T06:02:20"
 }

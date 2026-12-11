@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "is_today": false,
- "exported_at": "2026-12-11T22:09:30+08:00",
+ "exported_at": "2026-12-12T06:02:19+08:00",
  "summary": {
   "games": 4,
   "model_games": 4,
@@ -537,16 +537,16 @@
     "officials": [
      {
       "name": "Karl Lane",
-      "games": 138,
-      "home_cover_pct": 48.6,
+      "games": 139,
+      "home_cover_pct": 48.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.7985
+      "p_value": 0.7345
      },
      {
       "name": "Jacyn Goble",
-      "games": 157,
-      "home_cover_pct": 50.3,
+      "games": 158,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -560,7 +560,7 @@
       "p_value": 0.4635
      }
     ],
-    "avg_home_cover_pct": 50.9,
+    "avg_home_cover_pct": 50.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1196,22 +1196,22 @@
     "officials": [
      {
       "name": "Josh Tiven",
-      "games": 161,
-      "home_cover_pct": 49.1,
+      "games": 162,
+      "home_cover_pct": 49.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.8748
+      "p_value": 0.9374
      },
      {
       "name": "Mark Lindsay",
-      "games": 155,
-      "home_cover_pct": 49.7,
+      "games": 156,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 49.4,
+    "avg_home_cover_pct": 49.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1872,19 +1872,19 @@
     "officials": [
      {
       "name": "Brent Barnaky",
-      "games": 156,
-      "home_cover_pct": 46.8,
+      "games": 157,
+      "home_cover_pct": 46.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.4713
+      "p_value": 0.4249
      },
      {
       "name": "Aaron Smith",
-      "games": 53,
-      "home_cover_pct": 62.3,
+      "games": 54,
+      "home_cover_pct": 63.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.0984
+      "p_value": 0.0759
      },
      {
       "name": "Tyler Ricks",
@@ -1895,7 +1895,7 @@
       "p_value": 0.4222
      }
     ],
-    "avg_home_cover_pct": 51.3,
+    "avg_home_cover_pct": 51.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2525,22 +2525,22 @@
      },
      {
       "name": "Bill Kennedy",
-      "games": 99,
-      "home_cover_pct": 46.5,
+      "games": 100,
+      "home_cover_pct": 46.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.5467
+      "p_value": 0.4841
      },
      {
       "name": "CJ Washington",
-      "games": 118,
-      "home_cover_pct": 44.1,
+      "games": 119,
+      "home_cover_pct": 43.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.2313
+      "p_value": 0.1992
      }
     ],
-    "avg_home_cover_pct": 48.0,
+    "avg_home_cover_pct": 47.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

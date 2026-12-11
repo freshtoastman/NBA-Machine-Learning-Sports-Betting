@@ -877,6 +877,16 @@
     "home_score": 115,
     "away_score": 103,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-12",
+    "home": "Washington Wizards",
+    "away": "Charlotte Hornets",
+    "spread": -1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Dallas Mavericks:Miami Heat": [
@@ -3009,6 +3019,16 @@
     "home_score": 116,
     "away_score": 121,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-12",
+    "home": "Philadelphia 76ers",
+    "away": "Orlando Magic",
+    "spread": 4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Brooklyn Nets:Chicago Bulls": [
@@ -3547,6 +3567,16 @@
     "home_score": 105,
     "away_score": 108,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-12",
+    "home": "Miami Heat",
+    "away": "New York Knicks",
+    "spread": 2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Detroit Pistons:Milwaukee Bucks": [
@@ -3629,6 +3659,16 @@
     "home_score": 107,
     "away_score": 120,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-12",
+    "home": "Utah Jazz",
+    "away": "Denver Nuggets",
+    "spread": -6.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Golden State Warriors:Portland Trail Blazers": [
@@ -4055,6 +4095,42 @@
     "home_score": 129,
     "away_score": 95,
     "ats_result": "home"
+   }
+  ],
+  "Memphis Grizzlies:Milwaukee Bucks": [
+   {
+    "date": "2026-12-12",
+    "home": "Memphis Grizzlies",
+    "away": "Milwaukee Bucks",
+    "spread": 9.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Minnesota Timberwolves:Phoenix Suns": [
+   {
+    "date": "2026-12-12",
+    "home": "Phoenix Suns",
+    "away": "Minnesota Timberwolves",
+    "spread": -2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
+   }
+  ],
+  "Atlanta Hawks:Portland Trail Blazers": [
+   {
+    "date": "2026-12-12",
+    "home": "Portland Trail Blazers",
+    "away": "Atlanta Hawks",
+    "spread": 2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ]
  }

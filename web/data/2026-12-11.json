@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "is_today": true,
- "exported_at": "2026-12-11T22:09:30+08:00",
+ "is_today": false,
+ "exported_at": "2026-12-12T06:02:18+08:00",
  "summary": {
   "games": 1,
   "model_games": 1,
@@ -15,13 +15,27 @@
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
   "injury_alerts": [
+   "San Antonio Spurs: Dylan Harper (可能出賽)",
+   "San Antonio Spurs: Victor Wembanyama (可能出賽)",
    "San Antonio Spurs: Luke Kornet (缺陣)",
-   "San Antonio Spurs: Tobias Harris (缺陣)",
-   "San Antonio Spurs: Dylan Harper (存疑)",
-   "San Antonio Spurs: Victor Wembanyama (存疑)"
+   "San Antonio Spurs: Tobias Harris (缺陣)"
   ],
   "scheduled_games": 1,
-  "unpriced_games": 0
+  "unpriced_games": 0,
+  "ml_correct": 0,
+  "ml_graded": 0,
+  "ml_hit_rate": null,
+  "ou_correct": 0,
+  "ou_graded": 0,
+  "ou_hit_rate": null,
+  "value_decided": 0,
+  "value_wins": 0,
+  "value_losses": 0,
+  "value_hit_rate": null,
+  "golden_decided": 0,
+  "golden_wins": 0,
+  "golden_losses": 0,
+  "golden_hit_rate": null
  },
  "games": {
   "San Antonio Spurs:Boston Celtics": {
@@ -33,10 +47,10 @@
    "ou_pick": "OVER",
    "ou_value": 213.5,
    "ou_confidence": 59.4,
-   "home_team_ev": -1.26,
-   "away_team_ev": -5.8,
-   "home_team_odds": 116,
-   "away_team_odds": -136,
+   "home_team_ev": -4.91,
+   "away_team_ev": -3.96,
+   "home_team_odds": 108,
+   "away_team_odds": -130,
    "home_kelly": 0,
    "away_kelly": 0,
    "is_historical": true,
@@ -494,8 +508,8 @@
    "value_edge": null,
    "value_ev": null,
    "value_prob": null,
-   "fair_home": 44.5,
-   "fair_away": 55.5,
+   "fair_home": 46.0,
+   "fair_away": 54.0,
    "ml_shadow_value": false,
    "ml_shadow_golden": false,
    "ml_value_reference_only": true,
@@ -533,10 +547,10 @@
     "arena": "Hinkle Fieldhouse, Indianapolis"
    },
    "injuries_away": [
+    "Dylan Harper (可能出賽)",
+    "Victor Wembanyama (可能出賽)",
     "Luke Kornet (缺陣)",
-    "Tobias Harris (缺陣)",
-    "Dylan Harper (存疑)",
-    "Victor Wembanyama (存疑)"
+    "Tobias Harris (缺陣)"
    ],
    "odds_history": [
     {
@@ -562,29 +576,37 @@
      "ml_home": 116,
      "ml_away": -136,
      "source": "sbr_fanduel"
+    },
+    {
+     "fetched_at": "2026-12-11T22:00:31+00:00",
+     "spread": -2.5,
+     "ou": 213.5,
+     "ml_home": 108,
+     "ml_away": -130,
+     "source": "sbr_fanduel"
     }
    ],
    "spread_first": -1.5,
    "spread_last": -2.5,
    "spread_move": -1.0,
    "spread_first_fetched_at": "2026-12-10T22:00:24+00:00",
-   "spread_last_fetched_at": "2026-12-11T14:06:57+00:00",
+   "spread_last_fetched_at": "2026-12-11T22:00:31+00:00",
    "line_source": "sbr_fanduel",
    "line_source_label": "FanDuel",
    "ou_first": 210.5,
    "ou_last": 213.5,
    "ou_move": 3.0,
    "pregame": {
-    "frozen_at": "2026-12-11T22:09:30+08:00",
-    "revisions": 4,
+    "frozen_at": "2026-12-12T06:02:18+08:00",
+    "revisions": 5,
     "locked": false,
     "winner": "away",
     "home_confidence": 45.7,
     "away_confidence": 54.3,
-    "home_team_odds": 116,
-    "away_team_odds": -136,
-    "home_team_ev": -1.26,
-    "away_team_ev": -5.8,
+    "home_team_odds": 108,
+    "away_team_odds": -130,
+    "home_team_ev": -4.91,
+    "away_team_ev": -3.96,
     "home_kelly": 0,
     "away_kelly": 0,
     "value_side": null,
@@ -625,12 +647,12 @@
     "ou_move": 3.0,
     "injuries_home": [],
     "injuries_away": [
+     "Dylan Harper (可能出賽)",
+     "Victor Wembanyama (可能出賽)",
      "Luke Kornet (缺陣)",
-     "Tobias Harris (缺陣)",
-     "Dylan Harper (存疑)",
-     "Victor Wembanyama (存疑)"
+     "Tobias Harris (缺陣)"
     ],
-    "spread_last_fetched_at": "2026-12-11T14:06:57+00:00",
+    "spread_last_fetched_at": "2026-12-11T22:00:31+00:00",
     "line_source": "sbr_fanduel"
    },
    "pregame_missing": false,

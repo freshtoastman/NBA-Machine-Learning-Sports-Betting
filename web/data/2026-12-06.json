@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "is_today": false,
- "exported_at": "2026-12-11T22:09:31+08:00",
+ "exported_at": "2026-12-12T06:02:19+08:00",
  "summary": {
   "games": 7,
   "model_games": 7,
@@ -537,19 +537,19 @@
     "officials": [
      {
       "name": "Nick Buchert",
-      "games": 164,
-      "home_cover_pct": 51.2,
+      "games": 165,
+      "home_cover_pct": 50.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.8149
+      "p_value": 0.8763
      },
      {
       "name": "Brian Forte",
-      "games": 147,
-      "home_cover_pct": 51.7,
+      "games": 148,
+      "home_cover_pct": 52.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.7416
+      "p_value": 0.6812
      },
      {
       "name": "Dannica Baroody",
@@ -1837,19 +1837,19 @@
     "officials": [
      {
       "name": "Ray Acosta",
-      "games": 162,
-      "home_cover_pct": 49.4,
+      "games": 163,
+      "home_cover_pct": 49.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.9374
+      "p_value": 1.0
      },
      {
       "name": "Ashley Moyer-Gleich",
-      "games": 65,
-      "home_cover_pct": 52.3,
+      "games": 66,
+      "home_cover_pct": 51.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.8043
+      "p_value": 0.9022
      },
      {
       "name": "Suyash Mehta",
@@ -1860,7 +1860,7 @@
       "p_value": 0.5546
      }
     ],
-    "avg_home_cover_pct": 51.7,
+    "avg_home_cover_pct": 51.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2518,8 +2518,8 @@
      },
      {
       "name": "Tre Maddox",
-      "games": 129,
-      "home_cover_pct": 50.4,
+      "games": 130,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -2533,7 +2533,7 @@
       "p_value": 0.0699
      }
     ],
-    "avg_home_cover_pct": 45.8,
+    "avg_home_cover_pct": 45.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3854,11 +3854,11 @@
      },
      {
       "name": "Jason Goldenberg",
-      "games": 136,
-      "home_cover_pct": 44.1,
+      "games": 137,
+      "home_cover_pct": 43.8,
       "significant": false,
       "direction": null,
-      "p_value": 0.1982
+      "p_value": 0.1714
      },
      {
       "name": "Matt Myers",
@@ -3869,7 +3869,7 @@
       "p_value": 0.6368
      }
     ],
-    "avg_home_cover_pct": 48.3,
+    "avg_home_cover_pct": 48.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4520,8 +4520,8 @@
      },
      {
       "name": "Eric Lewis",
-      "games": 27,
-      "home_cover_pct": 63.0,
+      "games": 28,
+      "home_cover_pct": 60.7,
       "significant": false,
       "direction": null
      },
@@ -4534,7 +4534,7 @@
       "p_value": 0.0581
      }
     ],
-    "avg_home_cover_pct": 49.2,
+    "avg_home_cover_pct": 48.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
