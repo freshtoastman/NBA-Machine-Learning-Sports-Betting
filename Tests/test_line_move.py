@@ -110,5 +110,41 @@ class SpreadMoveAtsTally(unittest.TestCase):
         self.assertEqual(out["rows"][0]["late_side"], "away")
 
 
+class TotalMoveOuTally(unittest.TestCase):
+    """FrozenRecord.total_move_ou: side a >=3.0 same-book total move points at, at the frozen total."""
+
+    @staticmethod
+    def _game(frozen, rows, result, source="sbr_fanduel"):
+        return {"home_team": "H", "away_team": "A", "ou_value": frozen, "line_source": source,
+                "odds_history": [{"ou": o, "source": src} for o, src in rows],
+                "actual_ou_result": result, "actual_winner": "home", "pregame": {"locked": True}}
+
+    def test_same_book_total_move_ignores_a_fallback_opener(self):
+        from src.Utils.FrozenRecord import same_book_total_move
+        g = self._game(220.5, [(214.5, "sbr_draftkings_open"), (219.5, "sbr_fanduel")], "OVER")
+        self.assertEqual(same_book_total_move(g), 1.0)
+        g = self._game(210.5, [(213.5, "sbr_fanduel_open"), (210.5, "sbr_fanduel")], "UNDER")
+        self.assertEqual(same_book_total_move(g), -3.0)
+        self.assertIsNone(same_book_total_move(self._game(None, [(213.5, "sbr_fanduel_open")], "OVER")))
+        self.assertIsNone(same_book_total_move(self._game(210.5, [], "OVER")))
+
+    def test_tally_counts_move_side_and_forward_sample(self):
+        from src.Utils import FrozenRecord
+        b = FrozenRecord._Bucket()
+        fd = [(220.5, "sbr_fanduel_open")]
+        b.add("2026-11-18", self._game(216.5, fd, "UNDER"))                         # fell 4, under hit
+        b.add("2026-11-18", self._game(223.5, fd, "UNDER"))                         # rose 3, over missed
+        b.add("2026-11-18", self._game(218.5, fd, "UNDER"))                         # 2.0: below the bar
+        b.add("2026-11-18", self._game(216.5, fd, None))                            # push: not counted
+        b.add(FrozenRecord.TOTAL_MOVE_FORWARD_FROM, self._game(224.5, fd, "OVER"))  # forward sample, hit
+        out = b.summary()["total_move_ou"]
+        self.assertEqual((out["move_side"]["wins"], out["move_side"]["n"]), (2, 3))
+        fwd = out["forward"]
+        self.assertEqual((fwd["move_side"]["wins"], fwd["move_side"]["n"]), (1, 1))
+        self.assertFalse(fwd["met"])
+        self.assertEqual(out["rows"][0]["from"], 220.5)
+        self.assertEqual(out["rows"][0]["move_side"], "UNDER")
+
+
 if __name__ == "__main__":
     unittest.main()

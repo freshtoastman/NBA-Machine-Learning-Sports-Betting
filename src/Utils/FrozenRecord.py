@@ -89,6 +89,16 @@ LINE_MOVE_POINTS = 1.0   # frozen spread vs opener, in points, to count as "move
 SPREAD_MOVE_ATS_POINTS = 1.5
 FADE_FORWARD_FROM = "2026-11-20"
 FADE_FORWARD_MIN = 50
+# Total-move O/U tally: the frozen total vs the SAME book's first odds_history total.
+# A 2026-12-11 look-back over 339 graded games found that when the total moved >= 3
+# points, the side the move pointed at (OVER if it rose, UNDER if it fell) won 43-25 at
+# the frozen total (same-book rows only, as tallied below: 34-21). That was one of several slices tried
+# after the fact, exactly like the spread fade above, so it is NOT a signal. Moves from
+# TOTAL_MOVE_FORWARD_FROM on are counted separately; nothing is shown as a pick unless
+# that forward sample alone reaches TOTAL_MOVE_FORWARD_MIN with a CI lower bound > 52.4%.
+TOTAL_MOVE_OU_POINTS = 3.0
+TOTAL_MOVE_FORWARD_FROM = "2026-12-11"
+TOTAL_MOVE_FORWARD_MIN = 50
 
 
 def season_of(iso: str) -> str:
@@ -139,6 +149,23 @@ def _has_prediction(g: dict) -> bool:
             or g.get("ou_pick") in ("OVER", "UNDER"))
 
 
+def same_book_total_move(g: dict) -> float | None:
+    """Frozen total minus the first odds_history total from the same book (> 0 = the
+    total rose). None without a frozen total or a row from the frozen line's book."""
+    frozen = g.get("ou_value")
+    rows = [r for r in (g.get("odds_history") or []) if isinstance(r, dict) and r.get("ou") is not None]
+    if frozen is None or not rows:
+        return None
+    book = _book(g.get("line_source") or rows[-1].get("source"))
+    for r in rows:
+        if _book(r.get("source")) == book:
+            try:
+                return round(float(frozen) - float(r["ou"]), 1)
+            except (TypeError, ValueError):
+                return None
+    return None
+
+
 class _Bucket:
     def __init__(self):
         self.frozen = 0
@@ -165,6 +192,37 @@ class _Bucket:
         self.move_late = [0, 0]
         self.move_late_forward = [0, 0]
         self.move_rows = []
+        # Side a >= TOTAL_MOVE_OU_POINTS same-book total move points at, graded at the frozen total.
+        self.total_move = [0, 0]
+        self.total_move_forward = [0, 0]
+        self.total_move_rows = []
+
+    def _add_total_move(self, iso: str, g: dict):
+        res = g.get("actual_ou_result")
+        move = same_book_total_move(g)
+        if res not in ("OVER", "UNDER") or move is None or abs(move) < TOTAL_MOVE_OU_POINTS:
+            return
+        side = "OVER" if move > 0 else "UNDER"
+        hit = side == res
+        self.total_move[0] += hit
+        self.total_move[1] += 1
+        if iso >= TOTAL_MOVE_FORWARD_FROM:
+            self.total_move_forward[0] += hit
+            self.total_move_forward[1] += 1
+        self.total_move_rows.append({"date": iso, "game": f"{g.get('away_team')} @ {g.get('home_team')}",
+                                     "from": round(float(g["ou_value"]) - move, 1), "to": g["ou_value"],
+                                     "move_side": side, "move_side_hit": hit})
+
+    def _total_move_ou(self) -> dict:
+        fwd = rec(*self.total_move_forward)
+        floor = 52.4
+        lo = fwd["ci95"][0]
+        return {"min_points": TOTAL_MOVE_OU_POINTS,
+                "move_side": rec(*self.total_move),
+                "forward": {"from": TOTAL_MOVE_FORWARD_FROM, "min_moves": TOTAL_MOVE_FORWARD_MIN,
+                            "ci_lower_pct": floor, "move_side": fwd,
+                            "met": bool(fwd["n"] >= TOTAL_MOVE_FORWARD_MIN and lo is not None and lo > floor)},
+                "rows": self.total_move_rows[-80:]}
 
     def _add_spread_move(self, iso: str, g: dict):
         atsw = g.get("ats_winner")
@@ -202,6 +260,7 @@ class _Bucket:
         if not _graded(g):
             return
         self._add_spread_move(iso, g)   # needs lines + a final only, so opening-week stubs count
+        self._add_total_move(iso, g)
         if not _has_prediction(g):
             self.settled_without_prediction += 1
             return
@@ -297,6 +356,7 @@ class _Bucket:
             "ml_by_line_move": {"min_points": LINE_MOVE_POINTS,
                                 **{k: rec(*v) for k, v in self.ml_by_move.items()}},
             "spread_move_ats": self._spread_move_ats(),
+            "total_move_ou": self._total_move_ou(),
         }
 
 

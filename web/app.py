@@ -689,6 +689,16 @@ def load_frozen_record() -> dict | None:
                 f"{ff.get('wins', 0)}-{ff.get('losses', 0)}，滿 {fwd.get('min_moves', 50)} 筆才檢定")
         fr["blocks"][-1]["items"].append(
             item(f"讓分移動 ≥{sm.get('min_points', 1.5):g} 分時，跟著移動方向下注的過盤率", sm["late_side"], note=note))
+    # Side a big total move points at, graded at the frozen total (reference only).
+    tm = fr.get("total_move_ou") or {}
+    if (tm.get("move_side") or {}).get("n"):
+        fwd = tm.get("forward") or {}
+        ff = fwd.get("move_side") or {}
+        note = (f"事後回看才發現的切分，不能當訊號；{fwd.get('from', '')[5:].replace('-', '/')} 起另計前瞻樣本 "
+                f"{ff.get('wins', 0)}-{ff.get('losses', 0)}，滿 {fwd.get('min_moves', 50)} 筆才檢定")
+        fr["blocks"][-1]["items"].append(
+            item(f"大小分移動 ≥{tm.get('min_points', 3.0):g} 分時，跟著移動方向（升→大分、降→小分）的命中率",
+                 tm["move_side"], note=note))
     fr["has_graded"] = bool(fr.get("graded_games"))
     return fr
 

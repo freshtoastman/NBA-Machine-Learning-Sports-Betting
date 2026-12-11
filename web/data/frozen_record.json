@@ -747,6 +747,477 @@
    }
   ]
  },
+ "total_move_ou": {
+  "min_points": 3.0,
+  "move_side": {
+   "wins": 34,
+   "losses": 21,
+   "n": 55,
+   "hit_rate": 61.8,
+   "ci95": [
+    48.6,
+    73.5
+   ]
+  },
+  "forward": {
+   "from": "2026-12-11",
+   "min_moves": 50,
+   "ci_lower_pct": 52.4,
+   "move_side": {
+    "wins": 0,
+    "losses": 0,
+    "n": 0,
+    "hit_rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "met": false
+  },
+  "rows": [
+   {
+    "date": "2026-10-26",
+    "game": "Memphis Grizzlies @ Utah Jazz",
+    "from": 239.5,
+    "to": 236.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-28",
+    "game": "Philadelphia 76ers @ Indiana Pacers",
+    "from": 237.5,
+    "to": 234.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-28",
+    "game": "Charlotte Hornets @ Detroit Pistons",
+    "from": 215.5,
+    "to": 212.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-28",
+    "game": "Los Angeles Lakers @ LA Clippers",
+    "from": 227.5,
+    "to": 224.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-30",
+    "game": "Charlotte Hornets @ Washington Wizards",
+    "from": 223.5,
+    "to": 219.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-30",
+    "game": "New York Knicks @ Philadelphia 76ers",
+    "from": 229.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-10-30",
+    "game": "Indiana Pacers @ Miami Heat",
+    "from": 239.5,
+    "to": 236.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-01",
+    "game": "Toronto Raptors @ Los Angeles Lakers",
+    "from": 228.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-02",
+    "game": "Brooklyn Nets @ New York Knicks",
+    "from": 221.5,
+    "to": 218.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-02",
+    "game": "Sacramento Kings @ Dallas Mavericks",
+    "from": 235.5,
+    "to": 231.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-02",
+    "game": "Boston Celtics @ Houston Rockets",
+    "from": 219.5,
+    "to": 215.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-04",
+    "game": "Minnesota Timberwolves @ Houston Rockets",
+    "from": 224.5,
+    "to": 219.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-04",
+    "game": "Dallas Mavericks @ San Antonio Spurs",
+    "from": 229.5,
+    "to": 226.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-04",
+    "game": "Atlanta Hawks @ Washington Wizards",
+    "from": 234.5,
+    "to": 230.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-06",
+    "game": "Philadelphia 76ers @ Cleveland Cavaliers",
+    "from": 228.5,
+    "to": 231.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-06",
+    "game": "Boston Celtics @ Charlotte Hornets",
+    "from": 210.5,
+    "to": 207.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-07",
+    "game": "Washington Wizards @ Oklahoma City Thunder",
+    "from": 220.5,
+    "to": 223.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-08",
+    "game": "Los Angeles Lakers @ Detroit Pistons",
+    "from": 222.5,
+    "to": 217.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-08",
+    "game": "Brooklyn Nets @ Dallas Mavericks",
+    "from": 218.5,
+    "to": 223.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-09",
+    "game": "Denver Nuggets @ Houston Rockets",
+    "from": 222.5,
+    "to": 218.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-12",
+    "game": "Toronto Raptors @ Philadelphia 76ers",
+    "from": 220.5,
+    "to": 223.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-14",
+    "game": "Dallas Mavericks @ Cleveland Cavaliers",
+    "from": 231.5,
+    "to": 227.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-16",
+    "game": "Memphis Grizzlies @ Washington Wizards",
+    "from": 229.5,
+    "to": 232.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-16",
+    "game": "Houston Rockets @ Miami Heat",
+    "from": 229.5,
+    "to": 232.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-16",
+    "game": "Golden State Warriors @ New Orleans Pelicans",
+    "from": 226.5,
+    "to": 223.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-18",
+    "game": "Washington Wizards @ Toronto Raptors",
+    "from": 228.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-18",
+    "game": "Detroit Pistons @ New Orleans Pelicans",
+    "from": 229.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-18",
+    "game": "Golden State Warriors @ Dallas Mavericks",
+    "from": 222.5,
+    "to": 225.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-19",
+    "game": "Portland Trail Blazers @ Milwaukee Bucks",
+    "from": 226.5,
+    "to": 229.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-22",
+    "game": "Indiana Pacers @ New York Knicks",
+    "from": 216.5,
+    "to": 213.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-23",
+    "game": "Utah Jazz @ Los Angeles Lakers",
+    "from": 228.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-25",
+    "game": "Miami Heat @ Philadelphia 76ers",
+    "from": 240.5,
+    "to": 237.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-25",
+    "game": "Chicago Bulls @ Charlotte Hornets",
+    "from": 222.5,
+    "to": 219.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-25",
+    "game": "Brooklyn Nets @ Milwaukee Bucks",
+    "from": 231.5,
+    "to": 234.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-25",
+    "game": "Sacramento Kings @ Golden State Warriors",
+    "from": 218.5,
+    "to": 215.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Milwaukee Bucks @ Detroit Pistons",
+    "from": 222.5,
+    "to": 218.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Philadelphia 76ers @ Indiana Pacers",
+    "from": 233.5,
+    "to": 229.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Atlanta Hawks @ Boston Celtics",
+    "from": 222.5,
+    "to": 225.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Dallas Mavericks @ Phoenix Suns",
+    "from": 228.5,
+    "to": 225.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Denver Nuggets @ Utah Jazz",
+    "from": 228.5,
+    "to": 232.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Golden State Warriors @ Portland Trail Blazers",
+    "from": 221.5,
+    "to": 217.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-28",
+    "game": "Indiana Pacers @ Chicago Bulls",
+    "from": 235.5,
+    "to": 231.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-28",
+    "game": "Oklahoma City Thunder @ Milwaukee Bucks",
+    "from": 227.5,
+    "to": 223.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-29",
+    "game": "Orlando Magic @ Detroit Pistons",
+    "from": 208.5,
+    "to": 205.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Boston Celtics @ Dallas Mavericks",
+    "from": 215.5,
+    "to": 219.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-30",
+    "game": "San Antonio Spurs @ Milwaukee Bucks",
+    "from": 224.5,
+    "to": 227.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-11-30",
+    "game": "New Orleans Pelicans @ Sacramento Kings",
+    "from": 227.5,
+    "to": 230.5,
+    "move_side": "OVER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-12-01",
+    "game": "Toronto Raptors @ Houston Rockets",
+    "from": 217.5,
+    "to": 214.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-12-01",
+    "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+    "from": 219.5,
+    "to": 216.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-12-06",
+    "game": "LA Clippers @ Minnesota Timberwolves",
+    "from": 221.5,
+    "to": 216.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-12-07",
+    "game": "Miami Heat @ Indiana Pacers",
+    "from": 237.5,
+    "to": 234.5,
+    "move_side": "UNDER",
+    "move_side_hit": false
+   },
+   {
+    "date": "2026-12-07",
+    "game": "Golden State Warriors @ New Orleans Pelicans",
+    "from": 230.5,
+    "to": 234.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-12-08",
+    "game": "San Antonio Spurs @ Memphis Grizzlies",
+    "from": 220.5,
+    "to": 217.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-12-10",
+    "game": "Toronto Raptors @ Milwaukee Bucks",
+    "from": 225.5,
+    "to": 228.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-12-10",
+    "game": "Cleveland Cavaliers @ Miami Heat",
+    "from": 236.5,
+    "to": 233.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   }
+  ]
+ },
  "pending_games": 1,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
@@ -1496,6 +1967,477 @@
       "late_side_covered": false
      }
     ]
+   },
+   "total_move_ou": {
+    "min_points": 3.0,
+    "move_side": {
+     "wins": 34,
+     "losses": 21,
+     "n": 55,
+     "hit_rate": 61.8,
+     "ci95": [
+      48.6,
+      73.5
+     ]
+    },
+    "forward": {
+     "from": "2026-12-11",
+     "min_moves": 50,
+     "ci_lower_pct": 52.4,
+     "move_side": {
+      "wins": 0,
+      "losses": 0,
+      "n": 0,
+      "hit_rate": null,
+      "ci95": [
+       null,
+       null
+      ]
+     },
+     "met": false
+    },
+    "rows": [
+     {
+      "date": "2026-10-26",
+      "game": "Memphis Grizzlies @ Utah Jazz",
+      "from": 239.5,
+      "to": 236.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-28",
+      "game": "Philadelphia 76ers @ Indiana Pacers",
+      "from": 237.5,
+      "to": 234.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-28",
+      "game": "Charlotte Hornets @ Detroit Pistons",
+      "from": 215.5,
+      "to": 212.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-28",
+      "game": "Los Angeles Lakers @ LA Clippers",
+      "from": 227.5,
+      "to": 224.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-30",
+      "game": "Charlotte Hornets @ Washington Wizards",
+      "from": 223.5,
+      "to": 219.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-30",
+      "game": "New York Knicks @ Philadelphia 76ers",
+      "from": 229.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-10-30",
+      "game": "Indiana Pacers @ Miami Heat",
+      "from": 239.5,
+      "to": 236.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-01",
+      "game": "Toronto Raptors @ Los Angeles Lakers",
+      "from": 228.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-02",
+      "game": "Brooklyn Nets @ New York Knicks",
+      "from": 221.5,
+      "to": 218.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-02",
+      "game": "Sacramento Kings @ Dallas Mavericks",
+      "from": 235.5,
+      "to": 231.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-02",
+      "game": "Boston Celtics @ Houston Rockets",
+      "from": 219.5,
+      "to": 215.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-04",
+      "game": "Minnesota Timberwolves @ Houston Rockets",
+      "from": 224.5,
+      "to": 219.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-04",
+      "game": "Dallas Mavericks @ San Antonio Spurs",
+      "from": 229.5,
+      "to": 226.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-04",
+      "game": "Atlanta Hawks @ Washington Wizards",
+      "from": 234.5,
+      "to": 230.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-06",
+      "game": "Philadelphia 76ers @ Cleveland Cavaliers",
+      "from": 228.5,
+      "to": 231.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-06",
+      "game": "Boston Celtics @ Charlotte Hornets",
+      "from": 210.5,
+      "to": 207.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-07",
+      "game": "Washington Wizards @ Oklahoma City Thunder",
+      "from": 220.5,
+      "to": 223.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-08",
+      "game": "Los Angeles Lakers @ Detroit Pistons",
+      "from": 222.5,
+      "to": 217.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-08",
+      "game": "Brooklyn Nets @ Dallas Mavericks",
+      "from": 218.5,
+      "to": 223.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-09",
+      "game": "Denver Nuggets @ Houston Rockets",
+      "from": 222.5,
+      "to": 218.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-12",
+      "game": "Toronto Raptors @ Philadelphia 76ers",
+      "from": 220.5,
+      "to": 223.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-14",
+      "game": "Dallas Mavericks @ Cleveland Cavaliers",
+      "from": 231.5,
+      "to": 227.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-16",
+      "game": "Memphis Grizzlies @ Washington Wizards",
+      "from": 229.5,
+      "to": 232.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-16",
+      "game": "Houston Rockets @ Miami Heat",
+      "from": 229.5,
+      "to": 232.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-16",
+      "game": "Golden State Warriors @ New Orleans Pelicans",
+      "from": 226.5,
+      "to": 223.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-18",
+      "game": "Washington Wizards @ Toronto Raptors",
+      "from": 228.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-18",
+      "game": "Detroit Pistons @ New Orleans Pelicans",
+      "from": 229.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-18",
+      "game": "Golden State Warriors @ Dallas Mavericks",
+      "from": 222.5,
+      "to": 225.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-19",
+      "game": "Portland Trail Blazers @ Milwaukee Bucks",
+      "from": 226.5,
+      "to": 229.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-22",
+      "game": "Indiana Pacers @ New York Knicks",
+      "from": 216.5,
+      "to": 213.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-23",
+      "game": "Utah Jazz @ Los Angeles Lakers",
+      "from": 228.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-25",
+      "game": "Miami Heat @ Philadelphia 76ers",
+      "from": 240.5,
+      "to": 237.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-25",
+      "game": "Chicago Bulls @ Charlotte Hornets",
+      "from": 222.5,
+      "to": 219.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-25",
+      "game": "Brooklyn Nets @ Milwaukee Bucks",
+      "from": 231.5,
+      "to": 234.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-25",
+      "game": "Sacramento Kings @ Golden State Warriors",
+      "from": 218.5,
+      "to": 215.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Milwaukee Bucks @ Detroit Pistons",
+      "from": 222.5,
+      "to": 218.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Philadelphia 76ers @ Indiana Pacers",
+      "from": 233.5,
+      "to": 229.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Atlanta Hawks @ Boston Celtics",
+      "from": 222.5,
+      "to": 225.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Dallas Mavericks @ Phoenix Suns",
+      "from": 228.5,
+      "to": 225.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Denver Nuggets @ Utah Jazz",
+      "from": 228.5,
+      "to": 232.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-27",
+      "game": "Golden State Warriors @ Portland Trail Blazers",
+      "from": 221.5,
+      "to": 217.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-28",
+      "game": "Indiana Pacers @ Chicago Bulls",
+      "from": 235.5,
+      "to": 231.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-28",
+      "game": "Oklahoma City Thunder @ Milwaukee Bucks",
+      "from": 227.5,
+      "to": 223.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-29",
+      "game": "Orlando Magic @ Detroit Pistons",
+      "from": 208.5,
+      "to": 205.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-11-30",
+      "game": "Boston Celtics @ Dallas Mavericks",
+      "from": 215.5,
+      "to": 219.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-30",
+      "game": "San Antonio Spurs @ Milwaukee Bucks",
+      "from": 224.5,
+      "to": 227.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-11-30",
+      "game": "New Orleans Pelicans @ Sacramento Kings",
+      "from": 227.5,
+      "to": 230.5,
+      "move_side": "OVER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-12-01",
+      "game": "Toronto Raptors @ Houston Rockets",
+      "from": 217.5,
+      "to": 214.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-12-01",
+      "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+      "from": 219.5,
+      "to": 216.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-12-06",
+      "game": "LA Clippers @ Minnesota Timberwolves",
+      "from": 221.5,
+      "to": 216.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-12-07",
+      "game": "Miami Heat @ Indiana Pacers",
+      "from": 237.5,
+      "to": 234.5,
+      "move_side": "UNDER",
+      "move_side_hit": false
+     },
+     {
+      "date": "2026-12-07",
+      "game": "Golden State Warriors @ New Orleans Pelicans",
+      "from": 230.5,
+      "to": 234.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-12-08",
+      "game": "San Antonio Spurs @ Memphis Grizzlies",
+      "from": 220.5,
+      "to": 217.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-12-10",
+      "game": "Toronto Raptors @ Milwaukee Bucks",
+      "from": 225.5,
+      "to": 228.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-12-10",
+      "game": "Cleveland Cavaliers @ Miami Heat",
+      "from": 236.5,
+      "to": 233.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     }
+    ]
    }
   }
  },
@@ -1541,5 +2483,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-11T15:33:57"
+ "generated_at": "2026-12-11T22:09:32"
 }
