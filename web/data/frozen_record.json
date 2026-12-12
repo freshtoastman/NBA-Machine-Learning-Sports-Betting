@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 355,
- "graded_games": 339,
+ "frozen_games": 356,
+ "graded_games": 340,
  "settled_without_prediction": 16,
- "game_dates": 49,
+ "game_dates": 50,
  "ml": {
   "wins": 213,
-  "losses": 126,
-  "n": 339,
-  "hit_rate": 62.8,
+  "losses": 127,
+  "n": 340,
+  "hit_rate": 62.6,
   "ci95": [
-   57.6,
-   67.8
+   57.4,
+   67.6
   ]
  },
  "ou": {
   "wins": 159,
-  "losses": 180,
-  "n": 339,
-  "hit_rate": 46.9,
+  "losses": 181,
+  "n": 340,
+  "hit_rate": 46.8,
   "ci95": [
-   41.7,
-   52.2
+   41.5,
+   52.1
   ]
  },
  "ats_model": {
   "wins": 161,
-  "losses": 178,
-  "n": 339,
-  "hit_rate": 47.5,
+  "losses": 179,
+  "n": 340,
+  "hit_rate": 47.4,
   "ci95": [
-   42.2,
-   52.8
+   42.1,
+   52.7
   ]
  },
  "ats_shadow_value": {
@@ -79,12 +79,12 @@
  "market_baseline": {
   "favorite": {
    "wins": 224,
-   "losses": 111,
-   "n": 335,
-   "hit_rate": 66.9,
+   "losses": 112,
+   "n": 336,
+   "hit_rate": 66.7,
    "ci95": [
-    61.7,
-    71.7
+    61.5,
+    71.5
    ]
   },
   "model_when_disagreeing": {
@@ -97,22 +97,22 @@
     51.0
    ]
   },
-  "n_prob": 339,
-  "logloss_model": 0.6731,
-  "logloss_market": 0.6029,
-  "brier_model": 0.2313,
-  "brier_market": 0.2089
+  "n_prob": 340,
+  "logloss_model": 0.6734,
+  "logloss_market": 0.6034,
+  "brier_model": 0.2315,
+  "brier_market": 0.2091
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
    "wins": 58,
-   "losses": 22,
-   "n": 80,
-   "hit_rate": 72.5,
+   "losses": 23,
+   "n": 81,
+   "hit_rate": 71.6,
    "ci95": [
-    61.9,
-    81.1
+    61.0,
+    80.3
    ]
   },
   "flat": {
@@ -751,12 +751,12 @@
   "min_points": 3.0,
   "move_side": {
    "wins": 34,
-   "losses": 21,
-   "n": 55,
-   "hit_rate": 61.8,
+   "losses": 22,
+   "n": 56,
+   "hit_rate": 60.7,
    "ci95": [
-    48.6,
-    73.5
+    47.6,
+    72.4
    ]
   },
   "forward": {
@@ -765,12 +765,12 @@
    "ci_lower_pct": 52.4,
    "move_side": {
     "wins": 0,
-    "losses": 0,
-    "n": 0,
-    "hit_rate": null,
+    "losses": 1,
+    "n": 1,
+    "hit_rate": 0.0,
     "ci95": [
-     null,
-     null
+     0.0,
+     79.3
     ]
    },
    "met": false
@@ -1215,6 +1215,14 @@
     "to": 233.5,
     "move_side": "UNDER",
     "move_side_hit": true
+   },
+   {
+    "date": "2026-12-11",
+    "game": "San Antonio Spurs @ Boston Celtics",
+    "from": 210.5,
+    "to": 213.5,
+    "move_side": "OVER",
+    "move_side_hit": false
    }
   ]
  },
@@ -1223,38 +1231,38 @@
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 355,
-   "graded_games": 339,
+   "frozen_games": 356,
+   "graded_games": 340,
    "settled_without_prediction": 16,
-   "game_dates": 49,
+   "game_dates": 50,
    "ml": {
     "wins": 213,
-    "losses": 126,
-    "n": 339,
-    "hit_rate": 62.8,
+    "losses": 127,
+    "n": 340,
+    "hit_rate": 62.6,
     "ci95": [
-     57.6,
-     67.8
+     57.4,
+     67.6
     ]
    },
    "ou": {
     "wins": 159,
-    "losses": 180,
-    "n": 339,
-    "hit_rate": 46.9,
+    "losses": 181,
+    "n": 340,
+    "hit_rate": 46.8,
     "ci95": [
-     41.7,
-     52.2
+     41.5,
+     52.1
     ]
    },
    "ats_model": {
     "wins": 161,
-    "losses": 178,
-    "n": 339,
-    "hit_rate": 47.5,
+    "losses": 179,
+    "n": 340,
+    "hit_rate": 47.4,
     "ci95": [
-     42.2,
-     52.8
+     42.1,
+     52.7
     ]
    },
    "ats_shadow_value": {
@@ -1300,12 +1308,12 @@
    "market_baseline": {
     "favorite": {
      "wins": 224,
-     "losses": 111,
-     "n": 335,
-     "hit_rate": 66.9,
+     "losses": 112,
+     "n": 336,
+     "hit_rate": 66.7,
      "ci95": [
-      61.7,
-      71.7
+      61.5,
+      71.5
      ]
     },
     "model_when_disagreeing": {
@@ -1318,22 +1326,22 @@
       51.0
      ]
     },
-    "n_prob": 339,
-    "logloss_model": 0.6731,
-    "logloss_market": 0.6029,
-    "brier_model": 0.2313,
-    "brier_market": 0.2089
+    "n_prob": 340,
+    "logloss_model": 0.6734,
+    "logloss_market": 0.6034,
+    "brier_model": 0.2315,
+    "brier_market": 0.2091
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
      "wins": 58,
-     "losses": 22,
-     "n": 80,
-     "hit_rate": 72.5,
+     "losses": 23,
+     "n": 81,
+     "hit_rate": 71.6,
      "ci95": [
-      61.9,
-      81.1
+      61.0,
+      80.3
      ]
     },
     "flat": {
@@ -1972,12 +1980,12 @@
     "min_points": 3.0,
     "move_side": {
      "wins": 34,
-     "losses": 21,
-     "n": 55,
-     "hit_rate": 61.8,
+     "losses": 22,
+     "n": 56,
+     "hit_rate": 60.7,
      "ci95": [
-      48.6,
-      73.5
+      47.6,
+      72.4
      ]
     },
     "forward": {
@@ -1986,12 +1994,12 @@
      "ci_lower_pct": 52.4,
      "move_side": {
       "wins": 0,
-      "losses": 0,
-      "n": 0,
-      "hit_rate": null,
+      "losses": 1,
+      "n": 1,
+      "hit_rate": 0.0,
       "ci95": [
-       null,
-       null
+       0.0,
+       79.3
       ]
      },
      "met": false
@@ -2436,6 +2444,14 @@
       "to": 233.5,
       "move_side": "UNDER",
       "move_side_hit": true
+     },
+     {
+      "date": "2026-12-11",
+      "game": "San Antonio Spurs @ Boston Celtics",
+      "from": 210.5,
+      "to": 213.5,
+      "move_side": "OVER",
+      "move_side_hit": false
      }
     ]
    }
@@ -2462,8 +2478,8 @@
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 339,
-   "ci_lower": 41.7,
+   "n": 340,
+   "ci_lower": 41.5,
    "met": false
   }
  },
@@ -2483,5 +2499,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-12T06:02:20"
+ "generated_at": "2026-12-12T15:01:47"
 }

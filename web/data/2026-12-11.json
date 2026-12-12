@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "is_today": false,
- "exported_at": "2026-12-12T06:02:18+08:00",
+ "exported_at": "2026-12-12T15:01:45+08:00",
  "summary": {
   "games": 1,
   "model_games": 1,
@@ -14,20 +14,15 @@
   "golden_picks": 0,
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
-  "injury_alerts": [
-   "San Antonio Spurs: Dylan Harper (可能出賽)",
-   "San Antonio Spurs: Victor Wembanyama (可能出賽)",
-   "San Antonio Spurs: Luke Kornet (缺陣)",
-   "San Antonio Spurs: Tobias Harris (缺陣)"
-  ],
+  "injury_alerts": [],
   "scheduled_games": 1,
   "unpriced_games": 0,
   "ml_correct": 0,
-  "ml_graded": 0,
-  "ml_hit_rate": null,
+  "ml_graded": 1,
+  "ml_hit_rate": 0.0,
   "ou_correct": 0,
-  "ou_graded": 0,
-  "ou_hit_rate": null,
+  "ou_graded": 1,
+  "ou_hit_rate": 0.0,
   "value_decided": 0,
   "value_wins": 0,
   "value_losses": 0,
@@ -515,16 +510,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 94,
+   "away_score": 84,
+   "actual_total": 178,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": false,
+   "ats_winner": "home",
+   "ats_cover_margin": 12.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -538,20 +533,7 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
    "injuries_home": [],
-   "tipoff_utc": "2026-12-12T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/12 09:00 台北",
-   "venue": {
-    "neutral": true,
-    "label_zh": "NBA 盃決賽",
-    "arena": "Hinkle Fieldhouse, Indianapolis"
-   },
-   "injuries_away": [
-    "Dylan Harper (可能出賽)",
-    "Victor Wembanyama (可能出賽)",
-    "Luke Kornet (缺陣)",
-    "Tobias Harris (缺陣)"
-   ],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-10T22:00:24+00:00",
@@ -599,7 +581,7 @@
    "pregame": {
     "frozen_at": "2026-12-12T06:02:18+08:00",
     "revisions": 5,
-    "locked": false,
+    "locked": true,
     "winner": "away",
     "home_confidence": 45.7,
     "away_confidence": 54.3,
@@ -653,9 +635,23 @@
      "Tobias Harris (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-11T22:00:31+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-12T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": -2.5,
+    "ou_value": 213.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 12.5,
+    "home_team_odds": 108,
+    "away_team_odds": -130
    },
    "pregame_missing": false,
+   "venue": {
+    "neutral": true,
+    "label_zh": "NBA 盃決賽",
+    "arena": "Hinkle Fieldhouse, Indianapolis"
+   },
    "strategy_signals": [
     {
      "key": "away_hot_1m",

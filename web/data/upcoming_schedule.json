@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:02:19+08:00",
+ "generated_at": "2026-12-12T15:01:46+08:00",
  "from": "2026-12-12",
  "days": [
   {
@@ -439,23 +439,23 @@
      "tipoff_taipei": "12/19 08:00 台北"
     },
     {
-     "home_team": "Miami Heat",
-     "away_team": "LA Clippers",
-     "home_team_zh": "邁阿密熱火",
-     "away_team_zh": "洛杉磯快艇",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/19 08:00 台北"
-    },
-    {
      "home_team": "Washington Wizards",
      "away_team": "New York Knicks",
      "home_team_zh": "華盛頓巫師",
      "away_team_zh": "紐約尼克",
      "home_logo": "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg",
      "away_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-19T00:00:00Z",
+     "tipoff_et": "19:00 ET",
+     "tipoff_taipei": "12/19 08:00 台北"
+    },
+    {
+     "home_team": "Toronto Raptors",
+     "away_team": "Golden State Warriors",
+     "home_team_zh": "多倫多暴龍",
+     "away_team_zh": "金州勇士",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
      "tipoff_utc": "2026-12-19T00:00:00Z",
      "tipoff_et": "19:00 ET",
      "tipoff_taipei": "12/19 08:00 台北"
@@ -494,15 +494,15 @@
      "tipoff_taipei": "12/19 08:30 台北"
     },
     {
-     "home_team": "Toronto Raptors",
-     "away_team": "Golden State Warriors",
-     "home_team_zh": "多倫多暴龍",
-     "away_team_zh": "金州勇士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:30:00Z",
-     "tipoff_et": "19:30 ET",
-     "tipoff_taipei": "12/19 08:30 台北"
+     "home_team": "Miami Heat",
+     "away_team": "LA Clippers",
+     "home_team_zh": "邁阿密熱火",
+     "away_team_zh": "洛杉磯快艇",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-19T01:00:00Z",
+     "tipoff_et": "20:00 ET",
+     "tipoff_taipei": "12/19 09:00 台北"
     },
     {
      "home_team": "Memphis Grizzlies",
