@@ -212,9 +212,35 @@ run_step "Export_JSON"   python scripts/export_predictions.py
 
 # 6. Git commit & push web/data/ to trigger Vercel deploy.
 cd "$PROJECT_DIR"
+# 2026-12-14: both runs FAILED at Git_Push after 0 s ("Could not resolve hostname
+# github.com") right after a battery wake, although every fetch step before it had
+# worked; DNS came back within minutes. Retry the push a few times before giving up,
+# and push a commit an earlier run left behind even when this run changed nothing
+# (before, a stranded commit waited for the next run that had new data).
+PUSH_TRIES="${NBA_ML_PUSH_TRIES:-5}"
+PUSH_RETRY_WAIT="${NBA_ML_PUSH_RETRY_WAIT:-60}"
+push_retry() {
+    local n=1
+    until "$@"; do
+        if [ "$n" -ge "$PUSH_TRIES" ]; then
+            return 1
+        fi
+        echo "push attempt $n failed at $(date '+%H:%M:%S'); retrying in ${PUSH_RETRY_WAIT}s"
+        n=$(( n + 1 ))
+        sleep "$PUSH_RETRY_WAIT"
+    done
+}
+HAVE_CHANGES=1
 if git diff --quiet web/data/ 2>/dev/null; then
+    HAVE_CHANGES=0
+fi
+AHEAD=$(git rev-list --count origin/master..HEAD 2>/dev/null || echo 0)
+if [ "$HAVE_CHANGES" -eq 0 ] && [ "${AHEAD:-0}" -eq 0 ]; then
     echo "No changes in web/data/, skipping push." >> "$LOG_FILE"
 else
+  if [ "$HAVE_CHANGES" -eq 0 ]; then
+    echo "No changes in web/data/, but $AHEAD unpushed commit(s) from an earlier run: pushing." >> "$LOG_FILE"
+  else
     git add web/data/
     COMMIT_PREFIX="daily update"
     if [ "$MODE" = "afternoon" ]; then
@@ -223,6 +249,7 @@ else
     git commit -m "$COMMIT_PREFIX $(date +%Y-%m-%d)
 
 Co-Authored-By: Claude <noreply@anthropic.com>" >> "$LOG_FILE" 2>&1
+  fi
     # launchd cannot unlock the macOS Keychain, so the HTTPS osxkeychain helper
     # fails with "Device not configured" (-25320). Push over SSH with a dedicated
     # passphrase-less deploy key when it exists; fall back to plain push otherwise.
@@ -237,9 +264,9 @@ Co-Authored-By: Claude <noreply@anthropic.com>" >> "$LOG_FILE" 2>&1
         export GIT_SSH_COMMAND="ssh -F /dev/null -i $DEPLOY_KEY -o IdentitiesOnly=yes -o BatchMode=yes -o UserKnownHostsFile=$HOME/.ssh/nba-ml-known_hosts -o StrictHostKeyChecking=accept-new -o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=4"
         # Push through the named remote (pushurl override) so refs/remotes/origin/master
         # is updated; pushing to a raw URL leaves `git status` showing a phantom "ahead".
-        run_step "Git_Push" git -c remote.origin.pushurl=git@github.com:freshtoastman/NBA-Machine-Learning-Sports-Betting.git push origin HEAD:master
+        run_step "Git_Push" push_retry git -c remote.origin.pushurl=git@github.com:freshtoastman/NBA-Machine-Learning-Sports-Betting.git push origin HEAD:master
     else
-        run_step "Git_Push" git push
+        run_step "Git_Push" push_retry git push
     fi
 fi
 

@@ -119,6 +119,28 @@ class DailyPipelineShellTest(unittest.TestCase):
         for opt in ("ConnectTimeout=30", "ServerAliveInterval=15", "ServerAliveCountMax=4"):
             self.assertIn(f"-o {opt}", m.group(1))
 
+    def test_push_retries_until_dns_is_back(self):
+        # 2026-12-14: both runs failed at Git_Push after 0 s because github.com did not
+        # resolve right after a battery wake. The push is retried before FAILED.
+        src = open(SCRIPT).read()
+        self.assertEqual(src.count('run_step "Git_Push" push_retry git'), 2)
+        fn = re.search(r'push_retry\(\) \{\n.*?\n\}\n', src, re.S).group(0)
+        with tempfile.TemporaryDirectory() as tmp:
+            flaky = ('flaky() { c=$(cat "$T/n" 2>/dev/null || echo 0); c=$((c+1)); '
+                     'echo $c > "$T/n"; [ "$c" -ge "$OK_AT" ]; }\n')
+            def run(ok_at):
+                if os.path.exists(os.path.join(tmp, "n")):
+                    os.remove(os.path.join(tmp, "n"))
+                return subprocess.run(
+                    [BASH, "-c", "set -euo pipefail\nPUSH_TRIES=3\nPUSH_RETRY_WAIT=0\n" + fn + flaky + "push_retry flaky"],
+                    capture_output=True, text=True, env={**os.environ, "T": tmp, "OK_AT": str(ok_at)})
+            ok = run(3)
+            self.assertEqual(ok.returncode, 0, ok.stderr)
+            self.assertEqual(ok.stdout.count("retrying"), 2)
+            bad = run(4)
+            self.assertEqual(bad.returncode, 1)
+            self.assertEqual(open(os.path.join(tmp, "n")).read().strip(), "3")
+
     def _power_log(self, mode, power, extra_env=None):
         with tempfile.TemporaryDirectory() as home:
             env = dict(os.environ, HOME=home, NBA_ML_CAFFEINATED="1", NBA_ML_POWER_SOURCE=power)
