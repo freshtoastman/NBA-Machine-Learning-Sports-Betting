@@ -57,7 +57,10 @@ echo "===== $STAMP daily_pipeline start ($MODE) =====" >> "$LOG_FILE"
 # 2026-10-24: 06:13:30 DarkWake -> 06:13:32 Sleep -> 06:29:36 DarkWake ...), so every
 # step below stalls for a multiple of ~960 s. caffeinate -s is AC-only; nothing in
 # this script can fix it. Record the power source so the log explains a 3 h run.
-POWER_SRC="${NBA_ML_POWER_SOURCE:-$(pmset -g batt 2>/dev/null | head -1 | sed "s/Now drawing from //")}"
+# 2026-12-14: no `head -1` here. With a low battery pmset prints an extra
+# "Battery Warning" line; head exits first, pmset gets SIGPIPE and pipefail +
+# set -e abort the whole run with exit 141 before the first step. sed reads it all.
+POWER_SRC="${NBA_ML_POWER_SOURCE:-$( (pmset -g batt 2>/dev/null || true) | sed -n "1s/Now drawing from //p")}"
 echo "--- power: $POWER_SRC ---" >> "$LOG_FILE"
 # 2026-11-16 06:00 (battery, asleep, 9th of 9 such mornings): Patch_Scores 646 s,
 # collect_referee_data 1033 s, Create_Games 2069 s, so Export_JSON finished 07:18,

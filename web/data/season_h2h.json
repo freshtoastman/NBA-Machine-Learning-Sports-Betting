@@ -1007,10 +1007,10 @@
     "home": "Brooklyn Nets",
     "away": "Boston Celtics",
     "spread": -7.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -10,
+    "home_score": 105,
+    "away_score": 115,
+    "ats_result": "away"
    }
   ],
   "Sacramento Kings:San Antonio Spurs": [
@@ -3181,9 +3181,9 @@
     "home": "San Antonio Spurs",
     "away": "LA Clippers",
     "spread": 7.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 5,
+    "home_score": 111,
+    "away_score": 106,
     "ats_result": "away"
    }
   ],
@@ -4191,10 +4191,10 @@
     "home": "Oklahoma City Thunder",
     "away": "Toronto Raptors",
     "spread": 4.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 6,
+    "home_score": 116,
+    "away_score": 110,
+    "ats_result": "home"
    }
   ],
   "Detroit Pistons:Indiana Pacers": [
@@ -4203,10 +4203,10 @@
     "home": "Indiana Pacers",
     "away": "Detroit Pistons",
     "spread": 1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 14,
+    "home_score": 122,
+    "away_score": 108,
+    "ats_result": "home"
    }
   ],
   "Chicago Bulls:Houston Rockets": [
@@ -4215,9 +4215,9 @@
     "home": "Chicago Bulls",
     "away": "Houston Rockets",
     "spread": -10.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 8,
+    "home_score": 115,
+    "away_score": 107,
     "ats_result": "home"
    }
   ]
