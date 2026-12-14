@@ -1006,7 +1006,7 @@
     "date": "2026-12-13",
     "home": "Brooklyn Nets",
     "away": "Boston Celtics",
-    "spread": -8.5,
+    "spread": -7.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -1348,7 +1348,7 @@
     "date": "2026-12-13",
     "home": "Sacramento Kings",
     "away": "New Orleans Pelicans",
-    "spread": -3.5,
+    "spread": -4.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
@@ -3049,6 +3049,16 @@
     "home_score": 100,
     "away_score": 118,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-14",
+    "home": "Orlando Magic",
+    "away": "Philadelphia 76ers",
+    "spread": -2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Brooklyn Nets:Chicago Bulls": [
@@ -3170,7 +3180,7 @@
     "date": "2026-12-13",
     "home": "San Antonio Spurs",
     "away": "LA Clippers",
-    "spread": 6.5,
+    "spread": 7.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
