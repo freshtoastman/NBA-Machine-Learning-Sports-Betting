@@ -3470,4 +3470,4 @@ ML 模型押 3 主 4 客，**四場 ≥70**（MEM 85.3 追平 10/27 BOS 85.3 的
 - 今天跑測試時 `Tests/test_daily_pipeline_sh.py` 四個失敗（exit 141）。原因在 `scripts/daily_pipeline.sh` 讀取電源狀態那一行：`pmset -g batt | head -1`。電量低時 pmset 多印一行「Battery Warning」，`head` 先結束，pmset 收到 SIGPIPE，加上 `set -o pipefail`，整支腳本在第一個步驟前就中止。
 - 改成讓 `sed` 讀完全部輸出、只取第一行。修正後 190／190 通過。沒有這個修正，今天 15:00 午班在低電量下會直接失敗。
 
-**驗證**：測試 190／190 通過（`python -m pytest Tests`，修正前 186／190）；沒有改前端，沒有用瀏覽器看版面。部署狀態見提交後的檢查。
+**驗證**：測試 190／190 通過（`python -m pytest Tests`，修正前 186／190）；沒有改前端，沒有用瀏覽器看版面。部署：提交 `d9f4f25` 的 Vercel 部署狀態為 success（03:06Z）；正式站首頁會轉到登入頁，頁面內容沒有登入檢查。
