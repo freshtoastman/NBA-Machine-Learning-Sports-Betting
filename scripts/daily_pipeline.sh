@@ -207,6 +207,25 @@ if [ "$BATTERY_LEAN" -eq 0 ]; then
     fi
 fi
 
+# 4c. A lean run still has to rebuild the dataset when Get_Odds_Data just priced games it
+# does not hold: the models read dataset.sqlite, so those games would be frozen with lines
+# but no prediction (2026-12-15: 10 of 11 games, rebuilt by hand 13 min before tip-off).
+# Export first, so the games that do have rows lock the refreshed line even if the
+# rebuild stalls in dark wakes. Never fatal: step 5 exports whatever is there.
+if [ "$BATTERY_LEAN" -eq 1 ]; then
+    rc_missing=0
+    python scripts/missing_dataset_games.py >> "$LOG_FILE" 2>&1 || rc_missing=$?
+    if [ "$rc_missing" -eq 10 ]; then
+        t_lr=$(date +%s)
+        echo "--- lean rebuild: priced games without a dataset row ($(date '+%H:%M:%S')) ---" >> "$LOG_FILE"
+        python scripts/export_predictions.py >> "$LOG_FILE" 2>&1 || echo "WARNING: pre-rebuild export failed" >> "$LOG_FILE"
+        python src/Process-Data/Create_Games.py >> "$LOG_FILE" 2>&1 || echo "WARNING: lean Create_Games failed" >> "$LOG_FILE"
+        echo "--- lean rebuild done in $(( $(date +%s) - t_lr )) s ---" >> "$LOG_FILE"
+    elif [ "$rc_missing" -ne 0 ]; then
+        echo "WARNING: missing_dataset_games failed (exit $rc_missing)" >> "$LOG_FILE"
+    fi
+fi
+
 # 5. Export predictions to static JSON for Vercel.
 run_step "Export_JSON"   python scripts/export_predictions.py
 

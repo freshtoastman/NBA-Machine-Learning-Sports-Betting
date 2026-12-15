@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "is_today": false,
- "exported_at": "2026-12-15T15:01:46+08:00",
+ "exported_at": "2026-12-15T22:07:55+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -537,30 +537,30 @@
     "officials": [
      {
       "name": "Ben Taylor",
-      "games": 106,
-      "home_cover_pct": 47.2,
+      "games": 107,
+      "home_cover_pct": 47.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.6274
+      "p_value": 0.6992
      },
      {
       "name": "Mitchell Ervin",
-      "games": 160,
-      "home_cover_pct": 56.3,
+      "games": 161,
+      "home_cover_pct": 56.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.1328
+      "p_value": 0.1147
      },
      {
       "name": "Marat Kogut",
-      "games": 144,
-      "home_cover_pct": 48.6,
+      "games": 145,
+      "home_cover_pct": 49.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.8027
+      "p_value": 0.8682
      }
     ],
-    "avg_home_cover_pct": 50.7,
+    "avg_home_cover_pct": 51.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1211,30 +1211,30 @@
     "officials": [
      {
       "name": "Tony Brothers",
-      "games": 152,
-      "home_cover_pct": 54.6,
+      "games": 153,
+      "home_cover_pct": 54.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.2917
+      "p_value": 0.2576
      },
      {
       "name": "JB DeRosa",
-      "games": 133,
-      "home_cover_pct": 54.1,
+      "games": 134,
+      "home_cover_pct": 54.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.386
+      "p_value": 0.342
      },
      {
       "name": "Natalie Sago",
-      "games": 143,
-      "home_cover_pct": 50.3,
+      "games": 144,
+      "home_cover_pct": 50.7,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.9336
      }
     ],
-    "avg_home_cover_pct": 53.0,
+    "avg_home_cover_pct": 53.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
