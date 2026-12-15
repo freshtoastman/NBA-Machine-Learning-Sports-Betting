@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "is_today": false,
- "exported_at": "2026-12-15T07:46:56+08:00",
+ "exported_at": "2026-12-15T15:01:45+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -14,55 +14,15 @@
   "golden_picks": 0,
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
-  "injury_alerts": [
-   "Orlando Magic: Franz Wagner (缺陣)",
-   "Philadelphia 76ers: Dean Wade (缺陣)",
-   "Detroit Pistons: Jalen Duren (缺陣)",
-   "Detroit Pistons: Javonte Green (缺陣)",
-   "Detroit Pistons: Paul Reed (缺陣)",
-   "Brooklyn Nets: Trey Murphy III (缺陣)",
-   "Charlotte Hornets: Kon Knueppel (缺陣)",
-   "Toronto Raptors: Collin Murray-Boyles (缺陣)",
-   "Toronto Raptors: RJ Barrett (缺陣)",
-   "Boston Celtics: Mitchell Robinson (缺陣)",
-   "Boston Celtics: Payton Pritchard (缺陣)",
-   "Boston Celtics: Jayson Tatum (缺陣)",
-   "Dallas Mavericks: Kyrie Irving (缺陣)",
-   "Dallas Mavericks: Sergio de Larrea (缺陣)",
-   "Dallas Mavericks: Dereck Lively II (缺陣)",
-   "Milwaukee Bucks: Kyle Kuzma (缺陣)",
-   "Milwaukee Bucks: Jaime Jaquez Jr. (缺陣)",
-   "Memphis Grizzlies: Karim Lopez (缺陣)",
-   "Golden State Warriors: Gary Payton II (存疑)",
-   "Golden State Warriors: Draymond Green (存疑)",
-   "Chicago Bulls: Leonard Miller (缺陣)",
-   "Houston Rockets: Fred VanVleet (缺陣)",
-   "Houston Rockets: Alperen Sengun (存疑)",
-   "New York Knicks: Miles McBride (缺陣)",
-   "New York Knicks: Andre Drummond (存疑)",
-   "New York Knicks: Jalen Brunson (存疑)",
-   "Utah Jazz: Jaren Jackson Jr. (存疑)",
-   "Minnesota Timberwolves: Jaylen Clark (缺陣)",
-   "Minnesota Timberwolves: Terrence Shannon Jr. (缺陣)",
-   "Minnesota Timberwolves: LaMelo Ball (缺陣)",
-   "Minnesota Timberwolves: Joan Beringer (存疑)",
-   "Phoenix Suns: Luke Kennard (缺陣)",
-   "Phoenix Suns: Khaman Maluach (存疑)",
-   "Phoenix Suns: Mark Williams (缺陣)",
-   "Atlanta Hawks: Luguentz Dort (存疑)",
-   "Los Angeles Lakers: Bronny James (缺陣)",
-   "Los Angeles Lakers: Luka Doncic (缺陣)",
-   "New Orleans Pelicans: Bennedict Mathurin (缺陣)",
-   "New Orleans Pelicans: Karlo Matkovic (缺陣)"
-  ],
+  "injury_alerts": [],
   "scheduled_games": 11,
   "unpriced_games": 0,
-  "ml_correct": 0,
-  "ml_graded": 0,
-  "ml_hit_rate": null,
-  "ou_correct": 0,
-  "ou_graded": 0,
-  "ou_hit_rate": null,
+  "ml_correct": 8,
+  "ml_graded": 11,
+  "ml_hit_rate": 72.7,
+  "ou_correct": 7,
+  "ou_graded": 11,
+  "ou_hit_rate": 63.6,
   "value_decided": 0,
   "value_wins": 0,
   "value_losses": 0,
@@ -550,16 +510,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 133,
+   "away_score": 101,
+   "actual_total": 234,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 33.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -572,15 +532,8 @@
    "away_team_zh": "費城七六人",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612753/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
-   "injuries_home": [
-    "Franz Wagner (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/15 08:00 台北",
-   "injuries_away": [
-    "Dean Wade (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T01:00:05+00:00",
@@ -628,7 +581,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 8,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 52.5,
     "away_confidence": 47.5,
@@ -681,7 +634,16 @@
      "Dean Wade (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:56+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": -1.5,
+    "ou_value": 211.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 33.5,
+    "home_team_odds": 108,
+    "away_team_odds": -126
    },
    "pregame_missing": false,
    "strategy_signals": []
@@ -1164,16 +1126,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "UNDER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 106,
+   "away_score": 108,
+   "actual_total": 214,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": false,
+   "ats_winner": "away",
+   "ats_cover_margin": -10.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -1186,17 +1148,8 @@
    "away_team_zh": "布魯克林籃網",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612765/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
-   "injuries_home": [
-    "Jalen Duren (缺陣)",
-    "Javonte Green (缺陣)",
-    "Paul Reed (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/15 08:00 台北",
-   "injuries_away": [
-    "Trey Murphy III (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -1220,7 +1173,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 83.6,
     "away_confidence": 16.4,
@@ -1275,7 +1228,16 @@
      "Trey Murphy III (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 8.5,
+    "ou_value": 211.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -10.5,
+    "home_team_odds": -350,
+    "away_team_odds": 280
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -1772,16 +1734,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 110,
+   "away_score": 99,
+   "actual_total": 209,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": false,
+   "ats_winner": "home",
+   "ats_cover_margin": 12.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -1794,16 +1756,8 @@
    "away_team_zh": "多倫多暴龍",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612766/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
-   "injuries_home": [
-    "Kon Knueppel (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/15 08:00 台北",
-   "injuries_away": [
-    "Collin Murray-Boyles (缺陣)",
-    "RJ Barrett (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -1827,7 +1781,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "away",
     "home_confidence": 17.7,
     "away_confidence": 82.3,
@@ -1881,7 +1835,16 @@
      "RJ Barrett (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": -1.5,
+    "ou_value": 210.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 12.5,
+    "home_team_odds": -104,
+    "away_team_odds": -112
    },
    "pregame_missing": false,
    "strategy_signals": []
@@ -2364,16 +2327,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 134,
+   "away_score": 103,
+   "actual_total": 237,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 22.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -2386,14 +2349,7 @@
    "away_team_zh": "華盛頓巫師",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg",
-   "injuries_home": [
-    "Mitchell Robinson (缺陣)",
-    "Payton Pritchard (缺陣)",
-    "Jayson Tatum (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T00:30:00Z",
-   "tipoff_et": "19:30 ET",
-   "tipoff_taipei": "12/15 08:30 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -2418,7 +2374,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 85.3,
     "away_confidence": 14.7,
@@ -2471,7 +2427,16 @@
     ],
     "injuries_away": [],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 8.5,
+    "ou_value": 212.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 22.5,
+    "home_team_odds": -300,
+    "away_team_odds": 245
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -2968,16 +2933,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 119,
+   "away_score": 104,
+   "actual_total": 223,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 7.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -2990,18 +2955,8 @@
    "away_team_zh": "密爾瓦基公鹿",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg",
-   "injuries_home": [
-    "Kyrie Irving (缺陣)",
-    "Sergio de Larrea (缺陣)",
-    "Dereck Lively II (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/15 09:00 台北",
-   "injuries_away": [
-    "Kyle Kuzma (缺陣)",
-    "Jaime Jaquez Jr. (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -3025,7 +2980,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 85.7,
     "away_confidence": 14.3,
@@ -3081,7 +3036,16 @@
      "Jaime Jaquez Jr. (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 7.5,
+    "ou_value": 231.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 7.5,
+    "home_team_odds": -295,
+    "away_team_odds": 240
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -3577,16 +3541,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 135,
+   "away_score": 129,
+   "actual_total": 264,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 4.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -3599,16 +3563,8 @@
    "away_team_zh": "金州勇士",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
-   "injuries_home": [
-    "Karim Lopez (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/15 09:00 台北",
-   "injuries_away": [
-    "Gary Payton II (存疑)",
-    "Draymond Green (存疑)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -3632,7 +3588,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 66.7,
     "away_confidence": 33.3,
@@ -3686,7 +3642,16 @@
      "Draymond Green (存疑)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 1.5,
+    "ou_value": 225.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 4.5,
+    "home_team_odds": -112,
+    "away_team_odds": -104
    },
    "pregame_missing": false,
    "strategy_signals": []
@@ -4160,24 +4125,25 @@
    "value_side": null,
    "value_edge": null,
    "value_ev": null,
-   "value_prob": null,
+   "value_prob": 82.3,
    "fair_home": 26.3,
    "fair_away": 73.7,
+   "value_tier": "value",
    "ml_shadow_value": false,
    "ml_shadow_golden": false,
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 120,
+   "away_score": 125,
+   "actual_total": 245,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 3.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -4190,12 +4156,7 @@
    "away_team_zh": "邁阿密熱火",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
-   "injuries_home": [
-    "Leonard Miller (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/15 09:00 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -4220,7 +4181,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "away",
     "home_confidence": 37.1,
     "away_confidence": 62.9,
@@ -4271,7 +4232,16 @@
     ],
     "injuries_away": [],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": -8.5,
+    "ou_value": 232.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 3.5,
+    "home_team_odds": 265,
+    "away_team_odds": -330
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -4780,16 +4750,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 107,
+   "away_score": 113,
+   "actual_total": 220,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": false,
+   "ats_winner": "away",
+   "ats_cover_margin": -8.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -4802,18 +4772,8 @@
    "away_team_zh": "紐約尼克",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612745/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
-   "injuries_home": [
-    "Fred VanVleet (缺陣)",
-    "Alperen Sengun (存疑)"
-   ],
-   "tipoff_utc": "2026-12-15T01:30:00Z",
-   "tipoff_et": "20:30 ET",
-   "tipoff_taipei": "12/15 09:30 台北",
-   "injuries_away": [
-    "Miles McBride (缺陣)",
-    "Andre Drummond (存疑)",
-    "Jalen Brunson (存疑)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -4837,7 +4797,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 69.2,
     "away_confidence": 30.8,
@@ -4893,7 +4853,16 @@
      "Jalen Brunson (存疑)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 2.5,
+    "ou_value": 216.5,
+    "ats_winner": "away",
+    "ats_cover_margin": -8.5,
+    "home_team_odds": -138,
+    "away_team_odds": 118
    },
    "pregame_missing": false,
    "strategy_signals": []
@@ -5375,16 +5344,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 115,
+   "away_score": 119,
+   "actual_total": 234,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 0.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -5397,18 +5366,8 @@
    "away_team_zh": "明尼蘇達灰狼",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
-   "injuries_home": [
-    "Jaren Jackson Jr. (存疑)"
-   ],
-   "tipoff_utc": "2026-12-15T02:00:00Z",
-   "tipoff_et": "21:00 ET",
-   "tipoff_taipei": "12/15 10:00 台北",
-   "injuries_away": [
-    "Jaylen Clark (缺陣)",
-    "Terrence Shannon Jr. (缺陣)",
-    "LaMelo Ball (缺陣)",
-    "Joan Beringer (存疑)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -5432,7 +5391,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "away",
     "home_confidence": 32.5,
     "away_confidence": 67.5,
@@ -5488,7 +5447,16 @@
      "Joan Beringer (存疑)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": -4.5,
+    "ou_value": 229.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 0.5,
+    "home_team_odds": 166,
+    "away_team_odds": -198
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -5997,16 +5965,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 124,
+   "away_score": 106,
+   "actual_total": 230,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 16.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": true,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -6019,17 +5987,8 @@
    "away_team_zh": "亞特蘭大老鷹",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
-   "injuries_home": [
-    "Luke Kennard (缺陣)",
-    "Khaman Maluach (存疑)",
-    "Mark Williams (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T02:00:00Z",
-   "tipoff_et": "21:00 ET",
-   "tipoff_taipei": "12/15 10:00 台北",
-   "injuries_away": [
-    "Luguentz Dort (存疑)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -6053,7 +6012,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 52.5,
     "away_confidence": 47.5,
@@ -6108,7 +6067,16 @@
      "Luguentz Dort (存疑)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 1.5,
+    "ou_value": 222.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 16.5,
+    "home_team_odds": -118,
+    "away_team_odds": 100
    },
    "pregame_missing": false,
    "strategy_signals": [
@@ -6609,25 +6577,25 @@
    "value_side": "home",
    "value_edge": 14.8,
    "value_ev": 0.163,
-   "value_prob": 85.7,
+   "value_prob": 87.5,
    "fair_home": 70.9,
    "fair_away": 29.1,
-   "value_tier": "value",
+   "value_tier": "elite",
    "ml_shadow_value": true,
    "ml_shadow_golden": false,
    "ml_value_reference_only": true,
    "ou_shadow_pick": "OVER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 111,
+   "away_score": 103,
+   "actual_total": 214,
+   "actual_home_win": true,
+   "actual_winner": "home",
+   "ml_correct": true,
+   "ats_winner": "home",
+   "ats_cover_margin": 0.5,
+   "actual_ou_result": "UNDER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -6640,17 +6608,8 @@
    "away_team_zh": "紐奧良鵜鶘",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612747/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
-   "injuries_home": [
-    "Bronny James (缺陣)",
-    "Luka Doncic (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-15T03:00:00Z",
-   "tipoff_et": "22:00 ET",
-   "tipoff_taipei": "12/15 11:00 台北",
-   "injuries_away": [
-    "Bennedict Mathurin (缺陣)",
-    "Karlo Matkovic (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-14T23:44:34+00:00",
@@ -6674,7 +6633,7 @@
    "pregame": {
     "frozen_at": "2026-12-15T07:46:56+08:00",
     "revisions": 3,
-    "locked": false,
+    "locked": true,
     "winner": "home",
     "home_confidence": 85.7,
     "away_confidence": 14.3,
@@ -6729,7 +6688,16 @@
      "Karlo Matkovic (缺陣)"
     ],
     "spread_last_fetched_at": "2026-12-14T23:44:34+00:00",
-    "line_source": "sbr_fanduel"
+    "line_source": "sbr_fanduel",
+    "locked_at": "2026-12-15T15:01:45+08:00"
+   },
+   "closing": {
+    "spread": 7.5,
+    "ou_value": 225.5,
+    "ats_winner": "home",
+    "ats_cover_margin": 0.5,
+    "home_team_odds": -280,
+    "away_team_odds": 230
    },
    "pregame_missing": false,
    "strategy_signals": [
