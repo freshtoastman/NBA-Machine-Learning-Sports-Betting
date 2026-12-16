@@ -1,47 +1,7 @@
 {
- "generated_at": "2026-12-16T22:07:57+08:00",
- "from": "2026-12-16",
+ "generated_at": "2026-12-17T06:01:53+08:00",
+ "from": "2026-12-17",
  "days": [
-  {
-   "date": "2026-12-17",
-   "label": "12/17",
-   "weekday": "四",
-   "games": [
-    {
-     "home_team": "Indiana Pacers",
-     "away_team": "Portland Trail Blazers",
-     "home_team_zh": "印第安納溜馬",
-     "away_team_zh": "波特蘭拓荒者",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-18T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/18 08:00 台北"
-    },
-    {
-     "home_team": "Philadelphia 76ers",
-     "away_team": "Dallas Mavericks",
-     "home_team_zh": "費城七六人",
-     "away_team_zh": "達拉斯獨行俠",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-18T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/18 08:00 台北"
-    },
-    {
-     "home_team": "Denver Nuggets",
-     "away_team": "Atlanta Hawks",
-     "home_team_zh": "丹佛金塊",
-     "away_team_zh": "亞特蘭大老鷹",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-18T02:00:00Z",
-     "tipoff_et": "21:00 ET",
-     "tipoff_taipei": "12/18 10:00 台北"
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "label": "12/18",
