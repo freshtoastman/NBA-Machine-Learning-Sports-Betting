@@ -78,3 +78,24 @@ def line_move_alert(first, last, model_pick=None, first_source=None, last_source
         if same is not None:
             alert["same_source_points"] = same
     return alert
+
+
+def source_change(history, field: str) -> dict | None:
+    """Describe an opener -> current gap that crosses two odds sources.
+
+    ``history`` is the game's odds_history (oldest first), ``field`` is 'spread'
+    or 'ou'. None when the first and last priced rows share a source (the plain
+    last - first is then a real move). Otherwise ``points`` is the signed move
+    inside the current source's own rows, or None when it has fewer than two:
+    nothing can be said about movement then. 2026-12-15 DEN @ POR: the primary
+    source went down, the total read 230.5 -> 234.5 and the card showed a
+    4.0-point rise of which at most 1.0 had been observed on one source.
+    """
+    rows = [r for r in history or [] if r.get(field) is not None]
+    if not rows:
+        return None
+    first, last = _book(rows[0].get("source")), _book(rows[-1].get("source"))
+    if not first or not last or first == last:
+        return None
+    own = [float(r[field]) for r in rows if _book(r.get("source")) == last]
+    return {"points": round(own[-1] - own[0], 1) if len(own) >= 2 else None}

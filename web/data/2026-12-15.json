@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "is_today": false,
- "exported_at": "2026-12-16T15:01:54+08:00",
+ "exported_at": "2026-12-16T22:07:54+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -534,6 +534,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Sean Wright",
+      "games": 143,
+      "home_cover_pct": 51.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.8672
+     },
+     {
+      "name": "Jacyn Goble",
+      "games": 160,
+      "home_cover_pct": 50.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Tyler Ricks",
+      "games": 78,
+      "home_cover_pct": 44.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4282
+     }
+    ],
+    "avg_home_cover_pct": 48.6,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -641,6 +676,12 @@
     "away_team_odds": -198
    },
    "pregame_missing": false,
+   "spread_source_change": {
+    "points": 1.0
+   },
+   "ou_source_change": {
+    "points": -1.0
+   },
    "strategy_signals": [
     {
      "key": "home_ats_cold",
@@ -1170,6 +1211,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Zach Zarba",
+      "games": 160,
+      "home_cover_pct": 51.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6928
+     },
+     {
+      "name": "Karl Lane",
+      "games": 141,
+      "home_cover_pct": 48.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.7364
+     },
+     {
+      "name": "J.T. Orr",
+      "games": 111,
+      "home_cover_pct": 53.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.5692
+     }
+    ],
+    "avg_home_cover_pct": 51.1,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1275,6 +1351,12 @@
     "away_team_odds": -129
    },
    "pregame_missing": false,
+   "spread_source_change": {
+    "points": null
+   },
+   "ou_source_change": {
+    "points": null
+   },
    "strategy_signals": [
     {
      "key": "home_dog_strong",

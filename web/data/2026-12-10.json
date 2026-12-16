@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "is_today": false,
- "exported_at": "2026-12-16T15:01:55+08:00",
+ "exported_at": "2026-12-16T22:07:57+08:00",
  "summary": {
   "games": 13,
   "model_games": 13,
@@ -537,11 +537,11 @@
     "officials": [
      {
       "name": "Sean Wright",
-      "games": 142,
-      "home_cover_pct": 50.7,
+      "games": 143,
+      "home_cover_pct": 51.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.9332
+      "p_value": 0.8672
      },
      {
       "name": "Aaron Smith",
@@ -560,7 +560,7 @@
       "p_value": 0.2513
      }
     ],
-    "avg_home_cover_pct": 52.0,
+    "avg_home_cover_pct": 52.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1229,8 +1229,8 @@
     "officials": [
      {
       "name": "Jacyn Goble",
-      "games": 159,
-      "home_cover_pct": 49.7,
+      "games": 160,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -1252,7 +1252,7 @@
       "p_value": 0.0227
      }
     ],
-    "avg_home_cover_pct": 46.0,
+    "avg_home_cover_pct": 46.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1886,11 +1886,11 @@
      },
      {
       "name": "Karl Lane",
-      "games": 140,
-      "home_cover_pct": 48.6,
+      "games": 141,
+      "home_cover_pct": 48.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.8
+      "p_value": 0.7364
      },
      {
       "name": "Brent Haskill",
@@ -1900,7 +1900,7 @@
       "direction": null
      }
     ],
-    "avg_home_cover_pct": 48.4,
+    "avg_home_cover_pct": 48.3,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -7143,14 +7143,14 @@
      },
      {
       "name": "J.T. Orr",
-      "games": 110,
-      "home_cover_pct": 53.6,
+      "games": 111,
+      "home_cover_pct": 53.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.5047
+      "p_value": 0.5692
      }
     ],
-    "avg_home_cover_pct": 52.6,
+    "avg_home_cover_pct": 52.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

@@ -18,7 +18,7 @@ from src.Utils.tools import today_taipei, current_nba_season
 from src.Utils.SeasonStats import compute_season_stats, reset_cache as reset_season_cache
 from src.Utils.Teams import team_name_zh, team_logo_url
 from src.Utils.PregameFreeze import apply_freeze
-from src.Utils.LineMove import line_move_alert
+from src.Utils.LineMove import line_move_alert, source_change
 from src.Utils.StrategyMatches import signals_for_game, build_strategy_matches
 
 _ESPN_INJURY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
@@ -541,6 +541,10 @@ def export_date(target_date: date) -> dict | None:
     # behind it, so the card says so. After the freeze, so a finished game is
     # compared with the pick that was locked, not a re-run.
     for g in games_dict.values():
+        for _field in ("spread", "ou"):
+            _change = source_change(g.get("odds_history"), _field)
+            if _change:
+                g[f"{_field}_source_change"] = _change
         _lines = [h for h in g.get("odds_history") or [] if h.get("spread") is not None]
         if not _lines:
             continue

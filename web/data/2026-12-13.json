@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "is_today": false,
- "exported_at": "2026-12-16T15:01:54+08:00",
+ "exported_at": "2026-12-16T22:07:55+08:00",
  "summary": {
   "games": 6,
   "model_games": 6,
@@ -538,30 +538,30 @@
     "officials": [
      {
       "name": "Sean Wright",
-      "games": 142,
-      "home_cover_pct": 50.7,
+      "games": 143,
+      "home_cover_pct": 51.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.9332
+      "p_value": 0.8672
      },
      {
       "name": "Jacyn Goble",
-      "games": 159,
-      "home_cover_pct": 49.7,
+      "games": 160,
+      "home_cover_pct": 50.0,
       "significant": false,
       "direction": null,
       "p_value": 1.0
      },
      {
       "name": "Tyler Ricks",
-      "games": 77,
-      "home_cover_pct": 44.2,
+      "games": 78,
+      "home_cover_pct": 44.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.362
+      "p_value": 0.4282
      }
     ],
-    "avg_home_cover_pct": 48.2,
+    "avg_home_cover_pct": 48.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1211,11 +1211,11 @@
     "officials": [
      {
       "name": "Karl Lane",
-      "games": 140,
-      "home_cover_pct": 48.6,
+      "games": 141,
+      "home_cover_pct": 48.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.8
+      "p_value": 0.7364
      },
      {
       "name": "Mark Lindsay",
@@ -1234,7 +1234,7 @@
       "p_value": 0.4799
      }
     ],
-    "avg_home_cover_pct": 51.6,
+    "avg_home_cover_pct": 51.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3801,11 +3801,11 @@
     "officials": [
      {
       "name": "Zach Zarba",
-      "games": 159,
-      "home_cover_pct": 52.2,
+      "games": 160,
+      "home_cover_pct": 51.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.6343
+      "p_value": 0.6928
      },
      {
       "name": "Bill Kennedy",
@@ -3817,14 +3817,14 @@
      },
      {
       "name": "J.T. Orr",
-      "games": 110,
-      "home_cover_pct": 53.6,
+      "games": 111,
+      "home_cover_pct": 53.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.5047
+      "p_value": 0.5692
      }
     ],
-    "avg_home_cover_pct": 50.4,
+    "avg_home_cover_pct": 50.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

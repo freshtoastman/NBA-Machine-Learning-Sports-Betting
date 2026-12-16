@@ -1,6 +1,6 @@
 import unittest
 
-from src.Utils.LineMove import line_move_alert
+from src.Utils.LineMove import line_move_alert, source_change
 
 
 class TestLineMoveAlert(unittest.TestCase):
@@ -144,6 +144,28 @@ class TotalMoveOuTally(unittest.TestCase):
         self.assertFalse(fwd["met"])
         self.assertEqual(out["rows"][0]["from"], 220.5)
         self.assertEqual(out["rows"][0]["move_side"], "UNDER")
+
+
+class TestSourceChange(unittest.TestCase):
+    def rows(self, *pairs):
+        return [{"source": s, "ou": v, "spread": None} for s, v in pairs]
+
+    def test_same_source_including_opener_tag_is_not_a_change(self):
+        self.assertIsNone(source_change(self.rows(("sbr_fanduel_open", 230.5), ("sbr_fanduel", 231.5)), "ou"))
+        self.assertIsNone(source_change([], "ou"))
+        self.assertIsNone(source_change(self.rows(("sbr_fanduel", 230.5)), "spread"))
+
+    def test_single_row_after_a_switch_has_no_measurable_move(self):
+        # 2026-12-15 DEN @ POR: 230.5 -> 231.5 on one source, then 234.5 on another.
+        got = source_change(self.rows(("sbr_fanduel_open", 230.5), ("sbr_fanduel", 231.5),
+                                      ("espn_draftkings", 234.5)), "ou")
+        self.assertEqual(got, {"points": None})
+
+    def test_move_is_signed_and_counted_on_the_current_source_only(self):
+        # 2026-12-15 SAS @ CLE: 225.5 -> 222.5 on the card, 223.5 -> 222.5 on one source.
+        got = source_change(self.rows(("sbr_fanduel_open", 225.5), ("espn_draftkings", 223.5),
+                                      ("espn_draftkings", 222.5)), "ou")
+        self.assertEqual(got, {"points": -1.0})
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "is_today": false,
- "exported_at": "2026-12-16T15:01:54+08:00",
+ "exported_at": "2026-12-16T22:07:55+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -681,6 +681,12 @@
     "away_team_odds": -126
    },
    "pregame_missing": false,
+   "spread_source_change": {
+    "points": 0.0
+   },
+   "ou_source_change": {
+    "points": 1.0
+   },
    "strategy_signals": []
   },
   "Brooklyn Nets:Detroit Pistons": {

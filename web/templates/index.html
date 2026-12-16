@@ -1,3 +1,4 @@
+{% macro source_change_delta(ch) %}<span class="spread-move-delta {% if not ch.points %}delta-flat{% elif ch.points > 0 %}delta-up{% else %}delta-down{% endif %}" title="開盤價與現價來自不同來源，直接相減會把來源差距當成盤口移動，所以只計目前來源自己的變化。">{% if ch.points is none %}來源更換，移動無法計算{% elif ch.points == 0 %}— 無變動（同一來源）{% else %}{% if ch.points > 0 %}▲{% else %}▼{% endif %} {{ '%.1f'|format(ch.points|abs) }}（同一來源）{% endif %}</span>{% endmacro -%}
 <!doctype html>
 <html lang="zh-Hant">
 <head>
@@ -975,7 +976,9 @@
                         <span class="spread-move-open">開盤 <b>{{ '%+.1f'|format(game.spread_first) }}</b></span>
                         <span class="spread-move-arrow">→</span>
                         <span class="spread-move-current">現在 <b>{{ '%+.1f'|format(game.spread_last) }}</b></span>
-                        {% if _move != 0 %}
+                        {% if game.spread_source_change %}
+                        {{ source_change_delta(game.spread_source_change) }}
+                        {% elif _move != 0 %}
                         <span class="spread-move-delta {% if _move > 0 %}delta-up{% else %}delta-down{% endif %}">
                             {% if _move > 0 %}▲{% else %}▼{% endif %} {{ '%.1f'|format(_move|abs) }}
                         </span>
@@ -1014,10 +1017,14 @@
                         <span class="spread-move-open">開盤 <b>{{ '%.1f'|format(game.ou_first) }}</b></span>
                         <span class="spread-move-arrow">→</span>
                         <span class="spread-move-current">現在 <b>{{ '%.1f'|format(game.ou_last) }}</b></span>
+                        {% if game.ou_source_change %}
+                        {{ source_change_delta(game.ou_source_change) }}
+                        {% else %}
                         <span class="spread-move-delta {% if _ou_move > 0 %}delta-up{% else %}delta-down{% endif %}">
                             {% if _ou_move > 0 %}▲{% else %}▼{% endif %} {{ '%.1f'|format(_ou_move|abs) }}
                             {% if _ou_move|abs >= 5 %}<span class="ou-big-move">大幅變動</span>{% endif %}
                         </span>
+                        {% endif %}
                     </div>
                     {% endif %}
                     {% endif %}
