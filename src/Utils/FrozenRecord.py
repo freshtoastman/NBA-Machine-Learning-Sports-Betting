@@ -17,7 +17,7 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
-from src.Utils import Policy
+from src.Utils import ClosingLines, Policy
 
 
 def wilson(k: int, n: int, z: float = 1.96):
@@ -196,6 +196,19 @@ class _Bucket:
         self.total_move = [0, 0]
         self.total_move_forward = [0, 0]
         self.total_move_rows = []
+        # Closing-line value of the model's picks (src/Utils/ClosingLines.py).
+        self.clv_ats = []
+        self.clv_ou = []
+        self.clv_swings = 0
+
+    def _add_clv(self, g: dict, close: dict):
+        ats = ClosingLines.ats_clv(g.get("ats_model_pick"), g.get("spread"), close.get("spread"))
+        ou = ClosingLines.ou_clv(g.get("ou_pick"), g.get("ou_value"), close.get("ou"))
+        if ats is not None:
+            self.clv_ats.append(ats)
+            self.clv_swings += abs(ats) >= ClosingLines.BIG_SWING_POINTS
+        if ou is not None:
+            self.clv_ou.append(ou)
 
     def _add_total_move(self, iso: str, g: dict):
         res = g.get("actual_ou_result")
@@ -254,7 +267,7 @@ class _Bucket:
                             "met": bool(fwd["fade"]["n"] >= FADE_FORWARD_MIN and lo is not None and lo > ats_floor)},
                 "rows": self.move_rows[-80:]}
 
-    def add(self, iso: str, g: dict):
+    def add(self, iso: str, g: dict, close: dict | None = None):
         self.frozen += 1
         self.dates.add(iso)
         if not _graded(g):
@@ -265,6 +278,8 @@ class _Bucket:
             self.settled_without_prediction += 1
             return
         self.graded += 1
+        if close:
+            self._add_clv(g, close)
         aw = g["actual_winner"]
         if g.get("winner") in ("home", "away"):
             self.ml[0] += g["winner"] == aw
@@ -357,6 +372,10 @@ class _Bucket:
                                 **{k: rec(*v) for k, v in self.ml_by_move.items()}},
             "spread_move_ats": self._spread_move_ats(),
             "total_move_ou": self._total_move_ou(),
+            "clv": {"ats_model": ClosingLines.mean_ci(self.clv_ats),
+                    "ou": ClosingLines.mean_ci(self.clv_ou),
+                    "big_swing_points": ClosingLines.BIG_SWING_POINTS,
+                    "big_swings": self.clv_swings},
         }
 
 
@@ -364,6 +383,7 @@ def collect(data_dir: Path, since: str | None = None) -> dict:
     """Walk every daily file and grade the locked pre-game predictions."""
     buckets: dict[str, _Bucket] = defaultdict(_Bucket)
     overall = _Bucket()
+    closes = ClosingLines.load(data_dir)
     missing = []   # games that started before any pre-game export existed
     unfrozen = 0   # pre-game (not yet started) games
     legacy = 0     # finished games exported before the freeze existed (no block)
@@ -379,8 +399,9 @@ def collect(data_dir: Path, since: str | None = None) -> dict:
             if not isinstance(g, dict):
                 continue
             if _is_locked(g):
-                buckets[season_of(iso)].add(iso, g)
-                overall.add(iso, g)
+                close = closes.get(ClosingLines.game_key(iso, g.get("home_team") or "", g.get("away_team") or ""))
+                buckets[season_of(iso)].add(iso, g, close)
+                overall.add(iso, g, close)
             elif g.get("pregame_missing"):
                 missing.append({"date": iso, "game": key})
             elif g.get("pregame"):

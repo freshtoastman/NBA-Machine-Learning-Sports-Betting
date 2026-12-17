@@ -328,6 +328,40 @@ def _us_today() -> date:
     return datetime.now(ZoneInfo("America/New_York")).date()
 
 
+def reconcile_finals(con, schedule: dict[str, list[dict]]) -> int:
+    """Correct stored finals that differ from the official schedule's final score.
+
+    Every source above only fills an empty score, so a number stored before the game
+    was really over stayed wrong for good (2026-11-11 GSW @ HOU: 105-115 stored,
+    108-115 final, which also graded the total UNDER 220.5 instead of OVER; ORL @ UTA
+    the same night). The whole season is compared: the schedule is a single request.
+    Unscored rows are left to the sources above.
+    """
+    fixed = 0
+    for d_str, games in schedule.items():
+        for g in games:
+            if g.get("gameStatus") != 3 or not nba_cdn.is_season_game(g.get("gameId") or ""):
+                continue
+            home_t, away_t = g.get("homeTeam") or {}, g.get("awayTeam") or {}
+            hs, aws = home_t.get("score"), away_t.get("score")
+            if not hs or not aws:
+                continue
+            home, away = nba_cdn.team_label(home_t), nba_cdn.team_label(away_t)
+            points, margin = int(hs) + int(aws), int(hs) - int(aws)
+            n = con.execute(
+                f'UPDATE "{SEASON_TABLE}" SET Points = ?, Win_Margin = ? '
+                "WHERE Date = ? AND Home = ? AND Away = ? AND Points > 0 "
+                "AND (Points != ? OR Win_Margin != ?)",
+                (points, margin, d_str, home, away, points, margin),
+            ).rowcount
+            if n:
+                print(f"{d_str}: corrected stored final {away} @ {home} to {aws}-{hs} "
+                      f"(re-export this date if it is older than the daily window)")
+                fixed += n
+    con.commit()
+    return fixed
+
+
 def main(con=None, today=None, us_today=None):
     global SEASON_TABLE
     close = con is None
@@ -360,6 +394,10 @@ def main(con=None, today=None, us_today=None):
             total_updated += _safe_patch(name, fn, con, d_str)
 
     if close:
+        try:
+            reconcile_finals(con, nba_cdn.fetch_schedule())
+        except Exception as exc:  # noqa: BLE001 - never blocks the pipeline
+            print(f"score reconcile error: {exc}")
         con.close()
     print(f"Done. Total patched (sbr + cdn + espn): {total_updated}")
     return total_updated

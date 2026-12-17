@@ -184,6 +184,13 @@ run_step "Patch_Scores"  python scripts/patch_scores.py
 echo "--- update_odds --db-only ($(date '+%H:%M:%S')) ---" >> "$LOG_FILE"
 python scripts/update_odds.py --db-only >> "$LOG_FILE" 2>&1 || echo "WARNING: update_odds --db-only failed" >> "$LOG_FILE"
 
+# 2a-2. Real closing lines of finished games (non-blocking, incremental) for the CLV block
+# of frozen_record.json. Skipped on a lean battery run; the next run picks them up.
+if [ "$BATTERY_LEAN" -eq 0 ]; then
+    echo "--- collect_closing_lines ($(date '+%H:%M:%S')) ---" >> "$LOG_FILE"
+    python scripts/collect_closing_lines.py >> "$LOG_FILE" 2>&1 || echo "WARNING: collect_closing_lines failed" >> "$LOG_FILE"
+fi
+
 # 2b. Collect referee data for recent days (builds historical ATS profiles). Morning only.
 if [ "$MODE" = "morning" ] && [ "$BATTERY_LEAN" -eq 0 ]; then
     t_ref=$(date +%s)

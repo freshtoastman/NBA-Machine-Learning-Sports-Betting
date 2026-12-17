@@ -17,13 +17,13 @@
   ]
  },
  "ou": {
-  "wins": 182,
-  "losses": 198,
+  "wins": 183,
+  "losses": 197,
   "n": 380,
-  "hit_rate": 47.9,
+  "hit_rate": 48.2,
   "ci95": [
-   42.9,
-   52.9
+   43.2,
+   53.2
   ]
  },
  "ats_model": {
@@ -1298,6 +1298,32 @@
    }
   ]
  },
+ "clv": {
+  "ats_model": {
+   "n": 380,
+   "mean": 0.01,
+   "ci95": [
+    -0.11,
+    0.13
+   ],
+   "beat": 88,
+   "lost": 79,
+   "same": 213
+  },
+  "ou": {
+   "n": 380,
+   "mean": -0.05,
+   "ci95": [
+    -0.18,
+    0.09
+   ],
+   "beat": 109,
+   "lost": 119,
+   "same": 152
+  },
+  "big_swing_points": 3.0,
+  "big_swings": 20
+ },
  "pending_games": 3,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
@@ -1318,13 +1344,13 @@
     ]
    },
    "ou": {
-    "wins": 182,
-    "losses": 198,
+    "wins": 183,
+    "losses": 197,
     "n": 380,
-    "hit_rate": 47.9,
+    "hit_rate": 48.2,
     "ci95": [
-     42.9,
-     52.9
+     43.2,
+     53.2
     ]
    },
    "ats_model": {
@@ -2598,6 +2624,32 @@
       "move_side_hit": true
      }
     ]
+   },
+   "clv": {
+    "ats_model": {
+     "n": 380,
+     "mean": 0.01,
+     "ci95": [
+      -0.11,
+      0.13
+     ],
+     "beat": 88,
+     "lost": 79,
+     "same": 213
+    },
+    "ou": {
+     "n": 380,
+     "mean": -0.05,
+     "ci95": [
+      -0.18,
+      0.09
+     ],
+     "beat": 109,
+     "lost": 119,
+     "same": 152
+    },
+    "big_swing_points": 3.0,
+    "big_swings": 20
    }
   }
  },
@@ -2623,7 +2675,7 @@
    "min_picks": 100,
    "ci_lower_pct": 52.4,
    "n": 380,
-   "ci_lower": 42.9,
+   "ci_lower": 43.2,
    "met": false
   }
  },
@@ -2643,5 +2695,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-17T15:01:47"
+ "generated_at": "2026-12-17T22:16:23"
 }

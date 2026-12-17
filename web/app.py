@@ -611,6 +611,23 @@ def load_upcoming_schedule(today_: date) -> list[dict]:
     ]
 
 
+# Average points a spread pick must gain on the close to cover the -110 vig: the normal
+# quantile of 52.4% times the 2026-27 standard deviation of (margin - closing spread).
+CLV_BREAK_EVEN_POINTS = 0.8
+
+
+def _clv_item(label: str, r: dict) -> dict:
+    """One row of the closing-line block; the big number is average points, not a rate."""
+    lo, hi = r["ci95"]
+    ci = f"95% CI {lo:+.2f}～{hi:+.2f}" if lo is not None else "樣本太少，無法算 CI"
+    # The break-even figure is for spreads; totals spread wider around their line.
+    bar = f"要抵過抽水，平均約需 +{CLV_BREAK_EVEN_POINTS:g} 分，" if label == "讓分方向" else ""
+    return {"label_zh": label, "wins": r["beat"], "losses": r["lost"], "hit_rate": r["mean"],
+            "ci95": r["ci95"], "neutral": True, "value_zh": f"{r['mean']:+.2f} 分",
+            "note_zh": f"比收盤好－比收盤差，另 {r['same']} 場相同；平均 {ci}。"
+                       f"{bar}0 代表沒有領先市場"}
+
+
 def load_frozen_record() -> dict | None:
     """Frozen pre-game record (web/data/frozen_record.json, src/Utils/FrozenRecord.py):
     the only live record the dashboard may quote. Shaped into audit-style blocks."""
@@ -699,6 +716,12 @@ def load_frozen_record() -> dict | None:
         fr["blocks"][-1]["items"].append(
             item(f"大小分移動 ≥{tm.get('min_points', 3.0):g} 分時，跟著移動方向（升→大分、降→小分）的命中率",
                  tm["move_side"], note=note))
+    # Did the frozen number beat the real closing line? (src/Utils/ClosingLines.py)
+    clv = fr.get("clv") or {}
+    cv_items = [_clv_item(label, clv.get(key)) for label, key in
+                (("讓分方向", "ats_model"), ("大小分方向", "ou")) if (clv.get(key) or {}).get("n")]
+    if cv_items:
+        fr["blocks"].append({"label_zh": "跟收盤盤口比（模型有沒有領先市場）", "items": cv_items})
     fr["has_graded"] = bool(fr.get("graded_games"))
     return fr
 

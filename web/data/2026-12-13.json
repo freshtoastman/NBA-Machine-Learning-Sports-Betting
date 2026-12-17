@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "is_today": false,
- "exported_at": "2026-12-17T15:01:45+08:00",
+ "exported_at": "2026-12-17T22:16:21+08:00",
  "summary": {
   "games": 6,
   "model_games": 6,
@@ -546,8 +546,8 @@
      },
      {
       "name": "Jacyn Goble",
-      "games": 160,
-      "home_cover_pct": 50.0,
+      "games": 161,
+      "home_cover_pct": 49.7,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -561,7 +561,7 @@
       "p_value": 0.4282
      }
     ],
-    "avg_home_cover_pct": 48.6,
+    "avg_home_cover_pct": 48.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1219,11 +1219,11 @@
      },
      {
       "name": "Mark Lindsay",
-      "games": 157,
-      "home_cover_pct": 50.3,
+      "games": 158,
+      "home_cover_pct": 50.6,
       "significant": false,
       "direction": null,
-      "p_value": 1.0
+      "p_value": 0.9366
      },
      {
       "name": "Dannica Baroody",
@@ -1234,7 +1234,7 @@
       "p_value": 0.4799
      }
     ],
-    "avg_home_cover_pct": 51.5,
+    "avg_home_cover_pct": 51.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1867,14 +1867,14 @@
      },
      {
       "name": "Marat Kogut",
-      "games": 145,
-      "home_cover_pct": 49.0,
+      "games": 146,
+      "home_cover_pct": 48.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.8682
+      "p_value": 0.804
      }
     ],
-    "avg_home_cover_pct": 47.8,
+    "avg_home_cover_pct": 47.6,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -2239,8 +2239,8 @@
       "losses": 5,
       "win_rate": 79.2,
       "avg_for": 118.8,
-      "avg_against": 109.2,
-      "avg_total": 227.9,
+      "avg_against": 109.3,
+      "avg_total": 228.0,
       "ats_wins": 15,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2278,8 +2278,8 @@
       "losses": 5,
       "win_rate": 78.3,
       "avg_for": 119.0,
-      "avg_against": 109.1,
-      "avg_total": 228.1,
+      "avg_against": 109.3,
+      "avg_total": 228.2,
       "ats_wins": 14,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2293,8 +2293,8 @@
       "losses": 5,
       "win_rate": 79.2,
       "avg_for": 118.8,
-      "avg_against": 109.2,
-      "avg_total": 227.9,
+      "avg_against": 109.3,
+      "avg_total": 228.0,
       "ats_wins": 15,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2332,8 +2332,8 @@
       "losses": 5,
       "win_rate": 78.3,
       "avg_for": 119.0,
-      "avg_against": 109.1,
-      "avg_total": 228.1,
+      "avg_against": 109.3,
+      "avg_total": 228.2,
       "ats_wins": 14,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2347,8 +2347,8 @@
       "losses": 5,
       "win_rate": 79.2,
       "avg_for": 118.8,
-      "avg_against": 109.2,
-      "avg_total": 227.9,
+      "avg_against": 109.3,
+      "avg_total": 228.0,
       "ats_wins": 15,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2386,8 +2386,8 @@
       "losses": 5,
       "win_rate": 78.3,
       "avg_for": 119.0,
-      "avg_against": 109.1,
-      "avg_total": 228.1,
+      "avg_against": 109.3,
+      "avg_total": 228.2,
       "ats_wins": 14,
       "ats_losses": 9,
       "ats_pushes": 0,
@@ -2489,11 +2489,11 @@
     "officials": [
      {
       "name": "Justin Van Duyne",
-      "games": 160,
-      "home_cover_pct": 48.1,
+      "games": 161,
+      "home_cover_pct": 48.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.6928
+      "p_value": 0.7527
      },
      {
       "name": "Nate Green",
@@ -2505,14 +2505,14 @@
      },
      {
       "name": "Dedric Taylor",
-      "games": 94,
-      "home_cover_pct": 51.1,
+      "games": 95,
+      "home_cover_pct": 50.5,
       "significant": false,
       "direction": null,
-      "p_value": 0.9179
+      "p_value": 1.0
      }
     ],
-    "avg_home_cover_pct": 49.2,
+    "avg_home_cover_pct": 49.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3142,11 +3142,11 @@
     "officials": [
      {
       "name": "John Goble",
-      "games": 153,
-      "home_cover_pct": 54.9,
+      "games": 154,
+      "home_cover_pct": 55.2,
       "significant": false,
       "direction": null,
-      "p_value": 0.2576
+      "p_value": 0.2267
      },
      {
       "name": "Eric Lewis",
@@ -3157,14 +3157,14 @@
      },
      {
       "name": "Che Flores",
-      "games": 94,
-      "home_cover_pct": 46.8,
+      "games": 95,
+      "home_cover_pct": 47.4,
       "significant": false,
       "direction": null,
-      "p_value": 0.6063
+      "p_value": 0.6817
      }
     ],
-    "avg_home_cover_pct": 53.4,
+    "avg_home_cover_pct": 53.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3809,11 +3809,11 @@
      },
      {
       "name": "Bill Kennedy",
-      "games": 101,
-      "home_cover_pct": 45.5,
+      "games": 102,
+      "home_cover_pct": 45.1,
       "significant": false,
       "direction": null,
-      "p_value": 0.4262
+      "p_value": 0.3729
      },
      {
       "name": "J.T. Orr",
@@ -3824,7 +3824,7 @@
       "p_value": 0.5692
      }
     ],
-    "avg_home_cover_pct": 50.2,
+    "avg_home_cover_pct": 50.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

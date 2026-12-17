@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "is_today": false,
- "exported_at": "2026-12-17T15:01:45+08:00",
+ "exported_at": "2026-12-17T22:16:21+08:00",
  "summary": {
   "games": 2,
   "model_games": 2,
@@ -546,8 +546,8 @@
      },
      {
       "name": "Jacyn Goble",
-      "games": 160,
-      "home_cover_pct": 50.0,
+      "games": 161,
+      "home_cover_pct": 49.7,
       "significant": false,
       "direction": null,
       "p_value": 1.0
@@ -561,7 +561,7 @@
       "p_value": 0.4282
      }
     ],
-    "avg_home_cover_pct": 48.6,
+    "avg_home_cover_pct": 48.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

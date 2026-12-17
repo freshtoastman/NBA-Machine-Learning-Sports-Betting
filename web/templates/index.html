@@ -250,7 +250,7 @@
                         {% for it in block["items"] %}
                         <div class="season-audit-row">
                             <span class="sa-name">{{ it.label_zh }}</span>
-                            <span class="sa-val {% if it.neutral or it.hit_rate is none %}{% elif it.hit_rate >= 60 %}good{% elif it.hit_rate < 52.4 %}bad{% endif %}">{% if it.hit_rate is none %}—{% else %}{{ it.hit_rate }}%{% endif %}</span>
+                            <span class="sa-val {% if it.neutral or it.hit_rate is none %}{% elif it.hit_rate >= 60 %}good{% elif it.hit_rate < 52.4 %}bad{% endif %}">{% if it.hit_rate is none %}—{% elif it.value_zh %}{{ it.value_zh }}{% else %}{{ it.hit_rate }}%{% endif %}</span>
                             <span class="sa-sub">{{ it.wins }}-{{ it.losses }} · {% if it.note_zh %}{{ it.note_zh }}{% else %}95% CI {{ it.ci95[0] }}–{{ it.ci95[1] }}%{% endif %}</span>
                         </div>
                         {% endfor %}
@@ -967,6 +967,8 @@
                     {# Spread-movement chart: sparkline + first/last/move summary #}
                     {% set _hist = game.odds_history|default([]) %}
                     {% set _hist_points = _hist|selectattr('spread','defined')|list %}
+                    {# a snapshot can lack the spread (2026-11-11 OKC @ POR): it has no point to draw #}
+                    {% set _hist_points = _hist_points|rejectattr('spread', 'none')|list %}
                     {% if _hist_points|length >= 1 and game.spread_first is defined and game.spread_last is defined %}
                     {% set _move = game.spread_move|default(0) %}
                     {% set _first_iso = game.spread_first_fetched_at %}
