@@ -1,146 +1,7 @@
 {
- "generated_at": "2026-12-17T22:16:22+08:00",
- "from": "2026-12-17",
+ "generated_at": "2026-12-18T06:01:58+08:00",
+ "from": "2026-12-18",
  "days": [
-  {
-   "date": "2026-12-18",
-   "label": "12/18",
-   "weekday": "五",
-   "games": [
-    {
-     "home_team": "Charlotte Hornets",
-     "away_team": "Oklahoma City Thunder",
-     "home_team_zh": "夏洛特黃蜂",
-     "away_team_zh": "奧克拉荷馬雷霆",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612766/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612760/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/19 08:00 台北"
-    },
-    {
-     "home_team": "Washington Wizards",
-     "away_team": "New York Knicks",
-     "home_team_zh": "華盛頓巫師",
-     "away_team_zh": "紐約尼克",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/19 08:00 台北"
-    },
-    {
-     "home_team": "Toronto Raptors",
-     "away_team": "Golden State Warriors",
-     "home_team_zh": "多倫多暴龍",
-     "away_team_zh": "金州勇士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:00:00Z",
-     "tipoff_et": "19:00 ET",
-     "tipoff_taipei": "12/19 08:00 台北"
-    },
-    {
-     "home_team": "Boston Celtics",
-     "away_team": "Utah Jazz",
-     "home_team_zh": "波士頓塞爾提克",
-     "away_team_zh": "猶他爵士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:30:00Z",
-     "tipoff_et": "19:30 ET",
-     "tipoff_taipei": "12/19 08:30 台北"
-    },
-    {
-     "home_team": "Brooklyn Nets",
-     "away_team": "Orlando Magic",
-     "home_team_zh": "布魯克林籃網",
-     "away_team_zh": "奧蘭多魔術",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612753/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:30:00Z",
-     "tipoff_et": "19:30 ET",
-     "tipoff_taipei": "12/19 08:30 台北"
-    },
-    {
-     "home_team": "Detroit Pistons",
-     "away_team": "Cleveland Cavaliers",
-     "home_team_zh": "底特律活塞",
-     "away_team_zh": "克里夫蘭騎士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612765/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T00:30:00Z",
-     "tipoff_et": "19:30 ET",
-     "tipoff_taipei": "12/19 08:30 台北"
-    },
-    {
-     "home_team": "Miami Heat",
-     "away_team": "LA Clippers",
-     "home_team_zh": "邁阿密熱火",
-     "away_team_zh": "洛杉磯快艇",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    },
-    {
-     "home_team": "Memphis Grizzlies",
-     "away_team": "Houston Rockets",
-     "home_team_zh": "曼菲斯灰熊",
-     "away_team_zh": "休士頓火箭",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612745/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    },
-    {
-     "home_team": "Milwaukee Bucks",
-     "away_team": "Phoenix Suns",
-     "home_team_zh": "密爾瓦基公鹿",
-     "away_team_zh": "鳳凰城太陽",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    },
-    {
-     "home_team": "Minnesota Timberwolves",
-     "away_team": "Los Angeles Lakers",
-     "home_team_zh": "明尼蘇達灰狼",
-     "away_team_zh": "洛杉磯湖人",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612747/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    },
-    {
-     "home_team": "New Orleans Pelicans",
-     "away_team": "Sacramento Kings",
-     "home_team_zh": "紐奧良鵜鶘",
-     "away_team_zh": "沙加緬度國王",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612758/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    },
-    {
-     "home_team": "San Antonio Spurs",
-     "away_team": "Chicago Bulls",
-     "home_team_zh": "聖安東尼奧馬刺",
-     "away_team_zh": "芝加哥公牛",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-19T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/19 09:00 台北"
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "label": "12/19",
@@ -635,6 +496,68 @@
      "tipoff_utc": "2026-12-24T03:30:00Z",
      "tipoff_et": "22:30 ET",
      "tipoff_taipei": "12/24 11:30 台北"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "label": "12/25",
+   "weekday": "五",
+   "games": [
+    {
+     "home_team": "New York Knicks",
+     "away_team": "San Antonio Spurs",
+     "home_team_zh": "紐約尼克",
+     "away_team_zh": "聖安東尼奧馬刺",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-25T17:00:00Z",
+     "tipoff_et": "12:00 ET",
+     "tipoff_taipei": "12/26 01:00 台北"
+    },
+    {
+     "home_team": "Boston Celtics",
+     "away_team": "Miami Heat",
+     "home_team_zh": "波士頓塞爾提克",
+     "away_team_zh": "邁阿密熱火",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-25T19:30:00Z",
+     "tipoff_et": "14:30 ET",
+     "tipoff_taipei": "12/26 03:30 台北"
+    },
+    {
+     "home_team": "Los Angeles Lakers",
+     "away_team": "Philadelphia 76ers",
+     "home_team_zh": "洛杉磯湖人",
+     "away_team_zh": "費城七六人",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612747/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-25T22:00:00Z",
+     "tipoff_et": "17:00 ET",
+     "tipoff_taipei": "12/26 06:00 台北"
+    },
+    {
+     "home_team": "Minnesota Timberwolves",
+     "away_team": "Oklahoma City Thunder",
+     "home_team_zh": "明尼蘇達灰狼",
+     "away_team_zh": "奧克拉荷馬雷霆",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612760/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-26T01:00:00Z",
+     "tipoff_et": "20:00 ET",
+     "tipoff_taipei": "12/26 09:00 台北"
+    },
+    {
+     "home_team": "Golden State Warriors",
+     "away_team": "Denver Nuggets",
+     "home_team_zh": "金州勇士",
+     "away_team_zh": "丹佛金塊",
+     "home_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
+     "away_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
+     "tipoff_utc": "2026-12-26T03:30:00Z",
+     "tipoff_et": "22:30 ET",
+     "tipoff_taipei": "12/26 11:30 台北"
     }
    ]
   }
