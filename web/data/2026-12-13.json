@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "is_today": false,
- "exported_at": "2026-12-18T15:02:02+08:00",
+ "exported_at": "2026-12-18T22:06:51+08:00",
  "summary": {
   "games": 6,
   "model_games": 6,
@@ -538,11 +538,11 @@
     "officials": [
      {
       "name": "Sean Wright",
-      "games": 143,
-      "home_cover_pct": 51.0,
+      "games": 144,
+      "home_cover_pct": 50.7,
       "significant": false,
       "direction": null,
-      "p_value": 0.8672
+      "p_value": 0.9336
      },
      {
       "name": "Jacyn Goble",
@@ -554,14 +554,14 @@
      },
      {
       "name": "Tyler Ricks",
-      "games": 78,
-      "home_cover_pct": 44.9,
+      "games": 79,
+      "home_cover_pct": 44.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.4282
+      "p_value": 0.3682
      }
     ],
-    "avg_home_cover_pct": 48.5,
+    "avg_home_cover_pct": 48.2,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -1859,11 +1859,11 @@
     "officials": [
      {
       "name": "Marc Davis",
-      "games": 163,
-      "home_cover_pct": 46.6,
+      "games": 164,
+      "home_cover_pct": 46.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.4336
+      "p_value": 0.3904
      },
      {
       "name": "Marat Kogut",
@@ -1874,7 +1874,7 @@
       "p_value": 0.804
      }
     ],
-    "avg_home_cover_pct": 47.6,
+    "avg_home_cover_pct": 47.5,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -3150,10 +3150,11 @@
      },
      {
       "name": "Eric Lewis",
-      "games": 29,
-      "home_cover_pct": 58.6,
+      "games": 30,
+      "home_cover_pct": 56.7,
       "significant": false,
-      "direction": null
+      "direction": null,
+      "p_value": 0.5847
      },
      {
       "name": "Che Flores",
@@ -3164,7 +3165,7 @@
       "p_value": 0.6817
      }
     ],
-    "avg_home_cover_pct": 53.7,
+    "avg_home_cover_pct": 53.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

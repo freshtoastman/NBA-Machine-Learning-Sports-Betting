@@ -616,16 +616,20 @@ def load_upcoming_schedule(today_: date) -> list[dict]:
 CLV_BREAK_EVEN_POINTS = 0.8
 
 
-def _clv_item(label: str, r: dict) -> dict:
-    """One row of the closing-line block; the big number is average points, not a rate."""
+def _clv_item(label: str, r: dict, unit: str = "分") -> dict:
+    """One row of the closing-line block; the big number is an average, not a rate."""
     lo, hi = r["ci95"]
     ci = f"95% CI {lo:+.2f}～{hi:+.2f}" if lo is not None else "樣本太少，無法算 CI"
     # The break-even figure is for spreads; totals spread wider around their line.
     bar = f"要抵過抽水，平均約需 +{CLV_BREAK_EVEN_POINTS:g} 分，" if label == "讓分方向" else ""
+    if unit == "分":
+        note = f"比收盤好－比收盤差，另 {r['same']} 場相同；平均 {ci}。{bar}0 代表沒有領先市場"
+    else:
+        note = (f"收盤時市場往模型那一邊靠－往反方向走，另 {r['same']} 場沒動；平均 {ci}。"
+                "模型若知道市場還不知道的事，這個數字會明顯大於 0")
     return {"label_zh": label, "wins": r["beat"], "losses": r["lost"], "hit_rate": r["mean"],
-            "ci95": r["ci95"], "neutral": True, "value_zh": f"{r['mean']:+.2f} 分",
-            "note_zh": f"比收盤好－比收盤差，另 {r['same']} 場相同；平均 {ci}。"
-                       f"{bar}0 代表沒有領先市場"}
+            "ci95": r["ci95"], "neutral": True, "value_zh": f"{r['mean']:+.2f} {unit}",
+            "note_zh": note}
 
 
 def load_frozen_record() -> dict | None:
@@ -720,6 +724,11 @@ def load_frozen_record() -> dict | None:
     clv = fr.get("clv") or {}
     cv_items = [_clv_item(label, clv.get(key)) for label, key in
                 (("讓分方向", "ats_model"), ("大小分方向", "ou")) if (clv.get(key) or {}).get("n")]
+    # Moneyline: did the closing market probability move toward the team the model
+    # rated above the frozen market? Unit is percentage points, not points.
+    cv_items += [_clv_item(label, clv.get(key), unit="個百分點") for label, key in
+                 (("勝負：模型比市場更看好的一隊", "ml_model"),
+                  ("勝負鑽石注（影子）", "ml_shadow_value")) if (clv.get(key) or {}).get("n")]
     if cv_items:
         fr["blocks"].append({"label_zh": "跟收盤盤口比（模型有沒有領先市場）", "items": cv_items})
     fr["has_graded"] = bool(fr.get("graded_games"))

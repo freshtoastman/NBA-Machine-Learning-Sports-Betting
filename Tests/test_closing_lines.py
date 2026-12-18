@@ -44,6 +44,10 @@ def test_clv_signs():
     assert cl.ou_clv("OVER", 220.5, 223.5) == 3.0
     assert cl.ou_clv("UNDER", 220.5, 223.5) == -3.0
     assert cl.ou_clv("OVER", 220.5, None) is None
+    assert cl.ml_clv(0.70, 0.60, 0.65) == 5.0      # model above market, close moved up
+    assert cl.ml_clv(0.50, 0.60, 0.65) == -5.0     # model below market, close moved up
+    assert cl.ml_clv(0.60, 0.60, 0.65) is None     # no side to credit
+    assert cl.ml_clv(0.70, None, 0.65) is None
 
 
 def test_fetch_closes_takes_finished_games_once():
@@ -123,3 +127,21 @@ def test_reconcile_corrects_a_score_stored_before_the_end():
     assert con.execute('SELECT Points, Win_Margin FROM "2026-27" ORDER BY Date, Home').fetchall() == [
         (223, 7), (231, -15), (0, 0)]
     assert ps.reconcile_finals(con, schedule) == 0
+
+
+def test_record_reports_moneyline_clv(tmp_path):
+    key = cl.game_key("2026-12-16", "Toronto Raptors", "San Antonio Spurs")
+    games = {"a": _game("Toronto Raptors", "San Antonio Spurs", home_confidence=70.0,
+                        home_team_odds=-150, away_team_odds=130, ml_shadow_value=True),
+             "b": _game("Denver Nuggets", "Atlanta Hawks", home_confidence=40.0,
+                        home_team_odds=-150, away_team_odds=130)}
+    (tmp_path / "2026-12-16.json").write_text(json.dumps({"games": games}))
+    cl.save(tmp_path, {
+        key: {"spread": 4.5, "ou": 217.5, "ml_home": -200, "ml_away": 170},
+        cl.game_key("2026-12-16", "Denver Nuggets", "Atlanta Hawks"):
+            {"spread": 4.5, "ou": 217.5, "ml_home": -200, "ml_away": 170}})
+    clv = FrozenRecord.collect(tmp_path)["clv"]
+    # Same market move in both games: toward the model in "a", away from it in "b".
+    assert clv["ml_model"]["n"] == 2 and clv["ml_model"]["mean"] == 0.0
+    assert clv["ml_model"]["beat"] == 1 and clv["ml_model"]["lost"] == 1
+    assert clv["ml_shadow_value"]["n"] == 1 and clv["ml_shadow_value"]["mean"] > 0

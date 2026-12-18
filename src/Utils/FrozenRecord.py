@@ -199,6 +199,8 @@ class _Bucket:
         # Closing-line value of the model's picks (src/Utils/ClosingLines.py).
         self.clv_ats = []
         self.clv_ou = []
+        self.clv_ml = []
+        self.clv_ml_shadow = []
         self.clv_swings = 0
 
     def _add_clv(self, g: dict, close: dict):
@@ -209,6 +211,15 @@ class _Bucket:
             self.clv_swings += abs(ats) >= ClosingLines.BIG_SWING_POINTS
         if ou is not None:
             self.clv_ou.append(ou)
+        conf = g.get("home_confidence")
+        ml = ClosingLines.ml_clv(
+            conf / 100.0 if isinstance(conf, (int, float)) else None,
+            fair_home_prob(g.get("home_team_odds"), g.get("away_team_odds")),
+            fair_home_prob(close.get("ml_home"), close.get("ml_away")))
+        if ml is not None:
+            self.clv_ml.append(ml)
+            if g.get("ml_shadow_value"):
+                self.clv_ml_shadow.append(ml)
 
     def _add_total_move(self, iso: str, g: dict):
         res = g.get("actual_ou_result")
@@ -374,6 +385,8 @@ class _Bucket:
             "total_move_ou": self._total_move_ou(),
             "clv": {"ats_model": ClosingLines.mean_ci(self.clv_ats),
                     "ou": ClosingLines.mean_ci(self.clv_ou),
+                    "ml_model": ClosingLines.mean_ci(self.clv_ml),
+                    "ml_shadow_value": ClosingLines.mean_ci(self.clv_ml_shadow),
                     "big_swing_points": ClosingLines.BIG_SWING_POINTS,
                     "big_swings": self.clv_swings},
         }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "is_today": false,
- "exported_at": "2026-12-18T15:02:01+08:00",
+ "exported_at": "2026-12-18T22:06:50+08:00",
  "summary": {
   "games": 3,
   "model_games": 3,
@@ -533,6 +533,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Brian Forte",
+      "games": 150,
+      "home_cover_pct": 52.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6832
+     },
+     {
+      "name": "Andy Nagy",
+      "games": 148,
+      "home_cover_pct": 44.6,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2174
+     },
+     {
+      "name": "Brett Nansel",
+      "games": 82,
+      "home_cover_pct": 43.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3203
+     }
+    ],
+    "avg_home_cover_pct": 46.8,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1144,6 +1179,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Sean Wright",
+      "games": 144,
+      "home_cover_pct": 50.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9336
+     },
+     {
+      "name": "Eric Lewis",
+      "games": 30,
+      "home_cover_pct": 56.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.5847
+     },
+     {
+      "name": "Tyler Ricks",
+      "games": 79,
+      "home_cover_pct": 44.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3682
+     }
+    ],
+    "avg_home_cover_pct": 50.6,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1793,6 +1863,40 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Marc Davis",
+      "games": 164,
+      "home_cover_pct": 46.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3904
+     },
+     {
+      "name": "Brent Barnaky",
+      "games": 158,
+      "home_cover_pct": 46.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3816
+     },
+     {
+      "name": "Brent Haskill",
+      "games": 24,
+      "home_cover_pct": 45.8,
+      "significant": false,
+      "direction": null
+     }
+    ],
+    "avg_home_cover_pct": 46.1,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {

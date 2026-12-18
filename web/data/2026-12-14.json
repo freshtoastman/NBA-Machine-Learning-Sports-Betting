@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "is_today": false,
- "exported_at": "2026-12-18T15:02:02+08:00",
+ "exported_at": "2026-12-18T22:06:50+08:00",
  "summary": {
   "games": 11,
   "model_games": 11,
@@ -1845,11 +1845,11 @@
      },
      {
       "name": "Andy Nagy",
-      "games": 147,
-      "home_cover_pct": 44.9,
+      "games": 148,
+      "home_cover_pct": 44.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.2481
+      "p_value": 0.2174
      },
      {
       "name": "John Conley",
@@ -1860,7 +1860,7 @@
       "p_value": 0.5984
      }
     ],
-    "avg_home_cover_pct": 50.9,
+    "avg_home_cover_pct": 50.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4377,11 +4377,11 @@
     "officials": [
      {
       "name": "Brian Forte",
-      "games": 149,
-      "home_cover_pct": 52.3,
+      "games": 150,
+      "home_cover_pct": 52.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.6232
+      "p_value": 0.6832
      },
      {
       "name": "Jason Goldenberg",
@@ -4400,7 +4400,7 @@
       "p_value": 0.5085
      }
     ],
-    "avg_home_cover_pct": 50.0,
+    "avg_home_cover_pct": 49.9,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -6985,14 +6985,14 @@
      },
      {
       "name": "Brett Nansel",
-      "games": 81,
-      "home_cover_pct": 44.4,
+      "games": 82,
+      "home_cover_pct": 43.9,
       "significant": false,
       "direction": null,
-      "p_value": 0.3742
+      "p_value": 0.3203
      }
     ],
-    "avg_home_cover_pct": 47.9,
+    "avg_home_cover_pct": 47.7,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,

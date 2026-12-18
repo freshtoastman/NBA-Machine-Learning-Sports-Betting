@@ -136,3 +136,16 @@ def ou_clv(pick: str | None, frozen, close) -> float | None:
         return None
     gain = float(close) - float(frozen)
     return round(gain if pick == "OVER" else -gain, 1)
+
+
+def ml_clv(model_home_prob, frozen_home_prob, close_home_prob) -> float | None:
+    """Percentage points the vig-free market probability moved, between the freeze and
+    the close, toward the team the model rated above the frozen market. Positive means
+    the market later agreed with the model; a model with real information averages > 0."""
+    if model_home_prob is None or frozen_home_prob is None or close_home_prob is None:
+        return None
+    edge = float(model_home_prob) - float(frozen_home_prob)
+    if edge == 0:
+        return None
+    move = 100.0 * (float(close_home_prob) - float(frozen_home_prob))
+    return round(move if edge > 0 else -move, 2)
