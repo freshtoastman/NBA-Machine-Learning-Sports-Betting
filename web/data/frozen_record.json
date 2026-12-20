@@ -3,37 +3,37 @@
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
  "frozen_games": 415,
- "graded_games": 395,
+ "graded_games": 399,
  "settled_without_prediction": 16,
  "game_dates": 58,
  "ml": {
-  "wins": 248,
+  "wins": 252,
   "losses": 147,
-  "n": 395,
-  "hit_rate": 62.8,
+  "n": 399,
+  "hit_rate": 63.2,
   "ci95": [
-   57.9,
-   67.4
+   58.3,
+   67.7
   ]
  },
  "ou": {
-  "wins": 189,
-  "losses": 206,
-  "n": 395,
-  "hit_rate": 47.8,
+  "wins": 191,
+  "losses": 208,
+  "n": 399,
+  "hit_rate": 47.9,
   "ci95": [
    43.0,
    52.8
   ]
  },
  "ats_model": {
-  "wins": 196,
-  "losses": 199,
-  "n": 395,
-  "hit_rate": 49.6,
+  "wins": 197,
+  "losses": 202,
+  "n": 399,
+  "hit_rate": 49.4,
   "ci95": [
-   44.7,
-   54.5
+   44.5,
+   54.3
   ]
  },
  "ats_shadow_value": {
@@ -47,23 +47,23 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 78,
-  "roi_pct": -4.2,
+  "n": 79,
+  "roi_pct": -3.4,
   "ci95": [
-   -18.8,
-   10.4
+   -17.9,
+   11.1
   ],
-  "wins": 54,
+  "wins": 55,
   "losses": 24
  },
  "ml_shadow_golden_roi": {
-  "n": 26,
-  "roi_pct": 5.1,
+  "n": 27,
+  "roi_pct": 7.1,
   "ci95": [
-   -25.0,
-   35.2
+   -22.1,
+   36.3
   ],
-  "wins": 17,
+  "wins": 18,
   "losses": 9
  },
  "playoff_best_gold_silver": {
@@ -78,30 +78,30 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 257,
-   "losses": 133,
-   "n": 390,
-   "hit_rate": 65.9,
+   "wins": 260,
+   "losses": 134,
+   "n": 394,
+   "hit_rate": 66.0,
    "ci95": [
-    61.1,
-    70.4
+    61.2,
+    70.5
    ]
   },
   "model_when_disagreeing": {
-   "wins": 29,
+   "wins": 30,
    "losses": 41,
-   "n": 70,
-   "hit_rate": 41.4,
+   "n": 71,
+   "hit_rate": 42.3,
    "ci95": [
-    30.6,
-    53.1
+    31.5,
+    53.8
    ]
   },
-  "n_prob": 395,
-  "logloss_model": 0.6738,
-  "logloss_market": 0.609,
-  "brier_model": 0.2327,
-  "brier_market": 0.2114
+  "n_prob": 399,
+  "logloss_model": 0.6712,
+  "logloss_market": 0.6094,
+  "brier_model": 0.2315,
+  "brier_market": 0.2116
  },
  "ml_by_line_move": {
   "min_points": 1.0,
@@ -116,23 +116,23 @@
    ]
   },
   "flat": {
-   "wins": 105,
+   "wins": 108,
    "losses": 62,
-   "n": 167,
-   "hit_rate": 62.9,
+   "n": 170,
+   "hit_rate": 63.5,
    "ci95": [
-    55.3,
-    69.8
+    56.1,
+    70.4
    ]
   },
   "against": {
-   "wins": 75,
+   "wins": 76,
    "losses": 58,
-   "n": 133,
-   "hit_rate": 56.4,
+   "n": 134,
+   "hit_rate": 56.7,
    "ci95": [
-    47.9,
-    64.5
+    48.3,
+    64.8
    ]
   }
  },
@@ -140,22 +140,22 @@
   "min_points": 1.5,
   "late_side": {
    "wins": 32,
-   "losses": 45,
-   "n": 77,
-   "hit_rate": 41.6,
+   "losses": 46,
+   "n": 78,
+   "hit_rate": 41.0,
    "ci95": [
-    31.2,
-    52.7
+    30.8,
+    52.1
    ]
   },
   "fade": {
-   "wins": 45,
+   "wins": 46,
    "losses": 32,
-   "n": 77,
-   "hit_rate": 58.4,
+   "n": 78,
+   "hit_rate": 59.0,
    "ci95": [
-    47.3,
-    68.8
+    47.9,
+    69.2
    ]
   },
   "forward": {
@@ -164,22 +164,22 @@
    "ci_lower_pct": 52.4,
    "late_side": {
     "wins": 15,
-    "losses": 13,
-    "n": 28,
-    "hit_rate": 53.6,
+    "losses": 14,
+    "n": 29,
+    "hit_rate": 51.7,
     "ci95": [
-     35.8,
-     70.5
+     34.4,
+     68.6
     ]
    },
    "fade": {
-    "wins": 13,
+    "wins": 14,
     "losses": 15,
-    "n": 28,
-    "hit_rate": 46.4,
+    "n": 29,
+    "hit_rate": 48.3,
     "ci95": [
-     29.5,
-     64.2
+     31.4,
+     65.6
     ]
    },
    "met": false
@@ -800,6 +800,14 @@
     "to": -2.5,
     "late_side": "away",
     "late_side_covered": false
+   },
+   {
+    "date": "2026-12-19",
+    "game": "Los Angeles Lakers @ Denver Nuggets",
+    "from": 4.5,
+    "to": 7.5,
+    "late_side": "home",
+    "late_side_covered": false
    }
   ]
  },
@@ -1378,43 +1386,43 @@
   "big_swing_points": 3.0,
   "big_swings": 21
  },
- "pending_games": 0,
+ "pending_games": 10,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
    "frozen_games": 415,
-   "graded_games": 395,
+   "graded_games": 399,
    "settled_without_prediction": 16,
    "game_dates": 58,
    "ml": {
-    "wins": 248,
+    "wins": 252,
     "losses": 147,
-    "n": 395,
-    "hit_rate": 62.8,
+    "n": 399,
+    "hit_rate": 63.2,
     "ci95": [
-     57.9,
-     67.4
+     58.3,
+     67.7
     ]
    },
    "ou": {
-    "wins": 189,
-    "losses": 206,
-    "n": 395,
-    "hit_rate": 47.8,
+    "wins": 191,
+    "losses": 208,
+    "n": 399,
+    "hit_rate": 47.9,
     "ci95": [
      43.0,
      52.8
     ]
    },
    "ats_model": {
-    "wins": 196,
-    "losses": 199,
-    "n": 395,
-    "hit_rate": 49.6,
+    "wins": 197,
+    "losses": 202,
+    "n": 399,
+    "hit_rate": 49.4,
     "ci95": [
-     44.7,
-     54.5
+     44.5,
+     54.3
     ]
    },
    "ats_shadow_value": {
@@ -1428,23 +1436,23 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 78,
-    "roi_pct": -4.2,
+    "n": 79,
+    "roi_pct": -3.4,
     "ci95": [
-     -18.8,
-     10.4
+     -17.9,
+     11.1
     ],
-    "wins": 54,
+    "wins": 55,
     "losses": 24
    },
    "ml_shadow_golden_roi": {
-    "n": 26,
-    "roi_pct": 5.1,
+    "n": 27,
+    "roi_pct": 7.1,
     "ci95": [
-     -25.0,
-     35.2
+     -22.1,
+     36.3
     ],
-    "wins": 17,
+    "wins": 18,
     "losses": 9
    },
    "playoff_best_gold_silver": {
@@ -1459,30 +1467,30 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 257,
-     "losses": 133,
-     "n": 390,
-     "hit_rate": 65.9,
+     "wins": 260,
+     "losses": 134,
+     "n": 394,
+     "hit_rate": 66.0,
      "ci95": [
-      61.1,
-      70.4
+      61.2,
+      70.5
      ]
     },
     "model_when_disagreeing": {
-     "wins": 29,
+     "wins": 30,
      "losses": 41,
-     "n": 70,
-     "hit_rate": 41.4,
+     "n": 71,
+     "hit_rate": 42.3,
      "ci95": [
-      30.6,
-      53.1
+      31.5,
+      53.8
      ]
     },
-    "n_prob": 395,
-    "logloss_model": 0.6738,
-    "logloss_market": 0.609,
-    "brier_model": 0.2327,
-    "brier_market": 0.2114
+    "n_prob": 399,
+    "logloss_model": 0.6712,
+    "logloss_market": 0.6094,
+    "brier_model": 0.2315,
+    "brier_market": 0.2116
    },
    "ml_by_line_move": {
     "min_points": 1.0,
@@ -1497,23 +1505,23 @@
      ]
     },
     "flat": {
-     "wins": 105,
+     "wins": 108,
      "losses": 62,
-     "n": 167,
-     "hit_rate": 62.9,
+     "n": 170,
+     "hit_rate": 63.5,
      "ci95": [
-      55.3,
-      69.8
+      56.1,
+      70.4
      ]
     },
     "against": {
-     "wins": 75,
+     "wins": 76,
      "losses": 58,
-     "n": 133,
-     "hit_rate": 56.4,
+     "n": 134,
+     "hit_rate": 56.7,
      "ci95": [
-      47.9,
-      64.5
+      48.3,
+      64.8
      ]
     }
    },
@@ -1521,22 +1529,22 @@
     "min_points": 1.5,
     "late_side": {
      "wins": 32,
-     "losses": 45,
-     "n": 77,
-     "hit_rate": 41.6,
+     "losses": 46,
+     "n": 78,
+     "hit_rate": 41.0,
      "ci95": [
-      31.2,
-      52.7
+      30.8,
+      52.1
      ]
     },
     "fade": {
-     "wins": 45,
+     "wins": 46,
      "losses": 32,
-     "n": 77,
-     "hit_rate": 58.4,
+     "n": 78,
+     "hit_rate": 59.0,
      "ci95": [
-      47.3,
-      68.8
+      47.9,
+      69.2
      ]
     },
     "forward": {
@@ -1545,22 +1553,22 @@
      "ci_lower_pct": 52.4,
      "late_side": {
       "wins": 15,
-      "losses": 13,
-      "n": 28,
-      "hit_rate": 53.6,
+      "losses": 14,
+      "n": 29,
+      "hit_rate": 51.7,
       "ci95": [
-       35.8,
-       70.5
+       34.4,
+       68.6
       ]
      },
      "fade": {
-      "wins": 13,
+      "wins": 14,
       "losses": 15,
-      "n": 28,
-      "hit_rate": 46.4,
+      "n": 29,
+      "hit_rate": 48.3,
       "ci95": [
-       29.5,
-       64.2
+       31.4,
+       65.6
       ]
      },
      "met": false
@@ -2181,6 +2189,14 @@
       "to": -2.5,
       "late_side": "away",
       "late_side_covered": false
+     },
+     {
+      "date": "2026-12-19",
+      "game": "Los Angeles Lakers @ Denver Nuggets",
+      "from": 4.5,
+      "to": 7.5,
+      "late_side": "home",
+      "late_side_covered": false
      }
     ]
    },
@@ -2774,15 +2790,15 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 78,
-   "roi_ci_lower": -18.8,
+   "n": 79,
+   "roi_ci_lower": -17.9,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 395,
+   "n": 399,
    "ci_lower": 43.0,
    "met": false
   }
@@ -2803,5 +2819,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-20T10:26:39"
+ "generated_at": "2026-12-20T18:41:02"
 }
