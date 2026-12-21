@@ -2579,6 +2579,16 @@
     "home_score": 100,
     "away_score": 107,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-21",
+    "home": "Orlando Magic",
+    "away": "Sacramento Kings",
+    "spread": 11.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Oklahoma City Thunder:Portland Trail Blazers": [
@@ -4115,6 +4125,16 @@
     "home_score": 132,
     "away_score": 125,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-21",
+    "home": "San Antonio Spurs",
+    "away": "Milwaukee Bucks",
+    "spread": 15.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Memphis Grizzlies:Philadelphia 76ers": [
@@ -4861,10 +4881,10 @@
     "home": "LA Clippers",
     "away": "Indiana Pacers",
     "spread": -4.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -8,
+    "home_score": 124,
+    "away_score": 132,
+    "ats_result": "away"
    }
   ],
   "Brooklyn Nets:Portland Trail Blazers": [
@@ -4889,6 +4909,18 @@
     "home_score": null,
     "away_score": null,
     "ats_result": "away"
+   }
+  ],
+  "Denver Nuggets:LA Clippers": [
+   {
+    "date": "2026-12-21",
+    "home": "LA Clippers",
+    "away": "Denver Nuggets",
+    "spread": -8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ]
  }

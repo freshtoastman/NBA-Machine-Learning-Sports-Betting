@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "is_today": false,
- "exported_at": "2026-12-21T13:33:10+08:00",
+ "exported_at": "2026-12-21T15:02:10+08:00",
  "summary": {
   "games": 10,
   "model_games": 10,
@@ -14,48 +14,15 @@
   "golden_picks": 0,
   "playoff_ats_alerts": [],
   "playoff_ats_count": 0,
-  "injury_alerts": [
-   "Washington Wizards: Tre Johnson (缺陣)",
-   "Toronto Raptors: Jakob Poeltl (缺陣)",
-   "Houston Rockets: Jabari Smith Jr. (缺陣)",
-   "Houston Rockets: Steven Adams (缺陣)",
-   "Memphis Grizzlies: Cameron Boozer (缺陣)",
-   "Memphis Grizzlies: Karim Lopez (缺陣)",
-   "Memphis Grizzlies: Quinten Post (缺陣)",
-   "Phoenix Suns: Dillon Brooks (缺陣)",
-   "Phoenix Suns: Koa Peat (缺陣)",
-   "Phoenix Suns: Collin Gillespie (缺陣)",
-   "Phoenix Suns: Mark Williams (缺陣)",
-   "Miami Heat: Andrew Wiggins (缺陣)",
-   "Sacramento Kings: Keegan Murray (缺陣)",
-   "Atlanta Hawks: Aaron Wiggins (缺陣)",
-   "Oklahoma City Thunder: Jaylin Williams (缺陣)",
-   "Oklahoma City Thunder: Alex Caruso (缺陣)",
-   "New Orleans Pelicans: Trendon Watford (缺陣)",
-   "New Orleans Pelicans: Bennedict Mathurin (缺陣)",
-   "New Orleans Pelicans: Karlo Matkovic (缺陣)",
-   "Boston Celtics: Neemias Queta (缺陣)",
-   "Detroit Pistons: Jalen Duren (缺陣)",
-   "Milwaukee Bucks: Tyler Herro (缺陣)",
-   "Milwaukee Bucks: Caris LeVert (缺陣)",
-   "Milwaukee Bucks: Nate Ament (缺陣)",
-   "Milwaukee Bucks: Jaime Jaquez Jr. (缺陣)",
-   "Golden State Warriors: De'Anthony Melton (缺陣)",
-   "Golden State Warriors: Draymond Green (缺陣)",
-   "LA Clippers: Isaiah Jackson (缺陣)",
-   "LA Clippers: Yanic Konan Niederhauser (缺陣)",
-   "LA Clippers: Aaron Gordon (缺陣)",
-   "Indiana Pacers: Braden Smith (缺陣)",
-   "Indiana Pacers: Ben Sheppard (缺陣)"
-  ],
+  "injury_alerts": [],
   "scheduled_games": 10,
   "unpriced_games": 0,
-  "ml_correct": 6,
-  "ml_graded": 9,
-  "ml_hit_rate": 66.7,
+  "ml_correct": 7,
+  "ml_graded": 10,
+  "ml_hit_rate": 70.0,
   "ou_correct": 3,
-  "ou_graded": 9,
-  "ou_hit_rate": 33.3,
+  "ou_graded": 10,
+  "ou_hit_rate": 30.0,
   "value_decided": 0,
   "value_wins": 0,
   "value_losses": 0,
@@ -566,12 +533,7 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg",
    "injuries_home": [],
-   "tipoff_utc": "2026-12-20T20:00:00Z",
-   "tipoff_et": "15:00 ET",
-   "tipoff_taipei": "12/21 04:00 台北",
-   "injuries_away": [
-    "Tre Johnson (缺陣)"
-   ],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -1167,16 +1129,8 @@
    "away_team_zh": "休士頓火箭",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612745/primary/L/logo.svg",
-   "injuries_home": [
-    "Jakob Poeltl (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-20T20:30:00Z",
-   "tipoff_et": "15:30 ET",
-   "tipoff_taipei": "12/21 04:30 台北",
-   "injuries_away": [
-    "Jabari Smith Jr. (缺陣)",
-    "Steven Adams (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -1802,20 +1756,8 @@
    "away_team_zh": "鳳凰城太陽",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
-   "injuries_home": [
-    "Cameron Boozer (缺陣)",
-    "Karim Lopez (缺陣)",
-    "Quinten Post (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-20T21:00:00Z",
-   "tipoff_et": "16:00 ET",
-   "tipoff_taipei": "12/21 05:00 台北",
-   "injuries_away": [
-    "Dillon Brooks (缺陣)",
-    "Koa Peat (缺陣)",
-    "Collin Gillespie (缺陣)",
-    "Mark Williams (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -2419,9 +2361,6 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
    "injuries_home": [],
-   "tipoff_utc": "2026-12-20T23:00:00Z",
-   "tipoff_et": "18:00 ET",
-   "tipoff_taipei": "12/21 07:00 台北",
    "injuries_away": [],
    "odds_history": [
     {
@@ -3064,15 +3003,8 @@
    "away_team_zh": "沙加緬度國王",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612758/primary/L/logo.svg",
-   "injuries_home": [
-    "Andrew Wiggins (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-20T23:00:00Z",
-   "tipoff_et": "18:00 ET",
-   "tipoff_taipei": "12/21 07:00 台北",
-   "injuries_away": [
-    "Keegan Murray (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -3678,16 +3610,8 @@
    "away_team_zh": "奧克拉荷馬雷霆",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612760/primary/L/logo.svg",
-   "injuries_home": [
-    "Aaron Wiggins (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-21T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/21 08:00 台北",
-   "injuries_away": [
-    "Jaylin Williams (缺陣)",
-    "Alex Caruso (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -4308,14 +4232,7 @@
    "away_team_zh": "聖安東尼奧馬刺",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
-   "injuries_home": [
-    "Trendon Watford (缺陣)",
-    "Bennedict Mathurin (缺陣)",
-    "Karlo Matkovic (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-21T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/21 08:00 台北",
+   "injuries_home": [],
    "injuries_away": [],
    "odds_history": [
     {
@@ -4951,15 +4868,8 @@
    "away_team_zh": "底特律活塞",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612765/primary/L/logo.svg",
-   "injuries_home": [
-    "Neemias Queta (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-21T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/21 09:00 台北",
-   "injuries_away": [
-    "Jalen Duren (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -5589,19 +5499,8 @@
    "away_team_zh": "金州勇士",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
-   "injuries_home": [
-    "Tyler Herro (缺陣)",
-    "Caris LeVert (缺陣)",
-    "Nate Ament (缺陣)",
-    "Jaime Jaquez Jr. (缺陣)"
-   ],
-   "tipoff_utc": "2026-12-21T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/21 09:00 台北",
-   "injuries_away": [
-    "De'Anthony Melton (缺陣)",
-    "Draymond Green (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -6197,16 +6096,16 @@
    "ml_value_reference_only": true,
    "ou_shadow_pick": "UNDER",
    "ou_reference_only": true,
-   "home_score": null,
-   "away_score": null,
-   "actual_total": null,
-   "actual_home_win": null,
-   "actual_winner": null,
-   "ml_correct": null,
-   "actual_ou_result": null,
-   "ou_correct": null,
-   "ats_winner": null,
-   "ats_cover_margin": null,
+   "home_score": 124,
+   "away_score": 132,
+   "actual_total": 256,
+   "actual_home_win": false,
+   "actual_winner": "away",
+   "ml_correct": true,
+   "ats_winner": "away",
+   "ats_cover_margin": -3.5,
+   "actual_ou_result": "OVER",
+   "ou_correct": false,
    "is_playoff": false,
    "playoff_ats_picks": [],
    "playoff_ats_best_side": null,
@@ -6219,23 +6118,8 @@
    "away_team_zh": "印第安納溜馬",
    "home_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
-   "injuries_home": [
-    "Isaiah Jackson (缺陣)",
-    "Yanic Konan Niederhauser (缺陣)",
-    "Aaron Gordon (缺陣)"
-   ],
-   "live_home_score": 114,
-   "live_away_score": 119,
-   "live_status": "04:08 4th",
-   "live_is_final": false,
-   "live_home_covering": false,
-   "tipoff_utc": "2026-12-21T03:00:00Z",
-   "tipoff_et": "22:00 ET",
-   "tipoff_taipei": "12/21 11:00 台北",
-   "injuries_away": [
-    "Braden Smith (缺陣)",
-    "Ben Sheppard (缺陣)"
-   ],
+   "injuries_home": [],
+   "injuries_away": [],
    "odds_history": [
     {
      "fetched_at": "2026-12-20T07:41:18+00:00",
@@ -6339,8 +6223,8 @@
    "closing": {
     "spread": -4.5,
     "ou_value": 225.5,
-    "ats_winner": null,
-    "ats_cover_margin": null,
+    "ats_winner": "away",
+    "ats_cover_margin": -3.5,
     "home_team_odds": 155,
     "away_team_odds": -185
    },
