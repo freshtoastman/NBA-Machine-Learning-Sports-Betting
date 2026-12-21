@@ -61,6 +61,9 @@ FROZEN_FIELDS: tuple[str, ...] = (
 # Collected from 2026-11-17 so injuries / snapshot time can be tested as signals.
 CONTEXT_FIELDS: tuple[str, ...] = ("injuries_home", "injuries_away", "spread_last_fetched_at", "line_source")
 
+# Schedule fields carried over from the previous export when the fresh one lacks them.
+_TIPOFF_FIELDS: tuple[str, ...] = ("tipoff_utc", "tipoff_et", "tipoff_taipei")
+
 # Closing-number fields that are kept beside the frozen ones for comparison.
 _CLOSING_FIELDS: tuple[str, ...] = ("spread", "ou_value", "ats_winner", "ats_cover_margin",
                                     "home_team_odds", "away_team_odds")
@@ -200,6 +203,14 @@ def apply_freeze(existing_games: dict | None, fresh_games: dict, now_iso: str | 
             grade(g)
             g["pregame_missing"] = False
             continue
+        # The tip-off time comes from a schedule fetch that can time out. Without it
+        # the clock check below is inert, so reuse the one the previous export saved
+        # (2026-12-21 08:23 Taipei: the fetch timed out on a battery run and seven
+        # 12/20 blocks were re-snapshotted, four of them after their tip-off).
+        if not g.get("tipoff_utc") and prev.get("tipoff_utc"):
+            for f in _TIPOFF_FIELDS:
+                if prev.get(f) is not None:
+                    g[f] = prev[f]
         if not game_started(g, now_iso):
             revisions = (prev_block or {}).get("revisions", 0) + 1
             g["pregame"] = snapshot(g, now_iso, revisions)

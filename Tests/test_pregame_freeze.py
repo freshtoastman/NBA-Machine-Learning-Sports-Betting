@@ -107,6 +107,26 @@ class TestApplyFreeze(unittest.TestCase):
         self.assertEqual(late["K"]["pregame"]["spread"], 3.5)
         self.assertEqual(late["K"]["pregame"]["revisions"], 1)
 
+    def test_missing_tipoff_falls_back_to_previous_export(self):
+        # The schedule fetch failed on the late export: the tip-off time saved by
+        # the previous export must still lock the block.
+        prev = {"K": _pregame_game(tipoff_utc="2026-12-20T23:00:00Z", tipoff_et="18:00 ET")}
+        PregameFreeze.apply_freeze(None, prev, "2026-12-20T22:05:00+08:00")
+        late = {"K": _pregame_game(spread=4.5)}
+        PregameFreeze.apply_freeze(prev, late, "2026-12-21T08:23:28+08:00")
+        self.assertTrue(late["K"]["pregame"]["locked"])
+        self.assertEqual(late["K"]["pregame"]["spread"], 3.5)
+        self.assertEqual(late["K"]["tipoff_utc"], "2026-12-20T23:00:00Z")
+        self.assertEqual(late["K"]["tipoff_et"], "18:00 ET")
+
+    def test_missing_tipoff_before_tip_still_refreshes(self):
+        prev = {"K": _pregame_game(tipoff_utc="2026-12-21T03:00:00Z")}
+        PregameFreeze.apply_freeze(None, prev, "2026-12-20T22:05:00+08:00")
+        fresh = {"K": _pregame_game(spread=4.5)}
+        PregameFreeze.apply_freeze(prev, fresh, "2026-12-21T08:23:28+08:00")
+        self.assertFalse(fresh["K"]["pregame"]["locked"])
+        self.assertEqual(fresh["K"]["pregame"]["spread"], 4.5)
+
     def test_export_before_tipoff_still_refreshes(self):
         prev = {"K": _pregame_game(tipoff_utc="2026-10-24T02:00:00Z")}  # 22:00 ET
         PregameFreeze.apply_freeze(None, prev, "2026-10-23T22:14:00+08:00")
