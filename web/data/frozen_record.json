@@ -2,38 +2,38 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 415,
- "graded_games": 399,
+ "frozen_games": 425,
+ "graded_games": 408,
  "settled_without_prediction": 16,
- "game_dates": 58,
+ "game_dates": 59,
  "ml": {
-  "wins": 252,
-  "losses": 147,
-  "n": 399,
+  "wins": 258,
+  "losses": 150,
+  "n": 408,
   "hit_rate": 63.2,
   "ci95": [
-   58.3,
-   67.7
+   58.5,
+   67.8
   ]
  },
  "ou": {
-  "wins": 191,
-  "losses": 208,
-  "n": 399,
-  "hit_rate": 47.9,
+  "wins": 194,
+  "losses": 214,
+  "n": 408,
+  "hit_rate": 47.5,
   "ci95": [
-   43.0,
-   52.8
+   42.7,
+   52.4
   ]
  },
  "ats_model": {
-  "wins": 197,
-  "losses": 202,
-  "n": 399,
-  "hit_rate": 49.4,
+  "wins": 201,
+  "losses": 207,
+  "n": 408,
+  "hit_rate": 49.3,
   "ci95": [
-   44.5,
-   54.3
+   44.4,
+   54.1
   ]
  },
  "ats_shadow_value": {
@@ -47,23 +47,23 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 79,
-  "roi_pct": -3.4,
+  "n": 80,
+  "roi_pct": -2.5,
   "ci95": [
-   -17.9,
-   11.1
+   -17.0,
+   11.9
   ],
-  "wins": 55,
+  "wins": 56,
   "losses": 24
  },
  "ml_shadow_golden_roi": {
-  "n": 27,
-  "roi_pct": 7.1,
+  "n": 28,
+  "roi_pct": 9.1,
   "ci95": [
-   -22.1,
-   36.3
+   -19.4,
+   37.5
   ],
-  "wins": 18,
+  "wins": 19,
   "losses": 9
  },
  "playoff_best_gold_silver": {
@@ -78,61 +78,61 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 260,
-   "losses": 134,
-   "n": 394,
-   "hit_rate": 66.0,
+   "wins": 267,
+   "losses": 136,
+   "n": 403,
+   "hit_rate": 66.3,
    "ci95": [
-    61.2,
-    70.5
+    61.5,
+    70.7
    ]
   },
   "model_when_disagreeing": {
    "wins": 30,
-   "losses": 41,
-   "n": 71,
-   "hit_rate": 42.3,
+   "losses": 42,
+   "n": 72,
+   "hit_rate": 41.7,
    "ci95": [
-    31.5,
-    53.8
+    31.0,
+    53.2
    ]
   },
-  "n_prob": 399,
-  "logloss_model": 0.6712,
-  "logloss_market": 0.6094,
-  "brier_model": 0.2315,
-  "brier_market": 0.2116
+  "n_prob": 408,
+  "logloss_model": 0.669,
+  "logloss_market": 0.6082,
+  "brier_model": 0.2309,
+  "brier_market": 0.2111
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
-   "wins": 68,
+   "wins": 71,
    "losses": 27,
-   "n": 95,
-   "hit_rate": 71.6,
+   "n": 98,
+   "hit_rate": 72.4,
    "ci95": [
-    61.8,
-    79.7
+    62.9,
+    80.3
    ]
   },
   "flat": {
-   "wins": 108,
-   "losses": 62,
-   "n": 170,
-   "hit_rate": 63.5,
+   "wins": 110,
+   "losses": 65,
+   "n": 175,
+   "hit_rate": 62.9,
    "ci95": [
-    56.1,
-    70.4
+    55.5,
+    69.7
    ]
   },
   "against": {
-   "wins": 76,
+   "wins": 77,
    "losses": 58,
-   "n": 134,
-   "hit_rate": 56.7,
+   "n": 135,
+   "hit_rate": 57.0,
    "ci95": [
-    48.3,
-    64.8
+    48.6,
+    65.1
    ]
   }
  },
@@ -140,22 +140,22 @@
   "min_points": 1.5,
   "late_side": {
    "wins": 32,
-   "losses": 46,
-   "n": 78,
-   "hit_rate": 41.0,
+   "losses": 48,
+   "n": 80,
+   "hit_rate": 40.0,
    "ci95": [
-    30.8,
-    52.1
+    30.0,
+    51.0
    ]
   },
   "fade": {
-   "wins": 46,
+   "wins": 48,
    "losses": 32,
-   "n": 78,
-   "hit_rate": 59.0,
+   "n": 80,
+   "hit_rate": 60.0,
    "ci95": [
-    47.9,
-    69.2
+    49.0,
+    70.0
    ]
   },
   "forward": {
@@ -164,22 +164,22 @@
    "ci_lower_pct": 52.4,
    "late_side": {
     "wins": 15,
-    "losses": 14,
-    "n": 29,
-    "hit_rate": 51.7,
+    "losses": 16,
+    "n": 31,
+    "hit_rate": 48.4,
     "ci95": [
-     34.4,
-     68.6
+     32.0,
+     65.2
     ]
    },
    "fade": {
-    "wins": 14,
+    "wins": 16,
     "losses": 15,
-    "n": 29,
-    "hit_rate": 48.3,
+    "n": 31,
+    "hit_rate": 51.6,
     "ci95": [
-     31.4,
-     65.6
+     34.8,
+     68.0
     ]
    },
    "met": false
@@ -808,19 +808,35 @@
     "to": 7.5,
     "late_side": "home",
     "late_side_covered": false
+   },
+   {
+    "date": "2026-12-20",
+    "game": "Detroit Pistons @ Boston Celtics",
+    "from": 7.5,
+    "to": 9.5,
+    "late_side": "home",
+    "late_side_covered": false
+   },
+   {
+    "date": "2026-12-20",
+    "game": "Golden State Warriors @ Milwaukee Bucks",
+    "from": -5.5,
+    "to": -3.5,
+    "late_side": "home",
+    "late_side_covered": false
    }
   ]
  },
  "total_move_ou": {
   "min_points": 3.0,
   "move_side": {
-   "wins": 37,
+   "wins": 39,
    "losses": 25,
-   "n": 62,
-   "hit_rate": 59.7,
+   "n": 64,
+   "hit_rate": 60.9,
    "ci95": [
-    47.3,
-    71.0
+    48.7,
+    71.9
    ]
   },
   "forward": {
@@ -828,13 +844,13 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "move_side": {
-    "wins": 3,
+    "wins": 5,
     "losses": 4,
-    "n": 7,
-    "hit_rate": 42.9,
+    "n": 9,
+    "hit_rate": 55.6,
     "ci95": [
-     15.8,
-     75.0
+     26.7,
+     81.1
     ]
    },
    "met": false
@@ -1335,6 +1351,22 @@
     "to": 226.5,
     "move_side": "OVER",
     "move_side_hit": true
+   },
+   {
+    "date": "2026-12-20",
+    "game": "Utah Jazz @ Cleveland Cavaliers",
+    "from": 239.5,
+    "to": 236.5,
+    "move_side": "UNDER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2026-12-20",
+    "game": "Oklahoma City Thunder @ Atlanta Hawks",
+    "from": 224.5,
+    "to": 229.5,
+    "move_side": "OVER",
+    "move_side_hit": true
    }
   ]
  },
@@ -1386,43 +1418,43 @@
   "big_swing_points": 3.0,
   "big_swings": 21
  },
- "pending_games": 10,
+ "pending_games": 7,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 415,
-   "graded_games": 399,
+   "frozen_games": 425,
+   "graded_games": 408,
    "settled_without_prediction": 16,
-   "game_dates": 58,
+   "game_dates": 59,
    "ml": {
-    "wins": 252,
-    "losses": 147,
-    "n": 399,
+    "wins": 258,
+    "losses": 150,
+    "n": 408,
     "hit_rate": 63.2,
     "ci95": [
-     58.3,
-     67.7
+     58.5,
+     67.8
     ]
    },
    "ou": {
-    "wins": 191,
-    "losses": 208,
-    "n": 399,
-    "hit_rate": 47.9,
+    "wins": 194,
+    "losses": 214,
+    "n": 408,
+    "hit_rate": 47.5,
     "ci95": [
-     43.0,
-     52.8
+     42.7,
+     52.4
     ]
    },
    "ats_model": {
-    "wins": 197,
-    "losses": 202,
-    "n": 399,
-    "hit_rate": 49.4,
+    "wins": 201,
+    "losses": 207,
+    "n": 408,
+    "hit_rate": 49.3,
     "ci95": [
-     44.5,
-     54.3
+     44.4,
+     54.1
     ]
    },
    "ats_shadow_value": {
@@ -1436,23 +1468,23 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 79,
-    "roi_pct": -3.4,
+    "n": 80,
+    "roi_pct": -2.5,
     "ci95": [
-     -17.9,
-     11.1
+     -17.0,
+     11.9
     ],
-    "wins": 55,
+    "wins": 56,
     "losses": 24
    },
    "ml_shadow_golden_roi": {
-    "n": 27,
-    "roi_pct": 7.1,
+    "n": 28,
+    "roi_pct": 9.1,
     "ci95": [
-     -22.1,
-     36.3
+     -19.4,
+     37.5
     ],
-    "wins": 18,
+    "wins": 19,
     "losses": 9
    },
    "playoff_best_gold_silver": {
@@ -1467,61 +1499,61 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 260,
-     "losses": 134,
-     "n": 394,
-     "hit_rate": 66.0,
+     "wins": 267,
+     "losses": 136,
+     "n": 403,
+     "hit_rate": 66.3,
      "ci95": [
-      61.2,
-      70.5
+      61.5,
+      70.7
      ]
     },
     "model_when_disagreeing": {
      "wins": 30,
-     "losses": 41,
-     "n": 71,
-     "hit_rate": 42.3,
+     "losses": 42,
+     "n": 72,
+     "hit_rate": 41.7,
      "ci95": [
-      31.5,
-      53.8
+      31.0,
+      53.2
      ]
     },
-    "n_prob": 399,
-    "logloss_model": 0.6712,
-    "logloss_market": 0.6094,
-    "brier_model": 0.2315,
-    "brier_market": 0.2116
+    "n_prob": 408,
+    "logloss_model": 0.669,
+    "logloss_market": 0.6082,
+    "brier_model": 0.2309,
+    "brier_market": 0.2111
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
-     "wins": 68,
+     "wins": 71,
      "losses": 27,
-     "n": 95,
-     "hit_rate": 71.6,
+     "n": 98,
+     "hit_rate": 72.4,
      "ci95": [
-      61.8,
-      79.7
+      62.9,
+      80.3
      ]
     },
     "flat": {
-     "wins": 108,
-     "losses": 62,
-     "n": 170,
-     "hit_rate": 63.5,
+     "wins": 110,
+     "losses": 65,
+     "n": 175,
+     "hit_rate": 62.9,
      "ci95": [
-      56.1,
-      70.4
+      55.5,
+      69.7
      ]
     },
     "against": {
-     "wins": 76,
+     "wins": 77,
      "losses": 58,
-     "n": 134,
-     "hit_rate": 56.7,
+     "n": 135,
+     "hit_rate": 57.0,
      "ci95": [
-      48.3,
-      64.8
+      48.6,
+      65.1
      ]
     }
    },
@@ -1529,22 +1561,22 @@
     "min_points": 1.5,
     "late_side": {
      "wins": 32,
-     "losses": 46,
-     "n": 78,
-     "hit_rate": 41.0,
+     "losses": 48,
+     "n": 80,
+     "hit_rate": 40.0,
      "ci95": [
-      30.8,
-      52.1
+      30.0,
+      51.0
      ]
     },
     "fade": {
-     "wins": 46,
+     "wins": 48,
      "losses": 32,
-     "n": 78,
-     "hit_rate": 59.0,
+     "n": 80,
+     "hit_rate": 60.0,
      "ci95": [
-      47.9,
-      69.2
+      49.0,
+      70.0
      ]
     },
     "forward": {
@@ -1553,22 +1585,22 @@
      "ci_lower_pct": 52.4,
      "late_side": {
       "wins": 15,
-      "losses": 14,
-      "n": 29,
-      "hit_rate": 51.7,
+      "losses": 16,
+      "n": 31,
+      "hit_rate": 48.4,
       "ci95": [
-       34.4,
-       68.6
+       32.0,
+       65.2
       ]
      },
      "fade": {
-      "wins": 14,
+      "wins": 16,
       "losses": 15,
-      "n": 29,
-      "hit_rate": 48.3,
+      "n": 31,
+      "hit_rate": 51.6,
       "ci95": [
-       31.4,
-       65.6
+       34.8,
+       68.0
       ]
      },
      "met": false
@@ -2197,19 +2229,35 @@
       "to": 7.5,
       "late_side": "home",
       "late_side_covered": false
+     },
+     {
+      "date": "2026-12-20",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "from": 7.5,
+      "to": 9.5,
+      "late_side": "home",
+      "late_side_covered": false
+     },
+     {
+      "date": "2026-12-20",
+      "game": "Golden State Warriors @ Milwaukee Bucks",
+      "from": -5.5,
+      "to": -3.5,
+      "late_side": "home",
+      "late_side_covered": false
      }
     ]
    },
    "total_move_ou": {
     "min_points": 3.0,
     "move_side": {
-     "wins": 37,
+     "wins": 39,
      "losses": 25,
-     "n": 62,
-     "hit_rate": 59.7,
+     "n": 64,
+     "hit_rate": 60.9,
      "ci95": [
-      47.3,
-      71.0
+      48.7,
+      71.9
      ]
     },
     "forward": {
@@ -2217,13 +2265,13 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "move_side": {
-      "wins": 3,
+      "wins": 5,
       "losses": 4,
-      "n": 7,
-      "hit_rate": 42.9,
+      "n": 9,
+      "hit_rate": 55.6,
       "ci95": [
-       15.8,
-       75.0
+       26.7,
+       81.1
       ]
      },
      "met": false
@@ -2724,6 +2772,22 @@
       "to": 226.5,
       "move_side": "OVER",
       "move_side_hit": true
+     },
+     {
+      "date": "2026-12-20",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "from": 239.5,
+      "to": 236.5,
+      "move_side": "UNDER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2026-12-20",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "from": 224.5,
+      "to": 229.5,
+      "move_side": "OVER",
+      "move_side_hit": true
      }
     ]
    },
@@ -2790,16 +2854,16 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 79,
-   "roi_ci_lower": -17.9,
+   "n": 80,
+   "roi_ci_lower": -17.0,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 399,
-   "ci_lower": 43.0,
+   "n": 408,
+   "ci_lower": 42.7,
    "met": false
   }
  },
@@ -2819,5 +2883,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-20T22:05:51"
+ "generated_at": "2026-12-21T13:33:12"
 }
