@@ -381,6 +381,16 @@
     "home_score": 99,
     "away_score": 103,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-22",
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "spread": 1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Minnesota Timberwolves:Orlando Magic": [
@@ -1541,9 +1551,9 @@
     "home": "Charlotte Hornets",
     "away": "Philadelphia 76ers",
     "spread": -1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 11,
+    "home_score": 107,
+    "away_score": 96,
     "ats_result": "home"
    }
   ],
@@ -1811,10 +1821,10 @@
     "home": "New Orleans Pelicans",
     "away": "Memphis Grizzlies",
     "spread": -4.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -12,
+    "home_score": 90,
+    "away_score": 102,
+    "ats_result": "away"
    }
   ],
   "Boston Celtics:Houston Rockets": [
@@ -2205,10 +2215,10 @@
     "home": "Cleveland Cavaliers",
     "away": "New York Knicks",
     "spread": 1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 7,
+    "home_score": 107,
+    "away_score": 100,
+    "ats_result": "home"
    }
   ],
   "Golden State Warriors:Orlando Magic": [
@@ -2585,10 +2595,10 @@
     "home": "Orlando Magic",
     "away": "Sacramento Kings",
     "spread": 11.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 33,
+    "home_score": 136,
+    "away_score": 103,
+    "ats_result": "home"
    }
   ],
   "Oklahoma City Thunder:Portland Trail Blazers": [
@@ -3307,6 +3317,16 @@
     "home_score": 116,
     "away_score": 94,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-22",
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "spread": 3.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Boston Celtics:Denver Nuggets": [
@@ -4131,10 +4151,10 @@
     "home": "San Antonio Spurs",
     "away": "Milwaukee Bucks",
     "spread": 11.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 15,
+    "home_score": 118,
+    "away_score": 103,
+    "ats_result": "home"
    }
   ],
   "Memphis Grizzlies:Philadelphia 76ers": [
@@ -4465,9 +4485,9 @@
     "home": "Minnesota Timberwolves",
     "away": "Phoenix Suns",
     "spread": 8.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": -6,
+    "home_score": 113,
+    "away_score": 119,
     "ats_result": "away"
    }
   ],
@@ -4559,9 +4579,9 @@
     "home": "Miami Heat",
     "away": "Chicago Bulls",
     "spread": 7.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 6,
+    "home_score": 128,
+    "away_score": 122,
     "ats_result": "away"
    }
   ],
@@ -4893,9 +4913,9 @@
     "home": "Brooklyn Nets",
     "away": "Portland Trail Blazers",
     "spread": -9.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 17,
+    "home_score": 112,
+    "away_score": 95,
     "ats_result": "home"
    }
   ],
@@ -4905,9 +4925,9 @@
     "home": "Los Angeles Lakers",
     "away": "Indiana Pacers",
     "spread": 10.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 1,
+    "home_score": 109,
+    "away_score": 108,
     "ats_result": "away"
    }
   ],
@@ -4917,10 +4937,22 @@
     "home": "LA Clippers",
     "away": "Denver Nuggets",
     "spread": -11.5,
+    "win_margin": -38,
+    "home_score": 88,
+    "away_score": 126,
+    "ats_result": "away"
+   }
+  ],
+  "Detroit Pistons:Oklahoma City Thunder": [
+   {
+    "date": "2026-12-22",
+    "home": "Oklahoma City Thunder",
+    "away": "Detroit Pistons",
+    "spread": 2.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
-    "ats_result": "home"
+    "ats_result": "away"
    }
   ]
  }
