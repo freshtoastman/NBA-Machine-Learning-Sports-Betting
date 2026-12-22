@@ -3322,11 +3322,11 @@
     "date": "2026-12-22",
     "home": "Golden State Warriors",
     "away": "Dallas Mavericks",
-    "spread": 3.5,
+    "spread": -2.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
-    "ats_result": "away"
+    "ats_result": "home"
    }
   ],
   "Boston Celtics:Denver Nuggets": [
@@ -4948,7 +4948,7 @@
     "date": "2026-12-22",
     "home": "Oklahoma City Thunder",
     "away": "Detroit Pistons",
-    "spread": 2.5,
+    "spread": 1.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,

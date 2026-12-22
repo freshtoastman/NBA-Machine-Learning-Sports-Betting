@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "is_today": false,
- "exported_at": "2026-12-22T15:02:26+08:00",
+ "exported_at": "2026-12-23T06:02:05+08:00",
  "summary": {
   "games": 10,
   "model_games": 10,
@@ -533,6 +533,40 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612766/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612755/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Scott Foster",
+      "games": 146,
+      "home_cover_pct": 47.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6792
+     },
+     {
+      "name": "Jonathan Sterling",
+      "games": 112,
+      "home_cover_pct": 58.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1078
+     },
+     {
+      "name": "Nate Cearley",
+      "games": 20,
+      "home_cover_pct": 45.0,
+      "significant": false,
+      "direction": null
+     }
+    ],
+    "avg_home_cover_pct": 50.3,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -586,9 +620,6 @@
    "ou_first": 211.5,
    "ou_last": 213.5,
    "ou_move": 2.0,
-   "tipoff_utc": "2026-12-22T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/22 08:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -1161,6 +1192,33 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Marc Davis",
+      "games": 165,
+      "home_cover_pct": 46.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4364
+     },
+     {
+      "name": "Mousa Dagher",
+      "games": 133,
+      "home_cover_pct": 42.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1182
+     }
+    ],
+    "avg_home_cover_pct": 44.8,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1206,9 +1264,6 @@
    "ou_first": 219.5,
    "ou_last": 218.5,
    "ou_move": -1.0,
-   "tipoff_utc": "2026-12-22T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/22 08:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -1795,6 +1850,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Mark Lindsay",
+      "games": 159,
+      "home_cover_pct": 50.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.874
+     },
+     {
+      "name": "Nate Green",
+      "games": 131,
+      "home_cover_pct": 48.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.8614
+     },
+     {
+      "name": "JD Ralls",
+      "games": 93,
+      "home_cover_pct": 44.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2997
+     }
+    ],
+    "avg_home_cover_pct": 48.0,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -1840,9 +1930,6 @@
    "ou_first": 223.5,
    "ou_last": 221.5,
    "ou_move": -2.0,
-   "tipoff_utc": "2026-12-22T00:30:00Z",
-   "tipoff_et": "19:30 ET",
-   "tipoff_taipei": "12/22 08:30 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -2437,6 +2524,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612748/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Curtis Blair",
+      "games": 149,
+      "home_cover_pct": 49.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Che Flores",
+      "games": 96,
+      "home_cover_pct": 46.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.6101
+     },
+     {
+      "name": "Phenizee Ransom",
+      "games": 133,
+      "home_cover_pct": 39.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.0149
+     }
+    ],
+    "avg_home_cover_pct": 45.2,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -2482,9 +2604,6 @@
    "ou_first": 235.5,
    "ou_last": 235.5,
    "ou_move": 0.0,
-   "tipoff_utc": "2026-12-22T00:30:00Z",
-   "tipoff_et": "19:30 ET",
-   "tipoff_taipei": "12/22 08:30 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -3071,6 +3190,33 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Josh Tiven",
+      "games": 165,
+      "home_cover_pct": 49.7,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     },
+     {
+      "name": "Eric Dalen",
+      "games": 140,
+      "home_cover_pct": 54.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3526
+     }
+    ],
+    "avg_home_cover_pct": 52.0,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -3116,9 +3262,6 @@
    "ou_first": 223.5,
    "ou_last": 220.5,
    "ou_move": -3.0,
-   "tipoff_utc": "2026-12-22T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/22 09:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -3710,6 +3853,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "James Capers",
+      "games": 137,
+      "home_cover_pct": 53.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4944
+     },
+     {
+      "name": "Sean Corbin",
+      "games": 154,
+      "home_cover_pct": 53.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3755
+     },
+     {
+      "name": "Brandon Schwab",
+      "games": 118,
+      "home_cover_pct": 49.2,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9267
+     }
+    ],
+    "avg_home_cover_pct": 52.1,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -3755,9 +3933,6 @@
    "ou_first": 229.5,
    "ou_last": 228.5,
    "ou_move": -1.0,
-   "tipoff_utc": "2026-12-22T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/22 09:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -4332,6 +4507,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612747/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Kevin Cutler",
+      "games": 150,
+      "home_cover_pct": 46.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3692
+     },
+     {
+      "name": "Jason Goldenberg",
+      "games": 139,
+      "home_cover_pct": 43.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.1745
+     },
+     {
+      "name": "Derrick Collins",
+      "games": 94,
+      "home_cover_pct": 48.9,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9179
+     }
+    ],
+    "avg_home_cover_pct": 46.3,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -4377,9 +4587,6 @@
    "ou_first": 228.5,
    "ou_last": 230.5,
    "ou_move": 2.0,
-   "tipoff_utc": "2026-12-22T03:00:00Z",
-   "tipoff_et": "22:00 ET",
-   "tipoff_taipei": "12/22 11:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 5,
@@ -4954,6 +5161,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612753/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612758/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Mitchell Ervin",
+      "games": 162,
+      "home_cover_pct": 56.8,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.0987
+     },
+     {
+      "name": "Nick Buchert",
+      "games": 168,
+      "home_cover_pct": 50.6,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9385
+     },
+     {
+      "name": "Evan Scott",
+      "games": 113,
+      "home_cover_pct": 54.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4519
+     }
+    ],
+    "avg_home_cover_pct": 53.8,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -4991,9 +5233,6 @@
    "ou_first": 218.5,
    "ou_last": 216.5,
    "ou_move": -2.0,
-   "tipoff_utc": "2026-12-22T00:00:00Z",
-   "tipoff_et": "19:00 ET",
-   "tipoff_taipei": "12/22 08:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 3,
@@ -5566,6 +5805,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "Ed Malloy",
+      "games": 131,
+      "home_cover_pct": 55.0,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.2944
+     },
+     {
+      "name": "Brent Barnaky",
+      "games": 159,
+      "home_cover_pct": 46.5,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.4278
+     },
+     {
+      "name": "Intae Hwang",
+      "games": 69,
+      "home_cover_pct": 49.3,
+      "significant": false,
+      "direction": null,
+      "p_value": 1.0
+     }
+    ],
+    "avg_home_cover_pct": 50.3,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -5603,9 +5877,6 @@
    "ou_first": 224.5,
    "ou_last": 223.5,
    "ou_move": -1.0,
-   "tipoff_utc": "2026-12-22T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/22 09:00 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 3,
@@ -6187,6 +6458,41 @@
    "home_logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
    "away_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
    "injuries_home": [],
+   "referee_crew": {
+    "officials": [
+     {
+      "name": "JB DeRosa",
+      "games": 135,
+      "home_cover_pct": 54.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.3895
+     },
+     {
+      "name": "Jacyn Goble",
+      "games": 162,
+      "home_cover_pct": 49.4,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9374
+     },
+     {
+      "name": "Rodney Mott",
+      "games": 106,
+      "home_cover_pct": 49.1,
+      "significant": false,
+      "direction": null,
+      "p_value": 0.9227
+     }
+    ],
+    "avg_home_cover_pct": 50.9,
+    "away_friendly": false,
+    "home_friendly": false,
+    "has_significant": false,
+    "significant_officials": [],
+    "bias_flag_enabled": false,
+    "note": "僅供參考：2,626 場、67 位裁判（≥50 場）檢定後，裁判蓋盤傾向跨季不穩定（r=−0.22），不構成訊號"
+   },
    "injuries_away": [],
    "odds_history": [
     {
@@ -6224,9 +6530,6 @@
    "ou_first": 229.5,
    "ou_last": 232.5,
    "ou_move": 3.0,
-   "tipoff_utc": "2026-12-22T03:30:00Z",
-   "tipoff_et": "22:30 ET",
-   "tipoff_taipei": "12/22 11:30 台北",
    "pregame": {
     "frozen_at": "2026-12-22T06:02:06+08:00",
     "revisions": 3,
