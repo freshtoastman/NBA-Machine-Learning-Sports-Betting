@@ -387,10 +387,10 @@
     "home": "Washington Wizards",
     "away": "Toronto Raptors",
     "spread": 1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 7,
+    "home_score": 109,
+    "away_score": 102,
+    "ats_result": "home"
    }
   ],
   "Minnesota Timberwolves:Orlando Magic": [
@@ -1129,6 +1129,16 @@
     "home_score": 121,
     "away_score": 111,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Washington Wizards",
+    "away": "Cleveland Cavaliers",
+    "spread": -7.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Atlanta Hawks:Miami Heat": [
@@ -1647,6 +1657,16 @@
     "home_score": 105,
     "away_score": 103,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "LA Clippers",
+    "away": "Golden State Warriors",
+    "spread": -4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Los Angeles Lakers:Toronto Raptors": [
@@ -1781,6 +1801,16 @@
     "home_score": 100,
     "away_score": 115,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Sacramento Kings",
+    "away": "Dallas Mavericks",
+    "spread": -5.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Milwaukee Bucks:Minnesota Timberwolves": [
@@ -1792,6 +1822,16 @@
     "win_margin": 12,
     "home_score": 112,
     "away_score": 100,
+    "ats_result": "home"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Milwaukee Bucks",
+    "away": "Minnesota Timberwolves",
+    "spread": -10.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "home"
    }
   ],
@@ -2476,6 +2516,16 @@
     "win_margin": -16,
     "home_score": 102,
     "away_score": 118,
+    "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Memphis Grizzlies",
+    "away": "Toronto Raptors",
+    "spread": 7.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "away"
    }
   ],
@@ -3323,10 +3373,10 @@
     "home": "Golden State Warriors",
     "away": "Dallas Mavericks",
     "spread": -2.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -10,
+    "home_score": 118,
+    "away_score": 128,
+    "ats_result": "away"
    }
   ],
   "Boston Celtics:Denver Nuggets": [
@@ -3475,6 +3525,16 @@
     "home_score": 126,
     "away_score": 120,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "New Orleans Pelicans",
+    "away": "Oklahoma City Thunder",
+    "spread": 1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Phoenix Suns:Utah Jazz": [
@@ -3589,6 +3649,16 @@
     "home_score": 107,
     "away_score": 97,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Atlanta Hawks",
+    "away": "Detroit Pistons",
+    "spread": 1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Miami Heat:Oklahoma City Thunder": [
@@ -4006,6 +4076,16 @@
     "win_margin": 38,
     "home_score": 131,
     "away_score": 93,
+    "ats_result": "home"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Philadelphia 76ers",
+    "away": "Houston Rockets",
+    "spread": -6.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "home"
    }
   ],
@@ -4583,6 +4663,16 @@
     "home_score": 128,
     "away_score": 122,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Miami Heat",
+    "away": "Chicago Bulls",
+    "spread": 8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Houston Rockets:New York Knicks": [
@@ -4845,6 +4935,16 @@
     "home_score": 106,
     "away_score": 114,
     "ats_result": "away"
+   },
+   {
+    "date": "2026-12-23",
+    "home": "Los Angeles Lakers",
+    "away": "Denver Nuggets",
+    "spread": 4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Brooklyn Nets:Washington Wizards": [
@@ -4949,6 +5049,66 @@
     "home": "Oklahoma City Thunder",
     "away": "Detroit Pistons",
     "spread": 1.5,
+    "win_margin": -10,
+    "home_score": 117,
+    "away_score": 127,
+    "ats_result": "away"
+   }
+  ],
+  "Charlotte Hornets:Orlando Magic": [
+   {
+    "date": "2026-12-23",
+    "home": "Orlando Magic",
+    "away": "Charlotte Hornets",
+    "spread": 2.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Boston Celtics:Portland Trail Blazers": [
+   {
+    "date": "2026-12-23",
+    "home": "Boston Celtics",
+    "away": "Portland Trail Blazers",
+    "spread": 9.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Brooklyn Nets:San Antonio Spurs": [
+   {
+    "date": "2026-12-23",
+    "home": "Brooklyn Nets",
+    "away": "San Antonio Spurs",
+    "spread": -11.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
+   }
+  ],
+  "New York Knicks:Utah Jazz": [
+   {
+    "date": "2026-12-23",
+    "home": "New York Knicks",
+    "away": "Utah Jazz",
+    "spread": 8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Indiana Pacers:Phoenix Suns": [
+   {
+    "date": "2026-12-23",
+    "home": "Phoenix Suns",
+    "away": "Indiana Pacers",
+    "spread": 3.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,

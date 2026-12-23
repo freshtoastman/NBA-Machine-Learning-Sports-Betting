@@ -433,5 +433,8 @@
   "2026-12-21|Philadelphia 76ers|Charlotte Hornets": {"spread": -1.5, "ou": 212.5, "ml_home": 104.0, "ml_away": -124.0},
   "2026-12-21|Phoenix Suns|Minnesota Timberwolves": {"spread": 8.5, "ou": 219.5, "ml_home": -310.0, "ml_away": 251.0},
   "2026-12-21|Portland Trail Blazers|Brooklyn Nets": {"spread": -9.5, "ou": 221.5, "ml_home": 284.0, "ml_away": -355.0},
-  "2026-12-21|Sacramento Kings|Orlando Magic": {"spread": 11.5, "ou": 219.5, "ml_home": -518.0, "ml_away": 394.0}
+  "2026-12-21|Sacramento Kings|Orlando Magic": {"spread": 11.5, "ou": 219.5, "ml_home": -518.0, "ml_away": 394.0},
+  "2026-12-22|Dallas Mavericks|Golden State Warriors": {"spread": -3.5, "ou": 222.5, "ml_home": 129.0, "ml_away": -153.0},
+  "2026-12-22|Detroit Pistons|Oklahoma City Thunder": {"spread": -1.5, "ou": 218.5, "ml_home": 102.0, "ml_away": -121.0},
+  "2026-12-22|Toronto Raptors|Washington Wizards": {"spread": -1.5, "ou": 221.5, "ml_home": 102.0, "ml_away": -121.0}
 }}
