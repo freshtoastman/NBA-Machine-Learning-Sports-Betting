@@ -9,7 +9,7 @@ import json
 import os
 import secrets
 import sqlite3
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -594,9 +594,9 @@ def load_strategy_matches() -> dict | None:
 
 
 def load_upcoming_schedule(today_: date) -> list[dict]:
-    """Days ahead that are scheduled but not priced yet (upcoming_schedule.json).
-    Days that are no longer in the future, or that got their own dated page since
-    the file was written, are dropped so a stale file cannot show a played slate."""
+    """Today and the days ahead that are scheduled but not priced yet
+    (upcoming_schedule.json). Past days, and days that got their own dated page
+    since the file was written, are dropped so a stale file cannot show a played slate."""
     p = DATA_DIR / "upcoming_schedule.json"
     if not p.exists():
         return []
@@ -604,11 +604,21 @@ def load_upcoming_schedule(today_: date) -> list[dict]:
         days = json.loads(p.read_text(encoding="utf-8")).get("days") or []
     except Exception:
         return []
-    return [
-        d for d in days
-        if d.get("games") and str(d.get("date") or "") > today_.isoformat()
-        and not (DATA_DIR / f"{d['date']}.json").exists()
-    ]
+    # Today's slate stays listed until its board is priced (the dated file appears);
+    # games that have already tipped off are dropped so a stale file, or a day whose
+    # board never got a line, cannot show a game in progress as "upcoming".
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = []
+    for d in days:
+        ds = str(d.get("date") or "")
+        if ds < today_.isoformat() or (DATA_DIR / f"{ds}.json").exists():
+            continue
+        games = d.get("games") or []
+        if ds == today_.isoformat():
+            games = [g for g in games if str(g.get("tipoff_utc") or "") > now_utc]
+        if games:
+            out.append({**d, "games": games})
+    return out
 
 
 # Average points a spread pick must gain on the close to cover the -110 vig: the normal

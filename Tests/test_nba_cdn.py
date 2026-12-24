@@ -207,3 +207,23 @@ def test_upcoming_schedule_lists_future_days_without_a_priced_board(monkeypatch)
 
     assert [d["date"] for d in out] == ["2026-12-11", "2026-12-12"]  # 12/13 priced, 12/14 empty
     assert [(g["away"], g["home"]) for g in out[1]["games"]] == [("D", "C"), ("B", "A")]  # by tip-off, final dropped
+
+
+def test_upcoming_schedule_includes_the_start_day_until_it_is_priced(monkeypatch):
+    from datetime import date
+
+    sched = {
+        date(2026, 12, 25): [
+            {"home": "New York Knicks", "away": "San Antonio Spurs", "status": 1, "tipoff_utc": "2026-12-25T17:00:00Z"},
+            {"home": "X", "away": "Y", "status": 2, "tipoff_utc": "2026-12-25T15:00:00Z"},
+        ],
+        date(2026, 12, 26): [{"home": "A", "away": "B", "status": 1, "tipoff_utc": "2026-12-26T18:00:00Z"}],
+    }
+    monkeypatch.setattr(nba_cdn, "games_for_date", lambda d: sched.get(d, []))
+
+    out = nba_cdn.upcoming_schedule(date(2026, 12, 25), days=2)
+    assert [d["date"] for d in out] == ["2026-12-25", "2026-12-26"]
+    assert [g["home"] for g in out[0]["games"]] == ["New York Knicks"]  # live game dropped
+
+    priced = nba_cdn.upcoming_schedule(date(2026, 12, 25), days=2, skip_dates={"2026-12-25"})
+    assert [d["date"] for d in priced] == ["2026-12-26"]

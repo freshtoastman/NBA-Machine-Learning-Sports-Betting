@@ -37,3 +37,29 @@ def test_closing_line_block_is_in_points_not_percent(client):
     start = html.index("跟收盤盤口比")
     row = html[start:start + 900]
     assert "分</span>" in row and "%</span>" not in row
+
+
+def test_todays_unpriced_slate_is_listed_until_tipoff(client, tmp_path, monkeypatch):
+    # Until 2026-12-25 only days strictly after today were kept, so the day's slate
+    # was listed nowhere between Taipei midnight and the afternoon board build.
+    import json
+    from datetime import date, datetime, timedelta, timezone
+    import app as web_app
+
+    now = datetime.now(timezone.utc)
+    iso = lambda dt: dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    today = date(2026, 12, 25)
+    days = [
+        {"date": "2026-12-24", "games": [{"home_team": "old", "tipoff_utc": iso(now + timedelta(hours=1))}]},
+        {"date": "2026-12-25", "games": [{"home_team": "tipped", "tipoff_utc": iso(now - timedelta(hours=1))},
+                                         {"home_team": "later", "tipoff_utc": iso(now + timedelta(hours=1))}]},
+        {"date": "2026-12-26", "games": [{"home_team": "tomorrow", "tipoff_utc": iso(now - timedelta(hours=1))}]},
+        {"date": "2026-12-27", "games": [{"home_team": "priced"}]},
+    ]
+    (tmp_path / "upcoming_schedule.json").write_text(json.dumps({"days": days}), encoding="utf-8")
+    (tmp_path / "2026-12-27.json").write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(web_app, "DATA_DIR", tmp_path)
+
+    out = web_app.load_upcoming_schedule(today)
+    assert [(d["date"], [g["home_team"] for g in d["games"]]) for d in out] == [
+        ("2026-12-25", ["later"]), ("2026-12-26", ["tomorrow"])]

@@ -151,17 +151,20 @@ def unpriced_games(schedule_games: list[dict], priced_pairs) -> list[dict]:
 
 
 def upcoming_schedule(start: date, days: int = 7, skip_dates=()) -> list[dict]:
-    """Scheduled, not-yet-started games for the `days` US dates after `start`:
+    """Scheduled, not-yet-started games for `start` and the `days` US dates after it:
     [{"date": "2026-12-11", "games": [games_for_date() rows sorted by tip-off]}, ...].
 
     Dates in `skip_dates` (ISO strings: days that already have a priced board and
     their own page) and dates without games are left out. The dated exports only
     exist once a line is posted, so without this the site shows nothing about the
     days ahead (2026-12-10: the 12/11 Cup final and the next six days were invisible).
+    `start` itself is included: its board is only priced by the afternoon run, and
+    until then the day's slate was listed nowhere (2026-12-25: the five Christmas
+    games dropped off the site at Taipei midnight).
     """
     skip = set(skip_dates)
     out = []
-    for offset in range(1, days + 1):
+    for offset in range(0, days + 1):
         d = start + timedelta(days=offset)
         if d.isoformat() in skip:
             continue
