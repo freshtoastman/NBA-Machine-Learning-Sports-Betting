@@ -78,7 +78,7 @@
   }
  ],
  "season": "2026-27",
- "generated_at": "2026-12-25T11:53:23",
+ "generated_at": "2026-12-25T20:18:33",
  "as_of": "2026-12-25",
  "note_zh": "條件用該場開賽前的球隊輪廓（嚴格早於比賽日）計算；盤口為資料庫最後一次刷新的讓分，正值＝主隊讓分。「19 季驗證」是 2007-08 → 2025-26 全部例行賽的合併勝率，本季戰績每次匯出重算，僅供參考、不列為推薦。",
  "strategies": [
@@ -17614,12 +17614,35 @@
     "wins": 11,
     "losses": 20,
     "pushes": 0,
-    "pending": 0,
+    "pending": 1,
     "n": 31,
     "hit_rate": 35.5
    },
    "weight_now": 0.0,
    "games": [
+    {
+     "date": "2026-12-25",
+     "home": "Los Angeles Lakers",
+     "away": "Philadelphia 76ers",
+     "home_zh": "洛杉磯湖人",
+     "away_zh": "費城七六人",
+     "spread": -1.5,
+     "home_line": "+1.5",
+     "away_line": "−1.5",
+     "pick_side": "home",
+     "pick_team": "Los Angeles Lakers",
+     "pick_team_zh": "洛杉磯湖人",
+     "pick_line": "+1.5",
+     "result": "pending",
+     "cover_margin": null,
+     "home_score": null,
+     "away_score": null,
+     "h_wr_1m": 66.7,
+     "a_wr_1m": 41.7,
+     "h_ats_3m": 63.3,
+     "a_ats_3m": 43.3,
+     "h_season_wr": 76.7
+    },
     {
      "date": "2026-12-23",
      "home": "Philadelphia 76ers",
@@ -33750,6 +33773,24 @@
    "season_tier_risk": "edge",
    "validated_hit_rate": 49.5,
    "validated_n": 6496
+  },
+  "2026-12-25|Los Angeles Lakers|Philadelphia 76ers": {
+   "side": null,
+   "conflict": false,
+   "score_home": 0.0,
+   "score_away": 0.0,
+   "margin": 0.0,
+   "tier": null,
+   "votes": [
+    {
+     "key": "home_dog_strong",
+     "name_zh": "主場受讓 ＋ 例行賽強隊",
+     "side": "home",
+     "weight": 0.0,
+     "record": "11–20"
+    }
+   ],
+   "text": "不下注（兩邊票重 0 對 0）"
   }
  }
 }
