@@ -1450,7 +1450,7 @@
   "big_swing_points": 3.0,
   "big_swings": 25
  },
- "pending_games": 0,
+ "pending_games": 5,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
@@ -2947,5 +2947,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-25T00:28:44"
+ "generated_at": "2026-12-25T11:53:17"
 }
