@@ -2,37 +2,37 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 458,
- "graded_games": 442,
+ "frozen_games": 466,
+ "graded_games": 446,
  "settled_without_prediction": 16,
- "game_dates": 63,
+ "game_dates": 64,
  "ml": {
-  "wins": 277,
-  "losses": 165,
-  "n": 442,
-  "hit_rate": 62.7,
+  "wins": 279,
+  "losses": 167,
+  "n": 446,
+  "hit_rate": 62.6,
   "ci95": [
-   58.1,
-   67.1
+   58.0,
+   66.9
   ]
  },
  "ou": {
-  "wins": 207,
-  "losses": 235,
-  "n": 442,
-  "hit_rate": 46.8,
+  "wins": 210,
+  "losses": 236,
+  "n": 446,
+  "hit_rate": 47.1,
   "ci95": [
-   42.2,
-   51.5
+   42.5,
+   51.7
   ]
  },
  "ats_model": {
-  "wins": 216,
-  "losses": 226,
-  "n": 442,
+  "wins": 218,
+  "losses": 228,
+  "n": 446,
   "hit_rate": 48.9,
   "ci95": [
-   44.2,
+   44.3,
    53.5
   ]
  },
@@ -78,9 +78,9 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 290,
-   "losses": 147,
-   "n": 437,
+   "wins": 292,
+   "losses": 148,
+   "n": 440,
    "hit_rate": 66.4,
    "ci95": [
     61.8,
@@ -97,11 +97,11 @@
     50.7
    ]
   },
-  "n_prob": 442,
-  "logloss_model": 0.67,
-  "logloss_market": 0.6083,
+  "n_prob": 445,
+  "logloss_model": 0.6701,
+  "logloss_market": 0.6091,
   "brier_model": 0.232,
-  "brier_market": 0.2111
+  "brier_market": 0.2115
  },
  "ml_by_line_move": {
   "min_points": 1.0,
@@ -116,46 +116,46 @@
    ]
   },
   "flat": {
-   "wins": 115,
-   "losses": 71,
-   "n": 186,
-   "hit_rate": 61.8,
+   "wins": 116,
+   "losses": 73,
+   "n": 189,
+   "hit_rate": 61.4,
    "ci95": [
-    54.7,
-    68.5
+    54.3,
+    68.0
    ]
   },
   "against": {
-   "wins": 81,
+   "wins": 82,
    "losses": 64,
-   "n": 145,
-   "hit_rate": 55.9,
+   "n": 146,
+   "hit_rate": 56.2,
    "ci95": [
-    47.7,
-    63.7
+    48.1,
+    64.0
    ]
   }
  },
  "spread_move_ats": {
   "min_points": 1.5,
   "late_side": {
-   "wins": 39,
+   "wins": 40,
    "losses": 51,
-   "n": 90,
-   "hit_rate": 43.3,
+   "n": 91,
+   "hit_rate": 44.0,
    "ci95": [
-    33.6,
-    53.6
+    34.2,
+    54.2
    ]
   },
   "fade": {
    "wins": 51,
-   "losses": 39,
-   "n": 90,
-   "hit_rate": 56.7,
+   "losses": 40,
+   "n": 91,
+   "hit_rate": 56.0,
    "ci95": [
-    46.4,
-    66.4
+    45.8,
+    65.8
    ]
   },
   "forward": {
@@ -163,36 +163,28 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "late_side": {
-    "wins": 22,
+    "wins": 23,
     "losses": 19,
-    "n": 41,
-    "hit_rate": 53.7,
+    "n": 42,
+    "hit_rate": 54.8,
     "ci95": [
-     38.7,
-     67.9
+     39.9,
+     68.8
     ]
    },
    "fade": {
     "wins": 19,
-    "losses": 22,
-    "n": 41,
-    "hit_rate": 46.3,
+    "losses": 23,
+    "n": 42,
+    "hit_rate": 45.2,
     "ci95": [
-     32.1,
-     61.3
+     31.2,
+     60.1
     ]
    },
    "met": false
   },
   "rows": [
-   {
-    "date": "2026-10-28",
-    "game": "Los Angeles Lakers @ LA Clippers",
-    "from": -5.5,
-    "to": 1.5,
-    "late_side": "home",
-    "late_side_covered": false
-   },
    {
     "date": "2026-10-30",
     "game": "Charlotte Hornets @ Washington Wizards",
@@ -824,19 +816,27 @@
     "to": -1.5,
     "late_side": "away",
     "late_side_covered": true
+   },
+   {
+    "date": "2026-12-26",
+    "game": "Portland Trail Blazers @ Washington Wizards",
+    "from": -8.5,
+    "to": -5.5,
+    "late_side": "home",
+    "late_side_covered": true
    }
   ]
  },
  "total_move_ou": {
   "min_points": 3.0,
   "move_side": {
-   "wins": 39,
+   "wins": 40,
    "losses": 30,
-   "n": 69,
-   "hit_rate": 56.5,
+   "n": 70,
+   "hit_rate": 57.1,
    "ci95": [
-    44.8,
-    67.6
+    45.5,
+    68.1
    ]
   },
   "forward": {
@@ -844,13 +844,13 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "move_side": {
-    "wins": 5,
+    "wins": 6,
     "losses": 9,
-    "n": 14,
-    "hit_rate": 35.7,
+    "n": 15,
+    "hit_rate": 40.0,
     "ci95": [
-     16.3,
-     61.2
+     19.8,
+     64.3
     ]
    },
    "met": false
@@ -1407,6 +1407,14 @@
     "to": 219.5,
     "move_side": "UNDER",
     "move_side_hit": false
+   },
+   {
+    "date": "2026-12-26",
+    "game": "Charlotte Hornets @ Atlanta Hawks",
+    "from": 211.5,
+    "to": 215.5,
+    "move_side": "OVER",
+    "move_side_hit": true
    }
   ]
  },
@@ -1458,42 +1466,42 @@
   "big_swing_points": 3.0,
   "big_swings": 26
  },
- "pending_games": 8,
+ "pending_games": 9,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 458,
-   "graded_games": 442,
+   "frozen_games": 466,
+   "graded_games": 446,
    "settled_without_prediction": 16,
-   "game_dates": 63,
+   "game_dates": 64,
    "ml": {
-    "wins": 277,
-    "losses": 165,
-    "n": 442,
-    "hit_rate": 62.7,
+    "wins": 279,
+    "losses": 167,
+    "n": 446,
+    "hit_rate": 62.6,
     "ci95": [
-     58.1,
-     67.1
+     58.0,
+     66.9
     ]
    },
    "ou": {
-    "wins": 207,
-    "losses": 235,
-    "n": 442,
-    "hit_rate": 46.8,
+    "wins": 210,
+    "losses": 236,
+    "n": 446,
+    "hit_rate": 47.1,
     "ci95": [
-     42.2,
-     51.5
+     42.5,
+     51.7
     ]
    },
    "ats_model": {
-    "wins": 216,
-    "losses": 226,
-    "n": 442,
+    "wins": 218,
+    "losses": 228,
+    "n": 446,
     "hit_rate": 48.9,
     "ci95": [
-     44.2,
+     44.3,
      53.5
     ]
    },
@@ -1539,9 +1547,9 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 290,
-     "losses": 147,
-     "n": 437,
+     "wins": 292,
+     "losses": 148,
+     "n": 440,
      "hit_rate": 66.4,
      "ci95": [
       61.8,
@@ -1558,11 +1566,11 @@
       50.7
      ]
     },
-    "n_prob": 442,
-    "logloss_model": 0.67,
-    "logloss_market": 0.6083,
+    "n_prob": 445,
+    "logloss_model": 0.6701,
+    "logloss_market": 0.6091,
     "brier_model": 0.232,
-    "brier_market": 0.2111
+    "brier_market": 0.2115
    },
    "ml_by_line_move": {
     "min_points": 1.0,
@@ -1577,46 +1585,46 @@
      ]
     },
     "flat": {
-     "wins": 115,
-     "losses": 71,
-     "n": 186,
-     "hit_rate": 61.8,
+     "wins": 116,
+     "losses": 73,
+     "n": 189,
+     "hit_rate": 61.4,
      "ci95": [
-      54.7,
-      68.5
+      54.3,
+      68.0
      ]
     },
     "against": {
-     "wins": 81,
+     "wins": 82,
      "losses": 64,
-     "n": 145,
-     "hit_rate": 55.9,
+     "n": 146,
+     "hit_rate": 56.2,
      "ci95": [
-      47.7,
-      63.7
+      48.1,
+      64.0
      ]
     }
    },
    "spread_move_ats": {
     "min_points": 1.5,
     "late_side": {
-     "wins": 39,
+     "wins": 40,
      "losses": 51,
-     "n": 90,
-     "hit_rate": 43.3,
+     "n": 91,
+     "hit_rate": 44.0,
      "ci95": [
-      33.6,
-      53.6
+      34.2,
+      54.2
      ]
     },
     "fade": {
      "wins": 51,
-     "losses": 39,
-     "n": 90,
-     "hit_rate": 56.7,
+     "losses": 40,
+     "n": 91,
+     "hit_rate": 56.0,
      "ci95": [
-      46.4,
-      66.4
+      45.8,
+      65.8
      ]
     },
     "forward": {
@@ -1624,36 +1632,28 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "late_side": {
-      "wins": 22,
+      "wins": 23,
       "losses": 19,
-      "n": 41,
-      "hit_rate": 53.7,
+      "n": 42,
+      "hit_rate": 54.8,
       "ci95": [
-       38.7,
-       67.9
+       39.9,
+       68.8
       ]
      },
      "fade": {
       "wins": 19,
-      "losses": 22,
-      "n": 41,
-      "hit_rate": 46.3,
+      "losses": 23,
+      "n": 42,
+      "hit_rate": 45.2,
       "ci95": [
-       32.1,
-       61.3
+       31.2,
+       60.1
       ]
      },
      "met": false
     },
     "rows": [
-     {
-      "date": "2026-10-28",
-      "game": "Los Angeles Lakers @ LA Clippers",
-      "from": -5.5,
-      "to": 1.5,
-      "late_side": "home",
-      "late_side_covered": false
-     },
      {
       "date": "2026-10-30",
       "game": "Charlotte Hornets @ Washington Wizards",
@@ -2285,19 +2285,27 @@
       "to": -1.5,
       "late_side": "away",
       "late_side_covered": true
+     },
+     {
+      "date": "2026-12-26",
+      "game": "Portland Trail Blazers @ Washington Wizards",
+      "from": -8.5,
+      "to": -5.5,
+      "late_side": "home",
+      "late_side_covered": true
      }
     ]
    },
    "total_move_ou": {
     "min_points": 3.0,
     "move_side": {
-     "wins": 39,
+     "wins": 40,
      "losses": 30,
-     "n": 69,
-     "hit_rate": 56.5,
+     "n": 70,
+     "hit_rate": 57.1,
      "ci95": [
-      44.8,
-      67.6
+      45.5,
+      68.1
      ]
     },
     "forward": {
@@ -2305,13 +2313,13 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "move_side": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
-      "n": 14,
-      "hit_rate": 35.7,
+      "n": 15,
+      "hit_rate": 40.0,
       "ci95": [
-       16.3,
-       61.2
+       19.8,
+       64.3
       ]
      },
      "met": false
@@ -2868,6 +2876,14 @@
       "to": 219.5,
       "move_side": "UNDER",
       "move_side_hit": false
+     },
+     {
+      "date": "2026-12-26",
+      "game": "Charlotte Hornets @ Atlanta Hawks",
+      "from": 211.5,
+      "to": 215.5,
+      "move_side": "OVER",
+      "move_side_hit": true
      }
     ]
    },
@@ -2942,8 +2958,8 @@
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 442,
-   "ci_lower": 42.2,
+   "n": 446,
+   "ci_lower": 42.5,
    "met": false
   }
  },
@@ -2963,5 +2979,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-26T20:23:02"
+ "generated_at": "2026-12-27T14:52:10"
 }

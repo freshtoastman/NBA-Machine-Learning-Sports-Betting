@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "is_today": false,
- "exported_at": "2026-12-26T20:22:58+08:00",
+ "exported_at": "2026-12-27T14:52:07+08:00",
  "summary": {
   "games": 5,
   "model_games": 5,
@@ -3138,9 +3138,6 @@
    "ou_first": 235.5,
    "ou_last": 236.5,
    "ou_move": 1.0,
-   "tipoff_utc": "2026-12-26T03:30:00Z",
-   "tipoff_et": "22:30 ET",
-   "tipoff_taipei": "12/26 11:30 台北",
    "pregame": {
     "frozen_at": "2026-12-26T10:25:08+08:00",
     "revisions": 6,
