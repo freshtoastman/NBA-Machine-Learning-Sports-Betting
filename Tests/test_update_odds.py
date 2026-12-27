@@ -45,6 +45,9 @@ def _line(home, away, spread, ou=220.5, mlh=-150, mla=130):
 class UpdateOddsPostTipTest(unittest.TestCase):
     def setUp(self):
         self._orig = update_odds.lines_for_games
+        # started_games also reads the exported day file; keep these tests off real data.
+        self._locked = update_odds.locked_games
+        update_odds.locked_games = lambda d, data_dir=None: set()
         update_odds.lines_for_games = lambda games, d, book: [
             _line("Orlando Magic", "Boston Celtics", -7.5),
             _line("Utah Jazz", "Portland Trail Blazers", -6.5),
@@ -53,6 +56,7 @@ class UpdateOddsPostTipTest(unittest.TestCase):
 
     def tearDown(self):
         update_odds.lines_for_games = self._orig
+        update_odds.locked_games = self._locked
 
     def test_started_game_is_not_refreshed_or_logged(self):
         con = _db()
@@ -85,6 +89,21 @@ class UpdateOddsPostTipTest(unittest.TestCase):
         finally:
             cdn.games_for_date = orig
         self.assertEqual(s, {("Orlando Magic", "Boston Celtics")})
+
+    def test_started_games_falls_back_to_locked_games(self):
+        # 2026-12-27 06:06: schedule timed out, two tipped games got an in-game line.
+        import src.Utils.nba_cdn as cdn
+        orig = cdn.games_for_date
+
+        def boom(d, season_only=True):
+            raise OSError("offline")
+        cdn.games_for_date = boom
+        update_odds.locked_games = lambda d, data_dir=None: {("Washington Wizards", "Portland Trail Blazers")}
+        try:
+            self.assertEqual(update_odds.started_games(D, "2026-11-01T22:01:28+00:00"),
+                             {("Washington Wizards", "Portland Trail Blazers")})
+        finally:
+            cdn.games_for_date = orig
 
     def test_started_games_empty_when_schedule_unreachable(self):
         import src.Utils.nba_cdn as cdn

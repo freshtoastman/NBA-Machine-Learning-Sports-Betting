@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "is_today": false,
- "exported_at": "2026-12-27T20:07:39+08:00",
+ "exported_at": "2026-12-27T22:01:30+08:00",
  "summary": {
   "games": 8,
   "model_games": 8,
@@ -503,8 +503,8 @@
    "value_edge": null,
    "value_ev": null,
    "value_prob": null,
-   "fair_home": 27.9,
-   "fair_away": 72.1,
+   "fair_home": null,
+   "fair_away": null,
    "ml_shadow_value": false,
    "ml_shadow_golden": false,
    "ml_value_reference_only": true,
@@ -550,23 +550,15 @@
      "ml_home": null,
      "ml_away": null,
      "source": "espn_draftkings"
-    },
-    {
-     "fetched_at": "2026-12-26T22:06:20+00:00",
-     "spread": -8.5,
-     "ou": 221.5,
-     "ml_home": 245,
-     "ml_away": -300,
-     "source": "sbr_fanduel"
     }
    ],
    "spread_first": -5.5,
    "spread_last": -5.5,
    "spread_move": 0.0,
    "spread_first_fetched_at": "2026-12-26T07:28:05+00:00",
-   "spread_last_fetched_at": "2026-12-26T22:06:20+00:00",
-   "line_source": "sbr_fanduel",
-   "line_source_label": "FanDuel",
+   "spread_last_fetched_at": "2026-12-26T08:30:54+00:00",
+   "line_source": "espn_draftkings",
+   "line_source_label": "DraftKings (ESPN)",
    "ou_first": 223.5,
    "ou_last": 223.5,
    "ou_move": 0.0,
@@ -629,20 +621,14 @@
     "locked_at": "2026-12-27T04:31:56+08:00"
    },
    "closing": {
-    "spread": -8.5,
-    "ou_value": 221.5,
+    "spread": -5.5,
+    "ou_value": 223.5,
     "ats_winner": "home",
-    "ats_cover_margin": 18.5,
-    "home_team_odds": 245,
-    "away_team_odds": -300
+    "ats_cover_margin": 15.5,
+    "home_team_odds": null,
+    "away_team_odds": null
    },
    "pregame_missing": false,
-   "spread_source_change": {
-    "points": null
-   },
-   "ou_source_change": {
-    "points": null
-   },
    "strategy_signals": [
     {
      "key": "home_weak_big_spread",
@@ -1155,8 +1141,8 @@
    "value_edge": null,
    "value_ev": null,
    "value_prob": null,
-   "fair_home": 65.6,
-   "fair_away": 34.4,
+   "fair_home": 64.6,
+   "fair_away": 35.4,
    "ml_shadow_value": false,
    "ml_shadow_golden": false,
    "ml_value_reference_only": true,
@@ -1202,23 +1188,15 @@
      "ml_home": -205,
      "ml_away": 171,
      "source": "espn_draftkings"
-    },
-    {
-     "fetched_at": "2026-12-26T22:06:20+00:00",
-     "spread": 5.5,
-     "ou": 211.5,
-     "ml_home": -215,
-     "ml_away": 180,
-     "source": "sbr_fanduel"
     }
    ],
    "spread_first": 5.5,
    "spread_last": 5.5,
    "spread_move": 0.0,
    "spread_first_fetched_at": "2026-12-26T07:28:05+00:00",
-   "spread_last_fetched_at": "2026-12-26T22:06:20+00:00",
-   "line_source": "sbr_fanduel",
-   "line_source_label": "FanDuel",
+   "spread_last_fetched_at": "2026-12-26T17:39:14+00:00",
+   "line_source": "espn_draftkings",
+   "line_source_label": "DraftKings (ESPN)",
    "ou_first": 215.5,
    "ou_last": 215.5,
    "ou_move": 0.0,
@@ -1288,16 +1266,10 @@
     "ou_value": 211.5,
     "ats_winner": "away",
     "ats_cover_margin": -9.5,
-    "home_team_odds": -215,
-    "away_team_odds": 180
+    "home_team_odds": -205,
+    "away_team_odds": 171
    },
    "pregame_missing": false,
-   "spread_source_change": {
-    "points": null
-   },
-   "ou_source_change": {
-    "points": null
-   },
    "strategy_signals": [
     {
      "key": "mid_spread_dog",

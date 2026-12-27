@@ -113,16 +113,32 @@ def _book(source) -> str | None:
     return source[:-5] if source.endswith("_open") else source
 
 
+def _frozen_line_history(g: dict, key: str) -> tuple[list, str | None]:
+    """odds_history rows usable as the frozen line's own opener, and the frozen
+    line's book. The book and the cut-off come from the pregame block, not the
+    top-level export: a fetch after tip-off (2026-12-26 POR @ WAS, schedule
+    unreachable so the tipped-already guard was empty) appends an in-game row from
+    another book and flips the top-level `line_source`, which made that row the
+    "opener" and a 3-point move out of a line that never moved."""
+    pre = g.get("pregame") or {}
+    rows = [r for r in (g.get("odds_history") or []) if isinstance(r, dict) and r.get(key) is not None]
+    cutoff = pre.get("spread_last_fetched_at")
+    if cutoff:
+        kept = [r for r in rows if not r.get("fetched_at") or str(r["fetched_at"]) <= str(cutoff)]
+        rows = kept or rows
+    book = _book(pre.get("line_source") or g.get("line_source") or (rows[-1].get("source") if rows else None))
+    return rows, book
+
+
 def same_book_spread_move(g: dict) -> float | None:
     """Frozen spread minus the first odds_history spread from the same book
     (home-positive: > 0 = the line moved toward the home side). None when the
     game has no frozen spread or no row from the book the frozen line came from,
     so a fallback-book opener never counts as a move."""
     frozen = g.get("spread")
-    rows = [r for r in (g.get("odds_history") or []) if isinstance(r, dict) and r.get("spread") is not None]
+    rows, book = _frozen_line_history(g, "spread")
     if frozen is None or not rows:
         return None
-    book = _book(g.get("line_source") or rows[-1].get("source"))
     for r in rows:
         if _book(r.get("source")) == book:
             try:
@@ -153,10 +169,9 @@ def same_book_total_move(g: dict) -> float | None:
     """Frozen total minus the first odds_history total from the same book (> 0 = the
     total rose). None without a frozen total or a row from the frozen line's book."""
     frozen = g.get("ou_value")
-    rows = [r for r in (g.get("odds_history") or []) if isinstance(r, dict) and r.get("ou") is not None]
+    rows, book = _frozen_line_history(g, "ou")
     if frozen is None or not rows:
         return None
-    book = _book(g.get("line_source") or rows[-1].get("source"))
     for r in rows:
         if _book(r.get("source")) == book:
             try:

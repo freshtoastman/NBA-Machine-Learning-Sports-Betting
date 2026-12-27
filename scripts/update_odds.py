@@ -7,6 +7,7 @@ The daily pipeline inserts a game's line the first time it sees the date and
 never touches it again, so without this step the spread frozen pre-tip
 (src/Utils/PregameFreeze.py) would be the one captured a day or more earlier.
 """
+import json
 import sqlite3
 import subprocess
 import sys
@@ -93,18 +94,36 @@ def fetch_sbr_odds_for_date(target_date: date) -> list[dict]:
 
 def started_games(target_date: date, now_iso: str) -> set[tuple[str, str]]:
     """(home, away) pairs on `target_date` whose scheduled tip-off (cdn.nba.com
-    schedule) is at or before `now_iso`. Empty when the schedule is unreachable,
-    which keeps the old behaviour (refresh everything unplayed)."""
+    schedule) is at or before `now_iso`, plus every game the last export already
+    locked. The second source matters when the schedule is unreachable: on
+    2026-12-27 06:06 it timed out, the set came back empty and two games that had
+    tipped (POR @ WAS, CHA @ ATL) got an in-game line written over their odds."""
+    started = locked_games(target_date)
     try:
         from src.Utils import nba_cdn
         from src.Utils.PregameFreeze import tipoff_passed
-        return {
+        started |= {
             (g["home"], g["away"])
             for g in nba_cdn.games_for_date(target_date)
             if tipoff_passed(g, now_iso)
         }
     except Exception:
+        pass
+    return started
+
+
+def locked_games(target_date: date, data_dir: Path | None = None) -> set[tuple[str, str]]:
+    """(home, away) pairs whose pregame block is locked in web/data/<date>.json."""
+    path = (data_dir or BASE_DIR / "web" / "data") / f"{target_date}.json"
+    try:
+        games = json.loads(path.read_text(encoding="utf-8")).get("games") or {}
+    except (OSError, ValueError, AttributeError):
         return set()
+    return {
+        (g.get("home_team"), g.get("away_team"))
+        for g in (games.values() if isinstance(games, dict) else [])
+        if isinstance(g, dict) and (g.get("pregame") or {}).get("locked")
+    }
 
 
 def get_unplayed_dates(con: sqlite3.Connection, season_key: str, from_date: date) -> list[date]:

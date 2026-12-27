@@ -91,6 +91,32 @@ class SpreadMoveAtsTally(unittest.TestCase):
         self.assertIsNone(same_book_spread_move(self._game(None, [(6.5, "sbr_fanduel_open")], "home")))
         self.assertIsNone(same_book_spread_move(self._game(4.5, [], "home")))
 
+    def test_post_tip_row_from_another_book_is_not_the_opener(self):
+        # 2026-12-26 POR @ WAS: frozen -5.5 never moved; a fetch after tip-off added an
+        # in-game -8.5 from another book and flipped the top-level line_source.
+        from src.Utils.FrozenRecord import same_book_spread_move, same_book_total_move
+        g = {"spread": -5.5, "ou_value": 223.5, "line_source": "sbr_fanduel",
+             "odds_history": [
+                 {"fetched_at": "2026-12-26T07:28:05+00:00", "spread": -5.5, "ou": 223.5, "source": "espn_draftkings_open"},
+                 {"fetched_at": "2026-12-26T08:30:54+00:00", "spread": -5.5, "ou": 223.5, "source": "espn_draftkings"},
+                 {"fetched_at": "2026-12-26T22:06:20+00:00", "spread": -8.5, "ou": 221.5, "source": "sbr_fanduel"}],
+             "pregame": {"locked": True, "line_source": "espn_draftkings",
+                         "spread_last_fetched_at": "2026-12-26T08:30:54+00:00"}}
+        self.assertEqual(same_book_spread_move(g), 0.0)
+        self.assertEqual(same_book_total_move(g), 0.0)
+
+    def test_locked_games_count_as_started_without_a_schedule(self):
+        import json, tempfile
+        from datetime import date
+        from pathlib import Path
+        from scripts.update_odds import locked_games
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "2026-12-26.json").write_text(json.dumps({"games": {
+                "a": {"home_team": "H1", "away_team": "A1", "pregame": {"locked": True}},
+                "b": {"home_team": "H2", "away_team": "A2", "pregame": {"locked": False}}}}))
+            self.assertEqual(locked_games(date(2026, 12, 26), Path(tmp)), {("H1", "A1")})
+            self.assertEqual(locked_games(date(2026, 12, 27), Path(tmp)), set())
+
     def test_tally_counts_late_side_fade_and_forward_sample(self):
         from src.Utils import FrozenRecord
         b = FrozenRecord._Bucket()

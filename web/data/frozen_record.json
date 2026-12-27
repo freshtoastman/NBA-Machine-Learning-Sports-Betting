@@ -139,23 +139,23 @@
  "spread_move_ats": {
   "min_points": 1.5,
   "late_side": {
-   "wins": 40,
+   "wins": 39,
    "losses": 51,
-   "n": 91,
-   "hit_rate": 44.0,
+   "n": 90,
+   "hit_rate": 43.3,
    "ci95": [
-    34.2,
-    54.2
+    33.6,
+    53.6
    ]
   },
   "fade": {
    "wins": 51,
-   "losses": 40,
-   "n": 91,
-   "hit_rate": 56.0,
+   "losses": 39,
+   "n": 90,
+   "hit_rate": 56.7,
    "ci95": [
-    45.8,
-    65.8
+    46.4,
+    66.4
    ]
   },
   "forward": {
@@ -163,28 +163,36 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "late_side": {
-    "wins": 23,
+    "wins": 22,
     "losses": 19,
-    "n": 42,
-    "hit_rate": 54.8,
+    "n": 41,
+    "hit_rate": 53.7,
     "ci95": [
-     39.9,
-     68.8
+     38.7,
+     67.9
     ]
    },
    "fade": {
     "wins": 19,
-    "losses": 23,
-    "n": 42,
-    "hit_rate": 45.2,
+    "losses": 22,
+    "n": 41,
+    "hit_rate": 46.3,
     "ci95": [
-     31.2,
-     60.1
+     32.1,
+     61.3
     ]
    },
    "met": false
   },
   "rows": [
+   {
+    "date": "2026-10-28",
+    "game": "Los Angeles Lakers @ LA Clippers",
+    "from": -5.5,
+    "to": 1.5,
+    "late_side": "home",
+    "late_side_covered": false
+   },
    {
     "date": "2026-10-30",
     "game": "Charlotte Hornets @ Washington Wizards",
@@ -816,27 +824,19 @@
     "to": -1.5,
     "late_side": "away",
     "late_side_covered": true
-   },
-   {
-    "date": "2026-12-26",
-    "game": "Portland Trail Blazers @ Washington Wizards",
-    "from": -8.5,
-    "to": -5.5,
-    "late_side": "home",
-    "late_side_covered": true
    }
   ]
  },
  "total_move_ou": {
   "min_points": 3.0,
   "move_side": {
-   "wins": 40,
+   "wins": 39,
    "losses": 30,
-   "n": 70,
-   "hit_rate": 57.1,
+   "n": 69,
+   "hit_rate": 56.5,
    "ci95": [
-    45.5,
-    68.1
+    44.8,
+    67.6
    ]
   },
   "forward": {
@@ -844,13 +844,13 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "move_side": {
-    "wins": 6,
+    "wins": 5,
     "losses": 9,
-    "n": 15,
-    "hit_rate": 40.0,
+    "n": 14,
+    "hit_rate": 35.7,
     "ci95": [
-     19.8,
-     64.3
+     16.3,
+     61.2
     ]
    },
    "met": false
@@ -1407,14 +1407,6 @@
     "to": 219.5,
     "move_side": "UNDER",
     "move_side_hit": false
-   },
-   {
-    "date": "2026-12-26",
-    "game": "Charlotte Hornets @ Atlanta Hawks",
-    "from": 211.5,
-    "to": 215.5,
-    "move_side": "OVER",
-    "move_side_hit": true
    }
   ]
  },
@@ -1608,23 +1600,23 @@
    "spread_move_ats": {
     "min_points": 1.5,
     "late_side": {
-     "wins": 40,
+     "wins": 39,
      "losses": 51,
-     "n": 91,
-     "hit_rate": 44.0,
+     "n": 90,
+     "hit_rate": 43.3,
      "ci95": [
-      34.2,
-      54.2
+      33.6,
+      53.6
      ]
     },
     "fade": {
      "wins": 51,
-     "losses": 40,
-     "n": 91,
-     "hit_rate": 56.0,
+     "losses": 39,
+     "n": 90,
+     "hit_rate": 56.7,
      "ci95": [
-      45.8,
-      65.8
+      46.4,
+      66.4
      ]
     },
     "forward": {
@@ -1632,28 +1624,36 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "late_side": {
-      "wins": 23,
+      "wins": 22,
       "losses": 19,
-      "n": 42,
-      "hit_rate": 54.8,
+      "n": 41,
+      "hit_rate": 53.7,
       "ci95": [
-       39.9,
-       68.8
+       38.7,
+       67.9
       ]
      },
      "fade": {
       "wins": 19,
-      "losses": 23,
-      "n": 42,
-      "hit_rate": 45.2,
+      "losses": 22,
+      "n": 41,
+      "hit_rate": 46.3,
       "ci95": [
-       31.2,
-       60.1
+       32.1,
+       61.3
       ]
      },
      "met": false
     },
     "rows": [
+     {
+      "date": "2026-10-28",
+      "game": "Los Angeles Lakers @ LA Clippers",
+      "from": -5.5,
+      "to": 1.5,
+      "late_side": "home",
+      "late_side_covered": false
+     },
      {
       "date": "2026-10-30",
       "game": "Charlotte Hornets @ Washington Wizards",
@@ -2285,27 +2285,19 @@
       "to": -1.5,
       "late_side": "away",
       "late_side_covered": true
-     },
-     {
-      "date": "2026-12-26",
-      "game": "Portland Trail Blazers @ Washington Wizards",
-      "from": -8.5,
-      "to": -5.5,
-      "late_side": "home",
-      "late_side_covered": true
      }
     ]
    },
    "total_move_ou": {
     "min_points": 3.0,
     "move_side": {
-     "wins": 40,
+     "wins": 39,
      "losses": 30,
-     "n": 70,
-     "hit_rate": 57.1,
+     "n": 69,
+     "hit_rate": 56.5,
      "ci95": [
-      45.5,
-      68.1
+      44.8,
+      67.6
      ]
     },
     "forward": {
@@ -2313,13 +2305,13 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "move_side": {
-      "wins": 6,
+      "wins": 5,
       "losses": 9,
-      "n": 15,
-      "hit_rate": 40.0,
+      "n": 14,
+      "hit_rate": 35.7,
       "ci95": [
-       19.8,
-       64.3
+       16.3,
+       61.2
       ]
      },
      "met": false
@@ -2876,14 +2868,6 @@
       "to": 219.5,
       "move_side": "UNDER",
       "move_side_hit": false
-     },
-     {
-      "date": "2026-12-26",
-      "game": "Charlotte Hornets @ Atlanta Hawks",
-      "from": 211.5,
-      "to": 215.5,
-      "move_side": "OVER",
-      "move_side_hit": true
      }
     ]
    },
@@ -2979,5 +2963,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-27T20:12:40"
+ "generated_at": "2026-12-27T22:01:32"
 }
