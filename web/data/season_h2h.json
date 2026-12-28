@@ -741,6 +741,16 @@
     "home_score": 116,
     "away_score": 113,
     "ats_result": "home"
+   },
+   {
+    "date": "2026-12-28",
+    "home": "Phoenix Suns",
+    "away": "Golden State Warriors",
+    "spread": 9.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Minnesota Timberwolves:Toronto Raptors": [
@@ -1359,9 +1369,9 @@
     "home": "Golden State Warriors",
     "away": "Minnesota Timberwolves",
     "spread": -1.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 1,
+    "home_score": 105,
+    "away_score": 104,
     "ats_result": "home"
    }
   ],
@@ -2279,10 +2289,10 @@
     "home": "Denver Nuggets",
     "away": "Indiana Pacers",
     "spread": 10.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 23,
+    "home_score": 125,
+    "away_score": 102,
+    "ats_result": "home"
    }
   ],
   "Atlanta Hawks:Brooklyn Nets": [
@@ -4245,10 +4255,10 @@
     "home": "Los Angeles Lakers",
     "away": "Memphis Grizzlies",
     "spread": 2.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 12,
+    "home_score": 110,
+    "away_score": 98,
+    "ats_result": "home"
    }
   ],
   "Boston Celtics:San Antonio Spurs": [
@@ -5379,10 +5389,46 @@
     "home": "LA Clippers",
     "away": "Philadelphia 76ers",
     "spread": -8.5,
+    "win_margin": -2,
+    "home_score": 117,
+    "away_score": 119,
+    "ats_result": "home"
+   }
+  ],
+  "New Orleans Pelicans:Toronto Raptors": [
+   {
+    "date": "2026-12-28",
+    "home": "Toronto Raptors",
+    "away": "New Orleans Pelicans",
+    "spread": 4.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
-    "ats_result": "home"
+    "ats_result": "away"
+   }
+  ],
+  "Boston Celtics:Cleveland Cavaliers": [
+   {
+    "date": "2026-12-28",
+    "home": "Boston Celtics",
+    "away": "Cleveland Cavaliers",
+    "spread": 10.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Denver Nuggets:Minnesota Timberwolves": [
+   {
+    "date": "2026-12-28",
+    "home": "Denver Nuggets",
+    "away": "Minnesota Timberwolves",
+    "spread": 4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ]
  }

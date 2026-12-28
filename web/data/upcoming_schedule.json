@@ -1,58 +1,7 @@
 {
- "generated_at": "2026-12-28T12:07:00+08:00",
+ "generated_at": "2026-12-28T15:02:06+08:00",
  "from": "2026-12-28",
  "days": [
-  {
-   "date": "2026-12-28",
-   "label": "12/28",
-   "weekday": "一",
-   "games": [
-    {
-     "home_team": "Toronto Raptors",
-     "away_team": "New Orleans Pelicans",
-     "home_team_zh": "多倫多暴龍",
-     "away_team_zh": "紐奧良鵜鶘",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612761/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-29T00:30:00Z",
-     "tipoff_et": "19:30 ET",
-     "tipoff_taipei": "12/29 08:30 台北"
-    },
-    {
-     "home_team": "Boston Celtics",
-     "away_team": "Cleveland Cavaliers",
-     "home_team_zh": "波士頓塞爾提克",
-     "away_team_zh": "克里夫蘭騎士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-29T01:00:00Z",
-     "tipoff_et": "20:00 ET",
-     "tipoff_taipei": "12/29 09:00 台北"
-    },
-    {
-     "home_team": "Phoenix Suns",
-     "away_team": "Golden State Warriors",
-     "home_team_zh": "鳳凰城太陽",
-     "away_team_zh": "金州勇士",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612756/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-29T02:00:00Z",
-     "tipoff_et": "21:00 ET",
-     "tipoff_taipei": "12/29 10:00 台北"
-    },
-    {
-     "home_team": "Denver Nuggets",
-     "away_team": "Minnesota Timberwolves",
-     "home_team_zh": "丹佛金塊",
-     "away_team_zh": "明尼蘇達灰狼",
-     "home_logo": "https://cdn.nba.com/logos/nba/1610612743/primary/L/logo.svg",
-     "away_logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
-     "tipoff_utc": "2026-12-29T03:30:00Z",
-     "tipoff_et": "22:30 ET",
-     "tipoff_taipei": "12/29 11:30 台北"
-    }
-   ]
-  },
   {
    "date": "2026-12-29",
    "label": "12/29",
