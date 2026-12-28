@@ -573,9 +573,9 @@
     "home": "Miami Heat",
     "away": "Charlotte Hornets",
     "spread": 9.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": -6,
+    "home_score": 123,
+    "away_score": 129,
     "ats_result": "away"
    }
   ],
@@ -1175,10 +1175,10 @@
     "home": "Cleveland Cavaliers",
     "away": "Washington Wizards",
     "spread": 11.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 19,
+    "home_score": 123,
+    "away_score": 104,
+    "ats_result": "home"
    }
   ],
   "Atlanta Hawks:Miami Heat": [
@@ -1679,9 +1679,9 @@
     "home": "Houston Rockets",
     "away": "Oklahoma City Thunder",
     "spread": 16.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": -17,
+    "home_score": 102,
+    "away_score": 119,
     "ats_result": "away"
    }
   ],
@@ -1811,9 +1811,9 @@
     "home": "New York Knicks",
     "away": "Brooklyn Nets",
     "spread": 11.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": 9,
+    "home_score": 115,
+    "away_score": 106,
     "ats_result": "away"
    }
   ],
@@ -2985,10 +2985,10 @@
     "home": "Orlando Magic",
     "away": "Milwaukee Bucks",
     "spread": 8.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 21,
+    "home_score": 113,
+    "away_score": 92,
+    "ats_result": "home"
    }
   ],
   "Atlanta Hawks:Chicago Bulls": [
@@ -5343,10 +5343,10 @@
     "home": "Sacramento Kings",
     "away": "Utah Jazz",
     "spread": -2.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -5,
+    "home_score": 117,
+    "away_score": 122,
+    "ats_result": "away"
    }
   ],
   "Atlanta Hawks:San Antonio Spurs": [
@@ -5355,10 +5355,10 @@
     "home": "San Antonio Spurs",
     "away": "Atlanta Hawks",
     "spread": 5.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 36,
+    "home_score": 132,
+    "away_score": 96,
+    "ats_result": "home"
    }
   ],
   "Detroit Pistons:Portland Trail Blazers": [
@@ -5367,10 +5367,10 @@
     "home": "Detroit Pistons",
     "away": "Portland Trail Blazers",
     "spread": 3.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 7,
+    "home_score": 104,
+    "away_score": 97,
+    "ats_result": "home"
    }
   ],
   "LA Clippers:Philadelphia 76ers": [
