@@ -58,7 +58,8 @@ def dataset_test(seasons, cfg, dataset_db, table="dataset_2012-26"):
     from src.Utils.Dictionaries import team_index_current
 
     print(f"== 0. Dataset test ({Path(dataset_db).name}): rows whose GP counts their own game ==")
-    cup_finals = {"2023-12-09", "2024-12-17", "2025-12-16"}
+    # Keep in step with NBA_CUP_FINAL_DATES in Create_Games.py: the final is not in GP.
+    cup_finals = {"2023-12-09", "2024-12-17", "2025-12-16", "2026-12-11"}
     tc = sqlite3.connect(REPO / "Data" / "TeamData.sqlite")
     with sqlite3.connect(dataset_db) as con:
         rows = pd.read_sql_query(f'select Date, GP, "GP.1" from "{table}"', con)

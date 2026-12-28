@@ -55,7 +55,7 @@
     "wins": 68,
     "losses": 55,
     "pushes": 0,
-    "pending": 1,
+    "pending": 2,
     "n": 123,
     "hit_rate": 55.3
    }
@@ -78,7 +78,7 @@
   }
  ],
  "season": "2026-27",
- "generated_at": "2026-12-28T15:02:13",
+ "generated_at": "2026-12-28T22:46:21",
  "as_of": "2026-12-28",
  "note_zh": "條件用該場開賽前的球隊輪廓（嚴格早於比賽日）計算；盤口為資料庫最後一次刷新的讓分，正值＝主隊讓分。「19 季驗證」是 2007-08 → 2025-26 全部例行賽的合併勝率，本季戰績每次匯出重算，僅供參考、不列為推薦。",
  "strategies": [
@@ -99,7 +99,7 @@
     "wins": 158,
     "losses": 129,
     "pushes": 0,
-    "pending": 1,
+    "pending": 2,
     "n": 287,
     "hit_rate": 55.1
    },
@@ -116,6 +116,33 @@
     "hit_rate": 43.8
    },
    "games": [
+    {
+     "date": "2026-12-28",
+     "home": "Denver Nuggets",
+     "away": "Minnesota Timberwolves",
+     "home_zh": "丹佛金塊",
+     "away_zh": "明尼蘇達灰狼",
+     "spread": 5.5,
+     "home_line": "−5.5",
+     "away_line": "+5.5",
+     "pick_side": "away",
+     "pick_team": "Minnesota Timberwolves",
+     "pick_team_zh": "明尼蘇達灰狼",
+     "pick_line": "+5.5",
+     "result": "pending",
+     "cover_margin": null,
+     "home_score": null,
+     "away_score": null,
+     "h_wr_1m": 53.8,
+     "a_wr_1m": 53.8,
+     "h_ats_3m": 46.7,
+     "a_ats_3m": 54.5,
+     "h_season_wr": 60.0,
+     "conflict": false,
+     "margin": 6.6,
+     "tier": 1,
+     "reason_zh": "中讓分（5–10）→客 6.6"
+    },
     {
      "date": "2026-12-28",
      "home": "Phoenix Suns",
@@ -18868,12 +18895,35 @@
     "wins": 97,
     "losses": 72,
     "pushes": 0,
-    "pending": 1,
+    "pending": 2,
     "n": 169,
     "hit_rate": 57.4
    },
    "weight_now": 6.6,
    "games": [
+    {
+     "date": "2026-12-28",
+     "home": "Denver Nuggets",
+     "away": "Minnesota Timberwolves",
+     "home_zh": "丹佛金塊",
+     "away_zh": "明尼蘇達灰狼",
+     "spread": 5.5,
+     "home_line": "−5.5",
+     "away_line": "+5.5",
+     "pick_side": "away",
+     "pick_team": "Minnesota Timberwolves",
+     "pick_team_zh": "明尼蘇達灰狼",
+     "pick_line": "+5.5",
+     "result": "pending",
+     "cover_margin": null,
+     "home_score": null,
+     "away_score": null,
+     "h_wr_1m": 53.8,
+     "a_wr_1m": 53.8,
+     "h_ats_3m": 46.7,
+     "a_ats_3m": 54.5,
+     "h_season_wr": 60.0
+    },
     {
      "date": "2026-12-28",
      "home": "Phoenix Suns",
@@ -34816,6 +34866,38 @@
    "team_zh": "金州勇士",
    "line": "+9.5",
    "text": "買 金州勇士 +9.5（票重 6.6 對 0）",
+   "result": "pending",
+   "tier_label_zh": "票重差 6–15",
+   "tier_record": "68–55",
+   "tier_hit_rate": 55.3,
+   "risk": "lose",
+   "risk_label": "⚠ 容易虧錢",
+   "tier_roi_low": 3.4,
+   "tier_roi_high": 5.0,
+   "season_tier_risk": "edge",
+   "validated_hit_rate": 49.5,
+   "validated_n": 6496
+  },
+  "2026-12-28|Denver Nuggets|Minnesota Timberwolves": {
+   "side": "away",
+   "conflict": false,
+   "score_home": 0.0,
+   "score_away": 6.6,
+   "margin": 6.6,
+   "tier": 1,
+   "votes": [
+    {
+     "key": "mid_spread_dog",
+     "name_zh": "中讓分（5–10）",
+     "side": "away",
+     "weight": 6.6,
+     "record": "97–72"
+    }
+   ],
+   "team": "Minnesota Timberwolves",
+   "team_zh": "明尼蘇達灰狼",
+   "line": "+5.5",
+   "text": "買 明尼蘇達灰狼 +5.5（票重 6.6 對 0）",
    "result": "pending",
    "tier_label_zh": "票重差 6–15",
    "tier_record": "68–55",
