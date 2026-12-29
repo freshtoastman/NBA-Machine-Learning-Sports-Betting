@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "is_today": false,
- "exported_at": "2026-12-29T22:18:58+08:00",
+ "exported_at": "2026-12-30T06:15:30+08:00",
  "summary": {
   "games": 12,
   "model_games": 12,
@@ -2492,11 +2492,11 @@
      },
      {
       "name": "John Butler",
-      "games": 144,
-      "home_cover_pct": 48.6,
+      "games": 145,
+      "home_cover_pct": 49.0,
       "significant": false,
       "direction": null,
-      "p_value": 0.8027
+      "p_value": 0.8682
      },
      {
       "name": "Tyler Ricks",
@@ -2507,7 +2507,7 @@
       "p_value": 0.3143
      }
     ],
-    "avg_home_cover_pct": 47.2,
+    "avg_home_cover_pct": 47.4,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -4469,14 +4469,14 @@
      },
      {
       "name": "Brandon Adair",
-      "games": 94,
-      "home_cover_pct": 52.1,
+      "games": 95,
+      "home_cover_pct": 51.6,
       "significant": false,
       "direction": null,
-      "p_value": 0.7572
+      "p_value": 0.8376
      }
     ],
-    "avg_home_cover_pct": 52.9,
+    "avg_home_cover_pct": 52.8,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
@@ -5790,14 +5790,14 @@
      },
      {
       "name": "John Conley",
-      "games": 91,
-      "home_cover_pct": 53.8,
+      "games": 92,
+      "home_cover_pct": 53.3,
       "significant": false,
       "direction": null,
-      "p_value": 0.5296
+      "p_value": 0.6024
      }
     ],
-    "avg_home_cover_pct": 49.3,
+    "avg_home_cover_pct": 49.1,
     "away_friendly": false,
     "home_friendly": false,
     "has_significant": false,
