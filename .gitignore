@@ -114,3 +114,4 @@ venv.bak/
 # Claude Code session state
 .claude/worktrees/
 .claude/scheduled_tasks.lock
+Data/player_games_2026-27.json
