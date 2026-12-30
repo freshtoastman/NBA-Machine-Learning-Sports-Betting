@@ -322,6 +322,30 @@ def load_date_data(iso_date: str) -> dict | None:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
+def attach_close_lines(iso_date: str, games: dict) -> None:
+    """Put the real closing line (closing_lines.json, src/Utils/ClosingLines.py) on each
+    finished game as ``close_line``. A game's own ``closing`` block is NOT the close: it
+    is the last stored line, i.e. the frozen one, or an in-game one after a late fetch."""
+    try:
+        closes = json.loads((DATA_DIR / "closing_lines.json").read_text(encoding="utf-8")).get("games") or {}
+    except (OSError, ValueError):
+        return
+    alias = {"Los Angeles Clippers": "LA Clippers"}
+    for g in games.values():
+        if g.get("actual_winner") not in ("home", "away"):
+            continue
+        away, home = (alias.get(g.get(k), g.get(k)) for k in ("away_team", "home_team"))
+        close = closes.get(f"{iso_date}|{away}|{home}")
+        if not close or close.get("spread") is None:
+            continue
+        line = {"spread": close["spread"], "ou": close.get("ou")}
+        if g.get("spread") is not None:
+            line["spread_shift"] = round(close["spread"] - float(g["spread"]), 1)   # > 0 = toward home
+        if close.get("ou") is not None and g.get("ou_value"):
+            line["ou_shift"] = round(close["ou"] - float(g["ou_value"]), 1)
+        g["close_line"] = line
+
+
 def load_weekly_golden(today_: date, days: int = 7) -> dict:
     """Collect every golden-tier pick from the last N days.
 
@@ -852,6 +876,7 @@ def index():
         off_season_champion = get_offseason_champion(bracket_data)
     preseason = load_preseason_preview() if off_season_champion else None
     games = data.get("games", {}) if data else {}
+    attach_close_lines(selected_date.isoformat(), games)
     summary = data.get("summary", {"games": 0}) if data else {"games": 0}
     active_series = data.get("active_series", []) if data else []
     is_playoff_view = data.get("is_playoff_view", False) if data else False

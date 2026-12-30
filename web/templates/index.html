@@ -1054,7 +1054,7 @@
                         <span class="pick-label">模型勝</span>
                         <strong>{{ team_name_zh(lean_team) }}</strong>
                         <span class="pick-conf">{{ lean_conf|round(1) }}%</span>
-                        {% if game.pregame and game.pregame.locked %}<span class="frozen-tag" title="賽前 {{ game.pregame.frozen_at[:16] }} 凍結，賽後不再重算；以凍結盤口結算{% if game.closing and game.closing.spread is not none and game.closing.spread != game.spread %}（收盤讓分 {{ game.closing.spread }}）{% endif %}">🔒</span>{% endif %}
+                        {% if game.pregame and game.pregame.locked %}<span class="frozen-tag" title="賽前 {{ game.pregame.frozen_at[:16] }} 凍結，賽後不再重算；以凍結盤口結算">🔒</span>{% endif %}
                         {% if game.ml_correct is defined and game.ml_correct is not none %}
                         <span class="badge-mini {% if game.ml_correct %}ok{% else %}fail{% endif %}">{% if game.ml_correct %}✓{% else %}✗{% endif %}</span>
                         {% endif %}
@@ -1081,7 +1081,7 @@
                             {% endif %}
                         </strong>
                         <span class="pick-conf">{{ game.ats_model_confidence }}%</span>
-                        {% if game.pregame and game.pregame.locked %}<span class="frozen-tag" title="賽前 {{ game.pregame.frozen_at[:16] }} 凍結，賽後不再重算；以凍結盤口結算{% if game.closing and game.closing.spread is not none and game.closing.spread != game.spread %}（收盤讓分 {{ game.closing.spread }}）{% endif %}">🔒</span>{% endif %}
+                        {% if game.pregame and game.pregame.locked %}<span class="frozen-tag" title="賽前 {{ game.pregame.frozen_at[:16] }} 凍結，賽後不再重算；以凍結盤口結算">🔒</span>{% endif %}
                         {% if game.ats_is_value %}
                         <span class="ats-edge-tag">edge +{{ game.ats_value_edge }}pp</span>
                         {% endif %}
@@ -1138,6 +1138,16 @@
                         <span class="pick-label">總分盤</span>
                         <strong>O/U {{ game.ou_value }}</strong>
                         {% if game.actual_total %}<span class="pick-actual">實際 {{ game.actual_total }}</span>{% endif %}
+                    </div>
+                    {% endif %}
+                    {# Real closing line of a finished game (web/app.py attach_close_lines) #}
+                    {% if game.close_line %}
+                    {% set _cl = game.close_line %}
+                    <div class="pick-row close-line-row" title="開賽前最後的盤口。紀錄一律以鎖定時的盤口結算，這一列只用來對照鎖定後盤口又往哪邊走，不是推薦。">
+                        <span class="pick-label">收盤盤口</span>
+                        <strong>{% if _cl.spread == 0 %}平手盤（PK）{% else %}{{ team_name_zh(home_team if _cl.spread > 0 else away_team) }} 讓 {{ _cl.spread|abs }} 分{% endif %}</strong>
+                        {% if _cl.spread_shift %}<span class="rest-chip">鎖定後往{{ team_name_zh(home_team if _cl.spread_shift > 0 else away_team) }}移動 {{ _cl.spread_shift|abs }} 分</span>{% endif %}
+                        {% if _cl.ou is not none %}<span class="pick-actual">O/U {{ _cl.ou }}{% if _cl.ou_shift %}（{{ '%+.1f'|format(_cl.ou_shift) }}）{% endif %}</span>{% endif %}
                     </div>
                     {% endif %}
                 </div>

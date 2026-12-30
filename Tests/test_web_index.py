@@ -63,3 +63,29 @@ def test_todays_unpriced_slate_is_listed_until_tipoff(client, tmp_path, monkeypa
     out = web_app.load_upcoming_schedule(today)
     assert [(d["date"], [g["home_team"] for g in d["games"]]) for d in out] == [
         ("2026-12-25", ["later"]), ("2026-12-26", ["tomorrow"])]
+
+
+def test_finished_card_shows_the_real_closing_line(client, tmp_path, monkeypatch):
+    # The lock tooltip called the game's own `closing` block the close, but that is the
+    # last stored line: on 2026-12-26 POR @ WAS it was an in-game number.
+    import json
+    import app as web_app
+
+    def game(home, away, **kw):
+        return {"home_team": home, "away_team": away, "spread": -8.5, "ou_value": 227.5, "actual_winner": "away", **kw}
+    closes = {"2026-12-29|Philadelphia 76ers|Sacramento Kings": {"spread": -10.5, "ou": 227.5},
+              "2026-12-29|LA Clippers|Indiana Pacers": {"spread": 8.5, "ou": 220.5}}
+    (tmp_path / "closing_lines.json").write_text(json.dumps({"games": closes}), encoding="utf-8")
+    monkeypatch.setattr(web_app, "DATA_DIR", tmp_path)
+    games = {"a": game("Sacramento Kings", "Philadelphia 76ers", closing={"spread": 3.5}),
+             "b": game("Indiana Pacers", "Los Angeles Clippers", spread=8.5),
+             "c": game("Sacramento Kings", "Philadelphia 76ers", actual_winner=None),
+             "d": game("Denver Nuggets", "Utah Jazz")}
+    web_app.attach_close_lines("2026-12-29", games)
+    assert games["a"]["close_line"] == {"spread": -10.5, "ou": 227.5, "spread_shift": -2.0, "ou_shift": 0.0}
+    assert games["b"]["close_line"]["spread_shift"] == 0.0
+    assert "close_line" not in games["c"] and "close_line" not in games["d"]
+
+    monkeypatch.undo()
+    html = client.get("/?date=2026-12-29").get_data(as_text=True)
+    assert html.count("close-line-row") == 9 and "收盤讓分" not in html

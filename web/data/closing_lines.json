@@ -484,8 +484,10 @@
   "2026-12-29|Brooklyn Nets|Portland Trail Blazers": {"spread": 10.5, "ou": 223.5, "ml_home": -405.0, "ml_away": 319.0},
   "2026-12-29|Chicago Bulls|Atlanta Hawks": {"spread": 5.5, "ou": 234.5, "ml_home": -216.0, "ml_away": 180.0},
   "2026-12-29|Houston Rockets|Los Angeles Lakers": {"spread": -1.5, "ou": 225.5, "ml_home": 104.0, "ml_away": -123.0},
+  "2026-12-29|LA Clippers|Indiana Pacers": {"spread": 8.5, "ou": 220.5, "ml_home": -343.0, "ml_away": 275.0},
   "2026-12-29|Miami Heat|Dallas Mavericks": {"spread": -2.5, "ou": 230.5, "ml_home": 110.0, "ml_away": -130.0},
   "2026-12-29|Milwaukee Bucks|Oklahoma City Thunder": {"spread": 12.5, "ou": 226.5, "ml_home": -593.0, "ml_away": 441.0},
+  "2026-12-29|Orlando Magic|Charlotte Hornets": {"spread": 1.5, "ou": 204.5, "ml_home": -112.0, "ml_away": -106.0},
   "2026-12-29|Philadelphia 76ers|Sacramento Kings": {"spread": -10.5, "ou": 227.5, "ml_home": 367.0, "ml_away": -477.0},
   "2026-12-29|San Antonio Spurs|Memphis Grizzlies": {"spread": -5.5, "ou": 219.5, "ml_home": 196.0, "ml_away": -237.0}
 }}
