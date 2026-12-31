@@ -129,6 +129,8 @@
       .sr-tier.gold { background:#3a2a10; color:#f4bf50; }
       .sr-tier.silver { background:#1a3a28; color:#7fd69b; }
       .sr-tier.bronze { background:#2a1a28; color:#c88bb8; }
+      .signal-ref .sr-correction { color:#ddd; padding:8px 10px; background:#2a2010; border:1px solid #6e5a2a; border-radius:6px; line-height:1.6; }
+      .sr-scroll { overflow-x:auto; }
       .sr-wr { color:#f4bf50; font-weight:700; font-variant-numeric: tabular-nums; }
       .sr-n { color:#888; font-variant-numeric: tabular-nums; }
       .sr-side-home { color:#7fd69b; font-weight:600; }
@@ -483,16 +485,16 @@
               <span class="cf-gnum">G1</span>
               <span class="cf-venue">{{ cf.high.team_zh }}主場</span>
               <span class="cf-signal-badge tier-gold">GOLD</span>
-              <span class="cf-wr">83.3%</span>
-              <span class="cf-note">讓分 (押主場) · 近5季 100%</span>
+              <span class="cf-wr">{{ base_rates.cells.R3G1.pct ~ '%' if base_rates else '—' }}</span>
+              <span class="cf-note">主場過盤率（重算）</span>
             </div>
             {# G2 #}
             <div class="cf-game-row {% if gp >= 2 %}played{% endif %} {% if gp == 1 %}next-game{% endif %}">
               <span class="cf-gnum">G2</span>
               <span class="cf-venue">{{ cf.high.team_zh }}主場</span>
               <span class="cf-signal-badge tier-gold">GOLD</span>
-              <span class="cf-wr">79.2%</span>
-              <span class="cf-note">讓分 (押主場) · 延續 G1 優勢</span>
+              <span class="cf-wr">{{ base_rates.cells.R3G2.pct ~ '%' if base_rates else '—' }}</span>
+              <span class="cf-note">主場過盤率（重算）</span>
             </div>
             {# G3 #}
             <div class="cf-game-row {% if gp >= 3 %}played{% endif %} {% if gp == 2 %}next-game{% endif %}">
@@ -515,8 +517,8 @@
               <span class="cf-gnum">G5</span>
               <span class="cf-venue">{{ cf.high.team_zh }}主場</span>
               <span class="cf-signal-badge tier-gold">GOLD</span>
-              <span class="cf-wr">84.2%</span>
-              <span class="cf-note">讓分 (押主場) · 回歸主場最強信號</span>
+              <span class="cf-wr">{{ base_rates.cells.R3G5.pct ~ '%' if base_rates else '—' }}</span>
+              <span class="cf-note">主場過盤率（重算），樣本 19 場</span>
             </div>
             {# G6 #}
             <div class="cf-game-row {% if gp >= 6 %}played{% endif %}" {% if hw >= 4 or lw >= 4 or (hw + lw < 5) %}style="display:none;"{% endif %}>
@@ -536,7 +538,7 @@
             </div>
           </div>
           <div class="cf-roadmap-footer">
-            3 場 GOLD 信號 (G1·G2·G5) + 1 場 SILVER (G7) = 系列賽最多 4 次操作機會
+            標籤是 2025-26 當時的分級；過盤率已用正確盤口重算，僅供參考
           </div>
         </div>
         {% endif %}
@@ -890,198 +892,37 @@
 
     <div class="signal-ref">
       <h3>📊 季後賽結構信號 · 歷史勝率參考</h3>
-      <div class="sr-sub">基於 13 季 NBA 季後賽 (2012-13 ~ 2024-25) 原始盤口數據，n = 樣本場次</div>
+      {% if base_rates %}
+      <div class="sr-sub">讓分過盤率，{{ base_rates.seasons[0] }} 至 {{ base_rates.seasons[1] }} 季後賽。主場整體 {{ base_rates.all_home.wins }}／{{ base_rates.all_home.n }}（{{ base_rates.all_home.pct }}%）。</div>
+      <div class="sr-sub sr-correction">
+        <b>更正：</b>這一頁以前列的 80% 以上過盤率是算錯的。舊季盤口沒有標明哪一隊讓分，主場受讓被當成主場讓分。用正確盤口重算後，數字大多回到五成到七成。這些數字僅供參考，不是推薦。
+      </div>
+      <div class="sr-scroll">
       <table>
         <thead>
-          <tr>
-            <th>場次</th>
-            <th>情境</th>
-            <th>方向</th>
-            <th>Cover 率</th>
-            <th>樣本</th>
-            <th>備註</th>
-          </tr>
+          <tr><th>場次</th><th>方向</th><th>以前寫的</th><th>重算</th><th>95% 區間</th><th>樣本</th></tr>
         </thead>
         <tbody>
+          {% set round_zh = {1: '首輪', 2: '次輪', 3: '分區決賽', 4: '總決賽'} %}
+          {% for c in base_rates.cells.values() %}
           <tr>
-            <td><span class="sr-tier silver">SILVER</span>R1 G1</td>
-            <td>首輪第1場（非附加賽升組）</td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">58.0%</span></td>
-            <td><span class="sr-n">n=112</span></td>
-            <td>讓 10+ 分時 72.7%</td>
+            <td>{{ round_zh[c.round] }} G{{ c.game }}</td>
+            <td><span class="sr-side-{{ c.side }}">{{ '主場' if c.side == 'home' else '客場' }}</span></td>
+            <td><s class="sr-n">{{ c.quoted_pct }}%</s></td>
+            <td><span class="sr-wr">{{ c.pct }}%</span></td>
+            <td><span class="sr-n">{{ c.ci95[0] }}–{{ c.ci95[1] }}%</span></td>
+            <td><span class="sr-n">{{ c.wins }}／{{ c.n }}</span></td>
           </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>R1 G2</td>
-            <td>主場輸 G1 → 反彈</td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">64.9%</span></td>
-            <td><span class="sr-n">n=57</span></td>
-            <td>12季</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>R1 G2</td>
-            <td>主場 G1 大勝延續</td>
-            <td><span class="sr-side-home">主場</span></td>
-            <td><span class="sr-wr">64.3%</span></td>
-            <td><span class="sr-n">n=28</span></td>
-            <td>ATS 分差 &gt;7</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>R1 G3</td>
-            <td>高種子領先 2-0 (擴大優勢)</td>
-            <td><span class="sr-side-away">客場 (高種子)</span></td>
-            <td><span class="sr-wr">64.3%</span></td>
-            <td><span class="sr-n">n=28</span></td>
-            <td>18 季回測</td>
-          </tr>
-          <tr style="opacity:0.35;" title="BRONZE 信號已停用（本季命中率 38.9%）">
-            <td><span class="sr-tier bronze">BRONZE</span>R1 G4</td>
-            <td><s>第 4 場（低種子主場）</s></td>
-            <td><span class="sr-side-away">客場 (高種子)</span></td>
-            <td><span class="sr-wr">57.3%</span></td>
-            <td><span class="sr-n">n=171</span></td>
-            <td>已停用</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>R1 G5</td>
-            <td>系列賽平手 2-2</td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">60.0%</span></td>
-            <td><span class="sr-n">n=35</span></td>
-            <td>近7年 ROI +14.5%</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>R1 G6</td>
-            <td><b>首輪第6場（低種子主場）</b></td>
-            <td><span class="sr-side-away">客場 (高種子)</span></td>
-            <td><span class="sr-wr">80.4%</span></td>
-            <td><span class="sr-n">n=46</span></td>
-            <td><b>歷史最強結構信號</b> · 近5年 84.6%</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>R2 G2</td>
-            <td><b>次輪第2場（高種子主場）</b></td>
-            <td><span class="sr-side-home">主場 (熱門)</span></td>
-            <td><span class="sr-wr">87.5%</span></td>
-            <td><span class="sr-n">n=48</span></td>
-            <td><b>史上最強結構信號</b> · 近5季 100%</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>R2 G5</td>
-            <td><b>次輪第5場（高種子主場）</b></td>
-            <td><span class="sr-side-home">主場 (熱門)</span></td>
-            <td><span class="sr-wr">83.7%</span></td>
-            <td><span class="sr-n">n=43</span></td>
-            <td>熱門幾乎必定 cover</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>R2 G1</td>
-            <td>次輪首戰</td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">64.6%</span></td>
-            <td><span class="sr-n">n=48</span></td>
-            <td>13 季</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>CF G1</td>
-            <td><b>分區決賽首戰</b></td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">83.3%</span></td>
-            <td><span class="sr-n">n=24</span></td>
-            <td><b>近5季 100% (8/8)</b> · 讓分≥5 全中 12/12</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>CF G2</td>
-            <td><b>分區決賽第2場</b></td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">79.2%</span></td>
-            <td><span class="sr-n">n=24</span></td>
-            <td>主場延續 G1 優勢</td>
-          </tr>
-          <tr style="background:#2a2010;">
-            <td><span class="sr-tier gold">GOLD</span>CF G5</td>
-            <td><b>分區決賽第5場</b></td>
-            <td><span class="sr-side-home">主場 (高種子)</span></td>
-            <td><span class="sr-wr">84.2%</span></td>
-            <td><span class="sr-n">n=19</span></td>
-            <td>主場回歸優勢最強</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>Finals G3</td>
-            <td><b>總決賽第3場</b>（低種子主場）</td>
-            <td><span class="sr-side-home">主場 (低種子)</span></td>
-            <td><span class="sr-wr">66.7%</span></td>
-            <td><span class="sr-n">n=12</span></td>
-            <td>轉場後主場積極防守</td>
-          </tr>
-          <tr>
-            <td><span class="sr-tier silver">SILVER</span>Finals G4</td>
-            <td><b>總決賽第4場</b>（低種子主場）</td>
-            <td><span class="sr-side-home">主場 (低種子)</span></td>
-            <td><span class="sr-wr">66.7%</span></td>
-            <td><span class="sr-n">n=12</span></td>
-            <td>連續主場優勢延伸</td>
-          </tr>
-          <tr style="opacity:0.35;" title="BRONZE 信號已停用（本季命中率 38.9%）">
-            <td><span class="sr-tier bronze">BRONZE</span>R3+ G6</td>
-            <td><s>分區冠軍賽/總冠軍賽 G6</s></td>
-            <td><span class="sr-side-away">客場</span></td>
-            <td><span class="sr-wr">53.8%</span></td>
-            <td><span class="sr-n">n=52</span></td>
-            <td>已停用</td>
-          </tr>
+          {% endfor %}
         </tbody>
       </table>
-      <div class="sr-sub" style="margin-top:10px;font-size:11px;">
-        💡 <b>R2 G2</b> 是史上最強信號（87.5%，近5季100%）。<b>R1 G6</b> 次之（80.4%）。R2 整體趨勢：熱門 cover 率 68.6%（與 R1 的冷門優勢相反）。<b>NEW:</b> 分區決賽(CF)主場優勢更強 — G1 83.3%，G2 79.2%，G5 84.2%，整體 72.4%！
       </div>
-      <div class="sr-sub" style="margin-top:8px;font-size:11px;padding:8px 10px;background:#1a2a1a;border:1px solid #3d6e4a;border-radius:6px;">
-        📈 <b>本季總結：</b>整體 47-19（71.2%）· 無衝突信號 <b>81.1%</b>（30-7）· 核心場次(Premium) <b>87%</b>（20-3）。R2G2 全數命中 4/4（GOLD），R2G5 主場 2-0。CF G1 1-1、CF G2 <b>2-0 全中</b>、CF G5 1-0。<b>🏆 總決賽：</b>SAS vs NYK (0-2)。G1：NYK 105-95（SAS 讓 4.5 未cover ❌）。G2：NYK 105-104（SAS 讓 6.5 未cover ❌，客場冷門反彈 ✅）。<b>G3 (6/8)：</b>NYK -1.5 主場 · SILVER 66.7% · OU 215.5（G1-G2均UNDER）。<b>關鍵：</b>SAS 0-2落後但G2僅差1分，市場僅讓1.5。
+      <div class="sr-sub" style="margin-top:10px;">
+        打平需要 {{ base_rates.break_even_pct }}%。同時看 {{ base_rates.cells_examined }} 種「輪次 × 場次」，本來就會有一兩種碰巧偏高；分區決賽 G5 和首輪 G6 客場目前最高，但樣本都不到 50 場，還要靠之後的季後賽驗證。
       </div>
-    </div>
-
-    <div class="st-box" style="margin-bottom:12px;">
-      <h3>🗺️ 分區決賽策略路線圖</h3>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:8px;">
-        <div style="padding:8px;border-radius:6px;border:1px solid #3d6e4a;background:#1a2a1a;">
-          <div style="font-size:11px;color:#888;">G1 主場</div>
-          <div style="font-size:16px;font-weight:700;color:#4caf50;">83.3%</div>
-          <div style="font-size:10px;color:#666;">GOLD · 1-1 本季</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid #3d6e4a;background:#1a2a1a;">
-          <div style="font-size:11px;color:#888;">G2 主場</div>
-          <div style="font-size:16px;font-weight:700;color:#4caf50;">79.2%</div>
-          <div style="font-size:10px;color:#666;">GOLD · 2-0 本季 ✅</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.02);">
-          <div style="font-size:11px;color:#888;">G3 客場</div>
-          <div style="font-size:16px;font-weight:700;color:#888;">~50%</div>
-          <div style="font-size:10px;color:#ef5350;">⛔ 不押 · 無邊際</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.02);">
-          <div style="font-size:11px;color:#888;">G4 客場</div>
-          <div style="font-size:16px;font-weight:700;color:#888;">~50%</div>
-          <div style="font-size:10px;color:#ef5350;">⛔ 不押 · 無邊際</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid #3d6e4a;background:#1a2a1a;">
-          <div style="font-size:11px;color:#888;">G5 主場</div>
-          <div style="font-size:16px;font-weight:700;color:#4caf50;">84.2%</div>
-          <div style="font-size:10px;color:#666;">GOLD · 16/19</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid rgba(255,152,0,0.3);background:rgba(255,152,0,0.05);">
-          <div style="font-size:11px;color:#888;">G6 客場</div>
-          <div style="font-size:16px;font-weight:700;color:#ff9800;">53.8%</div>
-          <div style="font-size:10px;color:#666;">⚠️ 效果弱化</div>
-        </div>
-        <div style="padding:8px;border-radius:6px;border:1px solid rgba(255,152,0,0.3);background:rgba(255,152,0,0.05);">
-          <div style="font-size:11px;color:#888;">G7 主場</div>
-          <div style="font-size:16px;font-weight:700;color:#ff9800;">33.3%</div>
-          <div style="font-size:10px;color:#666;">⚠️ n=6 · 冷門蓋</div>
-        </div>
-      </div>
-      <div style="font-size:11px;color:#aaa;padding:6px 8px;background:rgba(255,255,255,0.02);border-radius:4px;">
-        💡 <b>策略：</b>只押 G1/G2/G5 主場（三場都是 GOLD，合計 79-84%）。G3/G4 完全跳過，G6/G7 除非有其他強信號疊加否則不押。這就是保持 83.3% 命中率的關鍵 — 選擇性大於頻率。
+      {% endif %}
+      <div class="sr-sub" style="margin-top:8px;">
+        2025-26 季後賽實際成績：只算開賽前就鎖定的訊號，GOLD 加 SILVER 是 32 勝 27 敗（54.2%）。
       </div>
     </div>
 

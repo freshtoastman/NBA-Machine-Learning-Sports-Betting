@@ -89,3 +89,22 @@ def test_finished_card_shows_the_real_closing_line(client, tmp_path, monkeypatch
     monkeypatch.undo()
     html = client.get("/?date=2026-12-29").get_data(as_text=True)
     assert html.count("close-line-row") == 9 and "收盤讓分" not in html
+
+
+def test_bracket_page_shows_recomputed_playoff_rates(client):
+    # Until 2026-12-31 the page hard-coded rates measured on unsigned spreads
+    # (R2 G2 87.5%, "the strongest signal ever"); signed spreads give 66.0%.
+    import json
+    rates = json.loads((ROOT / "web/data/playoff_base_rates.json").read_text(encoding="utf-8"))
+    html = client.get("/bracket").get_data(as_text=True)
+    section = html[html.index("季後賽結構信號"):]
+    for cell in rates["cells"].values():
+        assert f'<span class="sr-wr">{cell["pct"]}%</span>' in section
+        assert f'<span class="sr-wr">{cell["quoted_pct"]}%</span>' not in html
+    assert "史上最強" not in html and "更正" in section
+
+
+def test_bracket_page_renders_without_the_rates_file(client, monkeypatch):
+    import app as web_app
+    monkeypatch.setattr(web_app, "load_playoff_base_rates", lambda: None)
+    assert client.get("/bracket").status_code == 200

@@ -433,6 +433,15 @@ def load_bracket() -> dict | None:
         return None
 
 
+def load_playoff_base_rates() -> dict | None:
+    """Cover rates by round and game, from scripts/audit_playoff_base_rates.py."""
+    p = DATA_DIR / "playoff_base_rates.json"
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
 def load_preseason_preview() -> dict | None:
     """Offseason team preview (web/data/preseason_<season>.json), built by
     scripts/build_preseason_preview.py. Only shown while the champion banner
@@ -988,6 +997,7 @@ def bracket():
     return render_template(
         "bracket.html",
         bracket=bracket_data,
+        base_rates=load_playoff_base_rates(),
         today=today_taipei(),
     )
 

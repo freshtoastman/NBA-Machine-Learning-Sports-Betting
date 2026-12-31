@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "is_today": false,
- "exported_at": "2026-12-31T15:02:11+08:00",
+ "exported_at": "2026-12-31T22:05:00+08:00",
  "summary": {
   "games": 6,
   "model_games": 6,
@@ -1837,9 +1837,6 @@
    "ou_first": 226.5,
    "ou_last": 225.5,
    "ou_move": -1.0,
-   "tipoff_utc": "2026-12-31T01:00:00Z",
-   "tipoff_et": "20:00 ET",
-   "tipoff_taipei": "12/31 09:00 台北",
    "pregame": {
     "frozen_at": "2026-12-31T08:33:14+08:00",
     "revisions": 6,
@@ -2475,9 +2472,6 @@
    "ou_first": 218.5,
    "ou_last": 221.5,
    "ou_move": 3.0,
-   "tipoff_utc": "2026-12-31T02:00:00Z",
-   "tipoff_et": "21:00 ET",
-   "tipoff_taipei": "12/31 10:00 台北",
    "pregame": {
     "frozen_at": "2026-12-31T08:33:14+08:00",
     "revisions": 6,
@@ -3096,9 +3090,6 @@
    "ou_first": 226.5,
    "ou_last": 224.5,
    "ou_move": -2.0,
-   "tipoff_utc": "2026-12-31T02:00:00Z",
-   "tipoff_et": "21:00 ET",
-   "tipoff_taipei": "12/31 10:00 台北",
    "pregame": {
     "frozen_at": "2026-12-31T08:33:14+08:00",
     "revisions": 6,
@@ -3748,9 +3739,6 @@
    "ou_first": 219.5,
    "ou_last": 220.5,
    "ou_move": 1.0,
-   "tipoff_utc": "2026-12-31T03:00:00Z",
-   "tipoff_et": "22:00 ET",
-   "tipoff_taipei": "12/31 11:00 台北",
    "pregame": {
     "frozen_at": "2026-12-31T08:33:14+08:00",
     "revisions": 6,

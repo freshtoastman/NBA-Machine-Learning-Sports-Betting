@@ -1,0 +1,170 @@
+{
+ "generated_by": "scripts/audit_playoff_base_rates.py",
+ "seasons": [
+  "2012-13",
+  "2025-26"
+ ],
+ "break_even_pct": 52.4,
+ "cells_examined": 28,
+ "all_home": {
+  "wins": 544,
+  "n": 1071,
+  "pct": 50.8
+ },
+ "cells": {
+  "R1G1": {
+   "round": 1,
+   "game": 1,
+   "side": "home",
+   "quoted_pct": 58.0,
+   "quoted_n": 112,
+   "wins": 59,
+   "n": 103,
+   "pct": 57.3,
+   "ci95": [
+    47.6,
+    66.4
+   ]
+  },
+  "R1G5": {
+   "round": 1,
+   "game": 5,
+   "side": "home",
+   "quoted_pct": 60.0,
+   "quoted_n": 35,
+   "wins": 39,
+   "n": 74,
+   "pct": 52.7,
+   "ci95": [
+    41.5,
+    63.7
+   ]
+  },
+  "R1G6": {
+   "round": 1,
+   "game": 6,
+   "side": "away",
+   "quoted_pct": 80.4,
+   "quoted_n": 46,
+   "wins": 31,
+   "n": 45,
+   "pct": 68.9,
+   "ci95": [
+    54.3,
+    80.5
+   ]
+  },
+  "R2G1": {
+   "round": 2,
+   "game": 1,
+   "side": "home",
+   "quoted_pct": 64.6,
+   "quoted_n": 48,
+   "wins": 22,
+   "n": 50,
+   "pct": 44.0,
+   "ci95": [
+    31.2,
+    57.7
+   ]
+  },
+  "R2G2": {
+   "round": 2,
+   "game": 2,
+   "side": "home",
+   "quoted_pct": 87.5,
+   "quoted_n": 48,
+   "wins": 31,
+   "n": 47,
+   "pct": 66.0,
+   "ci95": [
+    51.7,
+    77.8
+   ]
+  },
+  "R2G5": {
+   "round": 2,
+   "game": 5,
+   "side": "home",
+   "quoted_pct": 83.7,
+   "quoted_n": 43,
+   "wins": 22,
+   "n": 42,
+   "pct": 52.4,
+   "ci95": [
+    37.7,
+    66.6
+   ]
+  },
+  "R3G1": {
+   "round": 3,
+   "game": 1,
+   "side": "home",
+   "quoted_pct": 83.3,
+   "quoted_n": 24,
+   "wins": 12,
+   "n": 25,
+   "pct": 48.0,
+   "ci95": [
+    30.0,
+    66.5
+   ]
+  },
+  "R3G2": {
+   "round": 3,
+   "game": 2,
+   "side": "home",
+   "quoted_pct": 79.2,
+   "quoted_n": 24,
+   "wins": 12,
+   "n": 25,
+   "pct": 48.0,
+   "ci95": [
+    30.0,
+    66.5
+   ]
+  },
+  "R3G5": {
+   "round": 3,
+   "game": 5,
+   "side": "home",
+   "quoted_pct": 84.2,
+   "quoted_n": 19,
+   "wins": 15,
+   "n": 19,
+   "pct": 78.9,
+   "ci95": [
+    56.7,
+    91.5
+   ]
+  },
+  "R4G3": {
+   "round": 4,
+   "game": 3,
+   "side": "home",
+   "quoted_pct": 66.7,
+   "quoted_n": 12,
+   "wins": 7,
+   "n": 13,
+   "pct": 53.8,
+   "ci95": [
+    29.1,
+    76.8
+   ]
+  },
+  "R4G4": {
+   "round": 4,
+   "game": 4,
+   "side": "home",
+   "quoted_pct": 66.7,
+   "quoted_n": 12,
+   "wins": 3,
+   "n": 13,
+   "pct": 23.1,
+   "ci95": [
+    8.2,
+    50.3
+   ]
+  }
+ }
+}

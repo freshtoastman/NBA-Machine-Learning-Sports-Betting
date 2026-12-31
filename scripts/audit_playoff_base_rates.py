@@ -7,6 +7,7 @@ game numbers are the pre-game state from the dataset; rounds come from series_st
 Usage:
     PYTHONPATH=. python3 scripts/audit_playoff_base_rates.py
 """
+import json
 import math
 import os
 import sqlite3
@@ -102,3 +103,26 @@ for label, r, g in (("R2 G2", 2, 2), ("R2 G5", 2, 5), ("CF G1", 3, 1), ("CF G2",
     k, n = int((x.Win_Margin > 0).sum()), len(x)
     ck, cn = rate(x, "Spread")
     print(f"  {label}: home wins {k}/{n} {100 * k / n:5.1f}% | home covers (signed) {ck}/{cn} {100 * ck / cn:5.1f}%")
+
+# What web/templates/bracket.html shows: the rate each signal used to quote next to the
+# rate on signed spreads. Rerun after a postseason; the page reads the file, not constants.
+QUOTED = [  # round, game, side, quoted %, quoted n
+    (1, 1, "home", 58.0, 112), (1, 5, "home", 60.0, 35), (1, 6, "away", 80.4, 46),
+    (2, 1, "home", 64.6, 48), (2, 2, "home", 87.5, 48), (2, 5, "home", 83.7, 43),
+    (3, 1, "home", 83.3, 24), (3, 2, "home", 79.2, 24), (3, 5, "home", 84.2, 19),
+    (4, 3, "home", 66.7, 12), (4, 4, "home", 66.7, 12),
+]
+cells = {}
+for r, g, side, quoted, quoted_n in QUOTED:
+    k, n = rate(m[(m["round"] == r) & (m.g == g)], "Spread")
+    k = n - k if side == "away" else k
+    lo, hi = wilson(k, n)
+    cells[f"R{r}G{g}"] = {"round": r, "game": g, "side": side, "quoted_pct": quoted, "quoted_n": quoted_n,
+                          "wins": k, "n": n, "pct": round(100 * k / n, 1), "ci95": [round(lo, 1), round(hi, 1)]}
+k, n = rate(m, "Spread")
+(REPO / "web/data/playoff_base_rates.json").write_text(json.dumps({
+    "generated_by": "scripts/audit_playoff_base_rates.py",
+    "seasons": [m.season.min(), m.season.max()], "break_even_pct": 52.4,
+    "cells_examined": int(m[m["round"].isin([1, 2, 3, 4])].groupby(["round", "g"]).ngroups),
+    "all_home": {"wins": k, "n": n, "pct": round(100 * k / n, 1)}, "cells": cells,
+}, ensure_ascii=False, indent=1), encoding="utf-8")
