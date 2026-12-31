@@ -2,10 +2,10 @@
  "generated_for": "src/Utils/FrozenRecord.py — graded from locked pregame blocks only",
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
- "frozen_games": 491,
+ "frozen_games": 493,
  "graded_games": 475,
  "settled_without_prediction": 16,
- "game_dates": 67,
+ "game_dates": 68,
  "ml": {
   "wins": 302,
   "losses": 173,
@@ -1482,15 +1482,15 @@
   "big_swing_points": 3.0,
   "big_swings": 28
  },
- "pending_games": 6,
+ "pending_games": 4,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
-   "frozen_games": 491,
+   "frozen_games": 493,
    "graded_games": 475,
    "settled_without_prediction": 16,
-   "game_dates": 67,
+   "game_dates": 68,
    "ml": {
     "wins": 302,
     "losses": 173,
@@ -3011,5 +3011,5 @@
    "hit": true
   }
  ],
- "generated_at": "2026-12-30T22:04:48"
+ "generated_at": "2026-12-31T08:33:16"
 }
