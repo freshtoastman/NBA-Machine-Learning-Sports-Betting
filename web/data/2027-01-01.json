@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "is_today": true,
- "exported_at": "2027-01-01T18:25:31+08:00",
+ "exported_at": "2027-01-01T19:12:28+08:00",
  "summary": {
   "games": 6,
   "model_games": 6,
@@ -582,8 +582,8 @@
    "tipoff_et": "20:30 ET",
    "tipoff_taipei": "01/02 09:30 台北",
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 2,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 3,
     "locked": false,
     "winner": "home",
     "home_confidence": 66.7,
@@ -1217,8 +1217,8 @@
    "tipoff_et": "21:30 ET",
    "tipoff_taipei": "01/02 10:30 台北",
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 2,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 3,
     "locked": false,
     "winner": "away",
     "home_confidence": 17.7,
@@ -1862,8 +1862,8 @@
    "ou_last": 217.5,
    "ou_move": 0.0,
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 1,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 2,
     "locked": false,
     "winner": "away",
     "home_confidence": 17.7,
@@ -2468,8 +2468,8 @@
    "ou_last": 210.5,
    "ou_move": 0.0,
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 1,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 2,
     "locked": false,
     "winner": "home",
     "home_confidence": 66.3,
@@ -3065,8 +3065,8 @@
    "ou_last": 217.5,
    "ou_move": 0.0,
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 1,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 2,
     "locked": false,
     "winner": "home",
     "home_confidence": 72.7,
@@ -3666,8 +3666,8 @@
    "ou_last": 226.5,
    "ou_move": 0.0,
    "pregame": {
-    "frozen_at": "2027-01-01T18:25:31+08:00",
-    "revisions": 1,
+    "frozen_at": "2027-01-01T19:12:28+08:00",
+    "revisions": 2,
     "locked": false,
     "winner": "away",
     "home_confidence": 17.7,
