@@ -502,6 +502,13 @@
   "2026-12-31|Los Angeles Lakers|New Orleans Pelicans": {"spread": -11.5, "ou": 226.5, "ml_home": 465.0, "ml_away": -640.0},
   "2026-12-31|Miami Heat|Oklahoma City Thunder": {"spread": 2.5, "ou": 224.5, "ml_home": -141.0, "ml_away": 119.0},
   "2026-12-31|Milwaukee Bucks|Atlanta Hawks": {"spread": 11.5, "ou": 228.5, "ml_home": -517.0, "ml_away": 393.0},
+  "2026-12-31|New York Knicks|Phoenix Suns": {"spread": -1.5, "ou": 215.5, "ml_home": 105.0, "ml_away": -124.0},
   "2026-12-31|Orlando Magic|Indiana Pacers": {"spread": 1.5, "ou": 216.5, "ml_home": -119.0, "ml_away": 101.0},
-  "2026-12-31|San Antonio Spurs|Charlotte Hornets": {"spread": -8.5, "ou": 204.5, "ml_home": 286.0, "ml_away": -358.0}
+  "2026-12-31|San Antonio Spurs|Charlotte Hornets": {"spread": -8.5, "ou": 204.5, "ml_home": 286.0, "ml_away": -358.0},
+  "2027-01-01|Boston Celtics|Utah Jazz": {"spread": -9.5, "ou": 224.5, "ml_home": 293.0, "ml_away": -369.0},
+  "2027-01-01|Dallas Mavericks|Houston Rockets": {"spread": 13.5, "ou": 219.5, "ml_home": -750.0, "ml_away": 530.0},
+  "2027-01-01|LA Clippers|Toronto Raptors": {"spread": 9.5, "ou": 219.5, "ml_home": -392.0, "ml_away": 310.0},
+  "2027-01-01|Orlando Magic|Detroit Pistons": {"spread": 6.5, "ou": 213.5, "ml_home": -259.0, "ml_away": 212.0},
+  "2027-01-01|Philadelphia 76ers|Milwaukee Bucks": {"spread": -11.5, "ou": 230.5, "ml_home": 402.0, "ml_away": -532.0},
+  "2027-01-01|San Antonio Spurs|Washington Wizards": {"spread": -12.5, "ou": 216.5, "ml_home": 424.0, "ml_away": -567.0}
 }}

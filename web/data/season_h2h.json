@@ -217,9 +217,9 @@
     "home": "Houston Rockets",
     "away": "Dallas Mavericks",
     "spread": 13.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
+    "win_margin": -10,
+    "home_score": 104,
+    "away_score": 114,
     "ats_result": "away"
    }
   ],
@@ -625,10 +625,10 @@
     "home": "Milwaukee Bucks",
     "away": "Philadelphia 76ers",
     "spread": -11.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -12,
+    "home_score": 101,
+    "away_score": 113,
+    "ats_result": "away"
    }
   ],
   "Brooklyn Nets:Cleveland Cavaliers": [
@@ -2069,10 +2069,10 @@
     "home": "Toronto Raptors",
     "away": "LA Clippers",
     "spread": 9.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 35,
+    "home_score": 130,
+    "away_score": 95,
+    "ats_result": "home"
    }
   ],
   "Houston Rockets:Minnesota Timberwolves": [
@@ -2652,6 +2652,16 @@
     "win_margin": 12,
     "home_score": 124,
     "away_score": 112,
+    "ats_result": "home"
+   },
+   {
+    "date": "2027-01-02",
+    "home": "Charlotte Hornets",
+    "away": "Cleveland Cavaliers",
+    "spread": -3.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
     "ats_result": "home"
    }
   ],
@@ -3631,6 +3641,16 @@
     "home_score": 116,
     "away_score": 101,
     "ats_result": "home"
+   },
+   {
+    "date": "2027-01-02",
+    "home": "Phoenix Suns",
+    "away": "Sacramento Kings",
+    "spread": 13.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ],
   "Minnesota Timberwolves:New York Knicks": [
@@ -4079,10 +4099,10 @@
     "home": "Detroit Pistons",
     "away": "Orlando Magic",
     "spread": 6.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "away"
+    "win_margin": 15,
+    "home_score": 119,
+    "away_score": 104,
+    "ats_result": "home"
    }
   ],
   "Miami Heat:Philadelphia 76ers": [
@@ -5201,10 +5221,10 @@
     "home": "Utah Jazz",
     "away": "Boston Celtics",
     "spread": -8.5,
-    "win_margin": 0,
-    "home_score": null,
-    "away_score": null,
-    "ats_result": "home"
+    "win_margin": -14,
+    "home_score": 107,
+    "away_score": 121,
+    "ats_result": "away"
    }
   ],
   "Cleveland Cavaliers:Detroit Pistons": [
@@ -5437,6 +5457,16 @@
     "home_score": 107,
     "away_score": 104,
     "ats_result": "away"
+   },
+   {
+    "date": "2027-01-02",
+    "home": "Portland Trail Blazers",
+    "away": "Boston Celtics",
+    "spread": -1.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
    }
   ],
   "Brooklyn Nets:San Antonio Spurs": [
@@ -5764,11 +5794,71 @@
     "date": "2027-01-02",
     "home": "Chicago Bulls",
     "away": "Los Angeles Lakers",
+    "spread": -7.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "home"
+   }
+  ],
+  "Denver Nuggets:New York Knicks": [
+   {
+    "date": "2027-01-02",
+    "home": "Denver Nuggets",
+    "away": "New York Knicks",
+    "spread": 4.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Miami Heat:New Orleans Pelicans": [
+   {
+    "date": "2027-01-02",
+    "home": "New Orleans Pelicans",
+    "away": "Miami Heat",
     "spread": -6.5,
     "win_margin": 0,
     "home_score": null,
     "away_score": null,
     "ats_result": "home"
+   }
+  ],
+  "Atlanta Hawks:Dallas Mavericks": [
+   {
+    "date": "2027-01-02",
+    "home": "Atlanta Hawks",
+    "away": "Dallas Mavericks",
+    "spread": 6.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Oklahoma City Thunder:Utah Jazz": [
+   {
+    "date": "2027-01-02",
+    "home": "Oklahoma City Thunder",
+    "away": "Utah Jazz",
+    "spread": 11.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
+   }
+  ],
+  "Brooklyn Nets:Golden State Warriors": [
+   {
+    "date": "2027-01-02",
+    "home": "Golden State Warriors",
+    "away": "Brooklyn Nets",
+    "spread": 8.5,
+    "win_margin": 0,
+    "home_score": null,
+    "away_score": null,
+    "ats_result": "away"
    }
   ]
  }

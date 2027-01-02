@@ -3,37 +3,37 @@
  "since": "2026-10-02",
  "definition_zh": "每場只評分開賽前最後一次輸出並凍結的預測（pregame.locked），結果一律以凍結當下的盤口結算；沒有賽前快照的比賽不計；只有盤口、沒有模型輸出的比賽（開季頭幾天）也不計。",
  "frozen_games": 512,
- "graded_games": 491,
+ "graded_games": 496,
  "settled_without_prediction": 16,
  "game_dates": 70,
  "ml": {
-  "wins": 315,
-  "losses": 176,
-  "n": 491,
-  "hit_rate": 64.2,
+  "wins": 319,
+  "losses": 177,
+  "n": 496,
+  "hit_rate": 64.3,
   "ci95": [
-   59.8,
-   68.3
+   60.0,
+   68.4
   ]
  },
  "ou": {
-  "wins": 234,
-  "losses": 257,
-  "n": 491,
-  "hit_rate": 47.7,
+  "wins": 237,
+  "losses": 259,
+  "n": 496,
+  "hit_rate": 47.8,
   "ci95": [
-   43.3,
-   52.1
+   43.4,
+   52.2
   ]
  },
  "ats_model": {
-  "wins": 246,
-  "losses": 245,
-  "n": 491,
-  "hit_rate": 50.1,
+  "wins": 248,
+  "losses": 248,
+  "n": 496,
+  "hit_rate": 50.0,
   "ci95": [
-   45.7,
-   54.5
+   45.6,
+   54.4
   ]
  },
  "ats_shadow_value": {
@@ -47,13 +47,13 @@
   ]
  },
  "ml_shadow_value_roi": {
-  "n": 96,
-  "roi_pct": -0.5,
+  "n": 97,
+  "roi_pct": -0.1,
   "ci95": [
-   -13.3,
-   12.4
+   -12.8,
+   12.6
   ],
-  "wins": 69,
+  "wins": 70,
   "losses": 27
  },
  "ml_shadow_golden_roi": {
@@ -78,13 +78,13 @@
  },
  "market_baseline": {
   "favorite": {
-   "wins": 329,
-   "losses": 156,
-   "n": 485,
-   "hit_rate": 67.8,
+   "wins": 333,
+   "losses": 157,
+   "n": 490,
+   "hit_rate": 68.0,
    "ci95": [
-    63.6,
-    71.8
+    63.7,
+    71.9
    ]
   },
   "model_when_disagreeing": {
@@ -97,65 +97,65 @@
     50.4
    ]
   },
-  "n_prob": 490,
-  "logloss_model": 0.6541,
+  "n_prob": 495,
+  "logloss_model": 0.6519,
   "logloss_market": 0.5996,
-  "brier_model": 0.2254,
-  "brier_market": 0.2068
+  "brier_model": 0.2245,
+  "brier_market": 0.2066
  },
  "ml_by_line_move": {
   "min_points": 1.0,
   "toward": {
-   "wins": 92,
+   "wins": 94,
    "losses": 32,
-   "n": 124,
-   "hit_rate": 74.2,
+   "n": 126,
+   "hit_rate": 74.6,
    "ci95": [
-    65.8,
-    81.1
+    66.4,
+    81.4
    ]
   },
   "flat": {
-   "wins": 136,
+   "wins": 138,
    "losses": 77,
-   "n": 213,
-   "hit_rate": 63.8,
+   "n": 215,
+   "hit_rate": 64.2,
    "ci95": [
-    57.2,
-    70.0
+    57.6,
+    70.3
    ]
   },
   "against": {
    "wins": 87,
-   "losses": 67,
-   "n": 154,
-   "hit_rate": 56.5,
+   "losses": 68,
+   "n": 155,
+   "hit_rate": 56.1,
    "ci95": [
-    48.6,
-    64.1
+    48.3,
+    63.7
    ]
   }
  },
  "spread_move_ats": {
   "min_points": 1.5,
   "late_side": {
-   "wins": 42,
+   "wins": 43,
    "losses": 52,
-   "n": 94,
-   "hit_rate": 44.7,
+   "n": 95,
+   "hit_rate": 45.3,
    "ci95": [
-    35.0,
-    54.7
+    35.6,
+    55.3
    ]
   },
   "fade": {
    "wins": 52,
-   "losses": 42,
-   "n": 94,
-   "hit_rate": 55.3,
+   "losses": 43,
+   "n": 95,
+   "hit_rate": 54.7,
    "ci95": [
-    45.3,
-    65.0
+    44.7,
+    64.4
    ]
   },
   "forward": {
@@ -163,36 +163,28 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "late_side": {
-    "wins": 25,
+    "wins": 26,
     "losses": 20,
-    "n": 45,
-    "hit_rate": 55.6,
+    "n": 46,
+    "hit_rate": 56.5,
     "ci95": [
-     41.2,
-     69.1
+     42.2,
+     69.8
     ]
    },
    "fade": {
     "wins": 20,
-    "losses": 25,
-    "n": 45,
-    "hit_rate": 44.4,
+    "losses": 26,
+    "n": 46,
+    "hit_rate": 43.5,
     "ci95": [
-     30.9,
-     58.8
+     30.2,
+     57.8
     ]
    },
    "met": false
   },
   "rows": [
-   {
-    "date": "2026-10-31",
-    "game": "Portland Trail Blazers @ Utah Jazz",
-    "from": -6.5,
-    "to": -8.5,
-    "late_side": "away",
-    "late_side_covered": true
-   },
    {
     "date": "2026-10-31",
     "game": "Sacramento Kings @ Memphis Grizzlies",
@@ -824,19 +816,27 @@
     "to": 1.5,
     "late_side": "home",
     "late_side_covered": true
+   },
+   {
+    "date": "2027-01-01",
+    "game": "Dallas Mavericks @ Houston Rockets",
+    "from": 16.5,
+    "to": 13.5,
+    "late_side": "away",
+    "late_side_covered": true
    }
   ]
  },
  "total_move_ou": {
   "min_points": 3.0,
   "move_side": {
-   "wins": 43,
-   "losses": 31,
-   "n": 74,
-   "hit_rate": 58.1,
+   "wins": 44,
+   "losses": 32,
+   "n": 76,
+   "hit_rate": 57.9,
    "ci95": [
     46.7,
-    68.7
+    68.4
    ]
   },
   "forward": {
@@ -844,13 +844,13 @@
    "min_moves": 50,
    "ci_lower_pct": 52.4,
    "move_side": {
-    "wins": 9,
-    "losses": 10,
-    "n": 19,
-    "hit_rate": 47.4,
+    "wins": 10,
+    "losses": 11,
+    "n": 21,
+    "hit_rate": 47.6,
     "ci95": [
-     27.3,
-     68.3
+     28.3,
+     67.6
     ]
    },
    "met": false
@@ -1447,94 +1447,110 @@
     "to": 221.5,
     "move_side": "OVER",
     "move_side_hit": true
+   },
+   {
+    "date": "2027-01-01",
+    "game": "Orlando Magic @ Detroit Pistons",
+    "from": 210.5,
+    "to": 213.5,
+    "move_side": "OVER",
+    "move_side_hit": true
+   },
+   {
+    "date": "2027-01-01",
+    "game": "Philadelphia 76ers @ Milwaukee Bucks",
+    "from": 226.5,
+    "to": 229.5,
+    "move_side": "OVER",
+    "move_side_hit": false
    }
   ]
  },
  "clv": {
   "ats_model": {
-   "n": 489,
-   "mean": 0.02,
+   "n": 496,
+   "mean": 0.01,
    "ci95": [
-    -0.08,
-    0.13
+    -0.09,
+    0.12
    ],
    "beat": 117,
-   "lost": 109,
-   "same": 263
+   "lost": 111,
+   "same": 268
   },
   "ou": {
-   "n": 489,
+   "n": 496,
    "mean": 0.0,
    "ci95": [
     -0.12,
     0.12
    ],
-   "beat": 147,
-   "lost": 146,
-   "same": 196
+   "beat": 149,
+   "lost": 148,
+   "same": 199
   },
   "ml_model": {
-   "n": 488,
-   "mean": -0.05,
+   "n": 495,
+   "mean": -0.02,
    "ci95": [
-    -0.29,
-    0.19
+    -0.27,
+    0.22
    ],
-   "beat": 206,
-   "lost": 244,
-   "same": 38
+   "beat": 209,
+   "lost": 247,
+   "same": 39
   },
   "ml_shadow_value": {
-   "n": 96,
-   "mean": -0.01,
+   "n": 97,
+   "mean": 0.02,
    "ci95": [
-    -0.59,
-    0.57
+    -0.56,
+    0.6
    ],
-   "beat": 46,
+   "beat": 47,
    "lost": 49,
    "same": 1
   },
   "big_swing_points": 3.0,
-  "big_swings": 28
+  "big_swings": 29
  },
- "pending_games": 2,
+ "pending_games": 10,
  "games_without_pregame_snapshot": [],
  "legacy_graded_games_without_block": 0,
  "by_season": {
   "2026-27": {
    "frozen_games": 512,
-   "graded_games": 491,
+   "graded_games": 496,
    "settled_without_prediction": 16,
    "game_dates": 70,
    "ml": {
-    "wins": 315,
-    "losses": 176,
-    "n": 491,
-    "hit_rate": 64.2,
+    "wins": 319,
+    "losses": 177,
+    "n": 496,
+    "hit_rate": 64.3,
     "ci95": [
-     59.8,
-     68.3
+     60.0,
+     68.4
     ]
    },
    "ou": {
-    "wins": 234,
-    "losses": 257,
-    "n": 491,
-    "hit_rate": 47.7,
+    "wins": 237,
+    "losses": 259,
+    "n": 496,
+    "hit_rate": 47.8,
     "ci95": [
-     43.3,
-     52.1
+     43.4,
+     52.2
     ]
    },
    "ats_model": {
-    "wins": 246,
-    "losses": 245,
-    "n": 491,
-    "hit_rate": 50.1,
+    "wins": 248,
+    "losses": 248,
+    "n": 496,
+    "hit_rate": 50.0,
     "ci95": [
-     45.7,
-     54.5
+     45.6,
+     54.4
     ]
    },
    "ats_shadow_value": {
@@ -1548,13 +1564,13 @@
     ]
    },
    "ml_shadow_value_roi": {
-    "n": 96,
-    "roi_pct": -0.5,
+    "n": 97,
+    "roi_pct": -0.1,
     "ci95": [
-     -13.3,
-     12.4
+     -12.8,
+     12.6
     ],
-    "wins": 69,
+    "wins": 70,
     "losses": 27
    },
    "ml_shadow_golden_roi": {
@@ -1579,13 +1595,13 @@
    },
    "market_baseline": {
     "favorite": {
-     "wins": 329,
-     "losses": 156,
-     "n": 485,
-     "hit_rate": 67.8,
+     "wins": 333,
+     "losses": 157,
+     "n": 490,
+     "hit_rate": 68.0,
      "ci95": [
-      63.6,
-      71.8
+      63.7,
+      71.9
      ]
     },
     "model_when_disagreeing": {
@@ -1598,65 +1614,65 @@
       50.4
      ]
     },
-    "n_prob": 490,
-    "logloss_model": 0.6541,
+    "n_prob": 495,
+    "logloss_model": 0.6519,
     "logloss_market": 0.5996,
-    "brier_model": 0.2254,
-    "brier_market": 0.2068
+    "brier_model": 0.2245,
+    "brier_market": 0.2066
    },
    "ml_by_line_move": {
     "min_points": 1.0,
     "toward": {
-     "wins": 92,
+     "wins": 94,
      "losses": 32,
-     "n": 124,
-     "hit_rate": 74.2,
+     "n": 126,
+     "hit_rate": 74.6,
      "ci95": [
-      65.8,
-      81.1
+      66.4,
+      81.4
      ]
     },
     "flat": {
-     "wins": 136,
+     "wins": 138,
      "losses": 77,
-     "n": 213,
-     "hit_rate": 63.8,
+     "n": 215,
+     "hit_rate": 64.2,
      "ci95": [
-      57.2,
-      70.0
+      57.6,
+      70.3
      ]
     },
     "against": {
      "wins": 87,
-     "losses": 67,
-     "n": 154,
-     "hit_rate": 56.5,
+     "losses": 68,
+     "n": 155,
+     "hit_rate": 56.1,
      "ci95": [
-      48.6,
-      64.1
+      48.3,
+      63.7
      ]
     }
    },
    "spread_move_ats": {
     "min_points": 1.5,
     "late_side": {
-     "wins": 42,
+     "wins": 43,
      "losses": 52,
-     "n": 94,
-     "hit_rate": 44.7,
+     "n": 95,
+     "hit_rate": 45.3,
      "ci95": [
-      35.0,
-      54.7
+      35.6,
+      55.3
      ]
     },
     "fade": {
      "wins": 52,
-     "losses": 42,
-     "n": 94,
-     "hit_rate": 55.3,
+     "losses": 43,
+     "n": 95,
+     "hit_rate": 54.7,
      "ci95": [
-      45.3,
-      65.0
+      44.7,
+      64.4
      ]
     },
     "forward": {
@@ -1664,36 +1680,28 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "late_side": {
-      "wins": 25,
+      "wins": 26,
       "losses": 20,
-      "n": 45,
-      "hit_rate": 55.6,
+      "n": 46,
+      "hit_rate": 56.5,
       "ci95": [
-       41.2,
-       69.1
+       42.2,
+       69.8
       ]
      },
      "fade": {
       "wins": 20,
-      "losses": 25,
-      "n": 45,
-      "hit_rate": 44.4,
+      "losses": 26,
+      "n": 46,
+      "hit_rate": 43.5,
       "ci95": [
-       30.9,
-       58.8
+       30.2,
+       57.8
       ]
      },
      "met": false
     },
     "rows": [
-     {
-      "date": "2026-10-31",
-      "game": "Portland Trail Blazers @ Utah Jazz",
-      "from": -6.5,
-      "to": -8.5,
-      "late_side": "away",
-      "late_side_covered": true
-     },
      {
       "date": "2026-10-31",
       "game": "Sacramento Kings @ Memphis Grizzlies",
@@ -2325,19 +2333,27 @@
       "to": 1.5,
       "late_side": "home",
       "late_side_covered": true
+     },
+     {
+      "date": "2027-01-01",
+      "game": "Dallas Mavericks @ Houston Rockets",
+      "from": 16.5,
+      "to": 13.5,
+      "late_side": "away",
+      "late_side_covered": true
      }
     ]
    },
    "total_move_ou": {
     "min_points": 3.0,
     "move_side": {
-     "wins": 43,
-     "losses": 31,
-     "n": 74,
-     "hit_rate": 58.1,
+     "wins": 44,
+     "losses": 32,
+     "n": 76,
+     "hit_rate": 57.9,
      "ci95": [
       46.7,
-      68.7
+      68.4
      ]
     },
     "forward": {
@@ -2345,13 +2361,13 @@
      "min_moves": 50,
      "ci_lower_pct": 52.4,
      "move_side": {
-      "wins": 9,
-      "losses": 10,
-      "n": 19,
-      "hit_rate": 47.4,
+      "wins": 10,
+      "losses": 11,
+      "n": 21,
+      "hit_rate": 47.6,
       "ci95": [
-       27.3,
-       68.3
+       28.3,
+       67.6
       ]
      },
      "met": false
@@ -2948,56 +2964,72 @@
       "to": 221.5,
       "move_side": "OVER",
       "move_side_hit": true
+     },
+     {
+      "date": "2027-01-01",
+      "game": "Orlando Magic @ Detroit Pistons",
+      "from": 210.5,
+      "to": 213.5,
+      "move_side": "OVER",
+      "move_side_hit": true
+     },
+     {
+      "date": "2027-01-01",
+      "game": "Philadelphia 76ers @ Milwaukee Bucks",
+      "from": 226.5,
+      "to": 229.5,
+      "move_side": "OVER",
+      "move_side_hit": false
      }
     ]
    },
    "clv": {
     "ats_model": {
-     "n": 489,
-     "mean": 0.02,
+     "n": 496,
+     "mean": 0.01,
      "ci95": [
-      -0.08,
-      0.13
+      -0.09,
+      0.12
      ],
      "beat": 117,
-     "lost": 109,
-     "same": 263
+     "lost": 111,
+     "same": 268
     },
     "ou": {
-     "n": 489,
+     "n": 496,
      "mean": 0.0,
      "ci95": [
       -0.12,
       0.12
      ],
-     "beat": 147,
-     "lost": 146,
-     "same": 196
+     "beat": 149,
+     "lost": 148,
+     "same": 199
     },
     "ml_model": {
-     "n": 488,
-     "mean": -0.05,
+     "n": 495,
+     "mean": -0.02,
      "ci95": [
-      -0.29,
-      0.19
+      -0.27,
+      0.22
      ],
-     "beat": 206,
-     "lost": 244,
-     "same": 38
+     "beat": 209,
+     "lost": 247,
+     "same": 39
     },
     "ml_shadow_value": {
-     "n": 96,
-     "mean": -0.01,
+     "n": 97,
+     "mean": 0.02,
      "ci95": [
-      -0.59,
-      0.57
+      -0.56,
+      0.6
      ],
-     "beat": 46,
+     "beat": 47,
      "lost": 49,
      "same": 1
     },
     "big_swing_points": 3.0,
-    "big_swings": 28
+    "big_swings": 29
    }
   }
  },
@@ -3014,16 +3046,16 @@
    "rule": "ml_shadow_value picks settled at the frozen moneyline: n >= min_picks AND ROI 95% CI lower bound > roi_ci_lower_pct",
    "min_picks": 200,
    "roi_ci_lower_pct": 0.0,
-   "n": 96,
-   "roi_ci_lower": -13.3,
+   "n": 97,
+   "roi_ci_lower": -12.8,
    "met": false
   },
   "ou": {
    "rule": "frozen ou_pick vs actual total: n >= min_picks AND 95% CI lower bound > ci_lower_pct",
    "min_picks": 100,
    "ci_lower_pct": 52.4,
-   "n": 491,
-   "ci_lower": 43.3,
+   "n": 496,
+   "ci_lower": 43.4,
    "met": false
   }
  },
@@ -3043,5 +3075,5 @@
    "hit": true
   }
  ],
- "generated_at": "2027-01-02T14:02:35"
+ "generated_at": "2027-01-02T17:22:56"
 }
